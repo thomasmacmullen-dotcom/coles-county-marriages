@@ -1,0 +1,3 @@
+﻿RECORD_ID,YEAR,FIELD,ORIGINAL_VALUE,CORRECTED_VALUE,REASON,EVIDENCE,STATUS
+CCM-1839-0052,1839,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,Reciprocal dates differ in published index,User-provided transcription of Cox-first and Stewart-first 1839 records,Verified
+CCM-1839-0189,1839,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,Reciprocal dates differ in published index,User-provided transcription of Cox-first and Stewart-first 1839 records,Verified

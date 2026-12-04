@@ -1,0 +1,207 @@
+﻿SOURCE_ROW,RECORD_ID,SCORE,INDEXED_SOURCE,SPOUSE_SOURCE,INDEXED_ELECTRONIC,SPOUSE_ELECTRONIC,SOURCE_DATE,ELECTRONIC_DATE,DATE_MATCH,SOURCE_OFFICIANT,ELECTRONIC_OFFICIANT,SOURCE_SUFFIX,ELECTRONIC_SUFFIX,DIFFERENT_FIELDS
+1,CCM-1841-0001,12.0,"Allen, John",Mary Moore,"Allen, John",Mary Moore,28-May-41,28-MAY-41,True,Wm. Walker,Wm. Walker,JP,JP,
+2,CCM-1841-0002,12.0,"Ames, Daniel G. W.",Rebecca Stinson,"Ames, Daniel G.W.",Rebecca Stinson,7-Jul-41,07-JUL-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+3,CCM-1841-0003,11.622,"Anderson, Benjamin",Lieutitia F. Black,"Anderson, Benjamin",Lieutitia F. Black,30-Sep-41,30-SEP-41,True,S. C. Ashmore,S. C. Ashmore,JP,JP,FIRSTNAME2; LASTNAME2
+4,CCM-1841-0004,12.0,"Anglin, Sinthy Ann",Thomas Hammonds,"Anglin, Sinthy Ann",Thomas Hammonds,1-Dec-41,01-DEC-41,True,Henry C. Dunbar,H. C. Dunbar,,NULL,OFFICIAL_ORIGINAL; SUFFIX
+5,CCM-1841-0005,11.556,"Ashby, Rebecca",Isaac Willson,"Asby, Rebecca",Isaac Willson,3-Feb-41,03-FEB-41,True,Samuel S. Pepper,Samuel S. Pepper,MG,MG,LASTNAME1
+6,CCM-1841-0006,12.0,"Austin, Benjamin",Elisabeth Dyer,"Austin, Benjamin",Elisabeth Dyer,5-Jan-41,05-JAN-41,True,Standley B. Walker,Standley B. Walker,MG,MG,
+7,CCM-1841-0007,11.615,"Bailey, Mary",Reubin A. Gesner,"Bailey, Mary",Reubin A. Gesner,6-Apr-41,06-APR-41,True,Henry C. Dunbar,H. C. Dunbar,JP,JP,FIRSTNAME2; LASTNAME2; OFFICIAL_ORIGINAL
+8,CCM-1841-0008,11.4,"Barker, Thomas",Sarah Eaton,"Barker, Thomas",Sarah Eason,28-Oct-41,28-OCT-41,True,John Goodman,John Goodman,ECC,ECC,LASTNAME2
+9,CCM-1841-0009,12.0,"Barnet, Martha R.",John Patton,"Barnet, Martha R.",John Patton,23-Nov-41,23-NOV-41,True,John McDonald,John McDonald,,NULL,SUFFIX
+10,CCM-1841-0010,11.667,"Baugher, Emily Jane",Anderson McCommie,"Baugher, Emily Jame",Anderson McCommie,27-May-41,27-MAY-41,True,Wm. Walker,Wm. Walker,JP,JP,FIRSTNAME1
+11,CCM-1841-0011,12.0,"Beals, Levi F.",Lydia Stone,"Beals, Levi F.",Lydia Stone,22-May-41,22-MAY-41,True,C. C. Boar,C. C. Boar,PG,PG,
+12,CCM-1841-0012,12.0,"Beals, Oliver",Abigail Scott,"Beals, Oliver",Abigail Scott,25-Aug-41,25-AUG-41,True,not given,not given,,NULL,SUFFIX
+13,CCM-1841-0013,12.0,"Beavers, Benjamin",Emily A. Shaw,"Beavers, Benjamin",Emily A. Shaw,18-Mar-41,18-MAR-41,True,John W. Parson,John W. Parson,PME,PME,
+14,CCM-1841-0015,12.0,"Belcher, Delila",James Fulfer,"Belcher, Delila",James Fulfer,16-Feb-41,16-FEB-41,True,Robert V. Alexander,Robt. Alexander,JP,JP,OFFICIAL_ORIGINAL
+15,CCM-1841-0016,12.0,"Belcher, Susan",William Sealey,"Belcher, Susan",William Sealey,14-Aug-41,14-AUG-41,True,Robert V. Alexander,Robert V. Alexander,JP,JP,
+16,CCM-1841-0014,11.0,"Bell, Thomas",Nancy E. Campbell,"Beel, Thomas",Nancy E. Campbell,23-Dec-41,23-DEC-41,True,Daniel Barham,D. Barham,MG,MG,LASTNAME1; OFFICIAL_ORIGINAL
+17,CCM-1841-0017,12.0,"Bell, Eliza",James Cottingham,"Bell, Eliza",James Cottingham,5-Jan-41,05-JAN-41,True,James Gill,James Gill,JP,JP,
+18,CCM-1841-0018,12.0,"Bennett, Malissa",Benjamin Hedges,"Bennett, Malissa",Benjamin Hedges,17-Jul-41,17-JUL-41,True,James Gill,James Gill,JP,JP,
+19,CCM-1841-0019,12.0,"Berry, Julia Ann",Nathaniel C. Dobbs,"Berry, Julia Ann",Nathaniel C. Dobbs,3-Sep-41,03-SEP-41,True,James Ewart,James Ewart,JP,JP,
+20,CCM-1841-0020,11.846,"Berry, Katharine",Dillard Tully,"Berry, Katharine",Dilard Tully,13-Aug-41,13-AUG-41,True,J. Goodwin,J. Goodwin,MG ECC,MG ECC,FIRSTNAME2
+21,CCM-1841-0021,10.969,"Bevers (Mrs.), Leleen J.",Charlota Dehart,"Bevers, Leleen",Charlota Dehart,1-Apr-41,01-APR-41,True,J. Gruwell,J. Gruwell,JP,JP,LASTNAME1; FIRSTNAME1
+22,CCM-1841-0022,12.0,"Birch, George",Katherine Jones,"Birch, George",Katherine Jones,25-Mar-41,25-MAR-41,True,Samuel S. Pepper,Samuel S. Pepper,,NULL,SUFFIX
+23,CCM-1841-0023,12.0,"Bizet, Eliza",James Daniels,"Bizet, Eliza",James Daniels,1-Sep-41,01-SEP-41,True,S. C. Ashmore,S. C. Ashmore,JP,JP,
+24,CCM-1841-0024,12.0,"Black, David",Temperance Stull,"Black, David",Temperance Stull,20-Apr-41,20-APR-41,True,James Gill,James Gill,JP,JP,
+25,CCM-1841-0025,12.0,"Black, Lieutitia F.",Benjamin Anderson,"Black, Lieutitia F.",Benjamin Anderson,28-Sep-41,28-SEP-41,True,S. C. Ashmore,S. C. Ashmore,Jp,Jp,
+26,CCM-1841-0026,11.5,"Bliss, Margaret Ann",Thomas J. Mullin,"Bliss, Margaret Ann",Thomas J. zullin,13-Jan-41,13-JAN-41,True,Thomas Jeffris,Thos. Jeffris,JP,JP,LASTNAME2; OFFICIAL_ORIGINAL
+27,CCM-1841-0028,12.0,"Bolin, James",Malinda Ingrum,"Bolin, James",Malinda Ingrum,11-Nov-41,11-NOV-41,True,Robert V. Alexander,Robert Alexander,JP,JP,OFFICIAL_ORIGINAL
+28,CCM-1841-0029,12.0,"Bolin, Mary",John Dow,"Bolin, Mary",John Dow,8-Nov-41,08-NOV-41,True,Robert V. Alexander,Robert Alexander,JP,JP,OFFICIAL_ORIGINAL
+29,CCM-1841-0030,12.0,"Bosworth, Admiral K.",Sarah L. Cox,"Bosworth, Admiral K",Sarah L. Cox,6-May-41,06-MAY-41,True,James M. Ward,James M. Ward,JP,JP,
+30,CCM-1841-0031,12.0,"Bovell, Stephen",Mary E. Linn,"Bovell, Stephen",Mary E. Linn,15-Apr-41,15-APR-41,True,John McDonald,John McDonald,UDM,UDM,
+31,CCM-1841-0027,11.636,"Boyer, Elizabeth",Isaac N. Craig,"Bloyer, Elizabeth",Isaac N. Craig,1-Jul-41,01-JUL-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,LASTNAME1
+32,CCM-1841-0032,12.0,"Bright, Amelia",Henry Carrell,"Bright, Amelia",Henry Carrell,16-Jun-41,16-JUN-41,True,James Ewart,James Ewart,JP,JP,
+33,CCM-1841-0033,12.0,"Brinegar, Menerva",George Cross,"Brinegar, Menerva",George Cross,15-Dec-41,15-DEC-41,True,David Campbell,David Campbell,JP,JP,
+34,CCM-1841-0034,12.0,"Brook, Alfred J. L.",Mary Mitchel,"Brook, Alfred J.L.",Mary Mitchel,8-Apr-41,08-APR-41,True,John McDonald,John McDonald,UDM,UDM,
+35,CCM-1841-0035,12.0,"Brown, Washington",Phebe Moore,"Brown, Washington",Phebe Moore,2-Aug-41,02-AUG-41,True,Elijah Osburn,Elijah Osburn,LG,LG,
+36,CCM-1841-0036,12.0,"Caldwell, Andrew",Nancy Walters,"Caldwell, Andrew",Nancy Walters,26-Feb-41,26-FEB-41,True,David Dryden,David Dryden,JP,JP,
+37,CCM-1841-0038,12.0,"Campbell, John H.",Delila Hart,"Campbell, John H.",Delila Hart,5-Jul-41,05-JUL-41,True,Clemme Goar,Clemme Goar,MG,MG,
+38,CCM-1841-0039,12.0,"Campbell, Nancy E.",Thomas Bell,"Campbell, Nancy E.",Thomas Bell,21-Dec-41,21-DEC-41,True,Daniel Barham,D. Barham,MG Bapt.,MG Bapt.,OFFICIAL_ORIGINAL
+39,CCM-1841-0037,11.69,"Campbell, Alphia C.",William N. Morrison,"Campbell, Alphia C",William N. Morrison,3-Aug-41,03-AUG-41,True,John McDonald,John McDonald,MG,MG,FIRSTNAME2; LASTNAME2
+40,CCM-1841-0040,12.0,"Campbell, Polly",James Mastin,"Campbell, Polly",James Mastin,19-Oct-41,19-OCT-41,True,Thomas Jeffris,Thos. Jeffris,JP,JP,OFFICIAL_ORIGINAL
+41,CCM-1841-0041,11.0,"Carpenter, Jane",Leroy Pervis (Pierce),"Carpenter, Jane",Leroy Pierce,16-Jan-41,16-JAN-41,True,James Gill,James Gill,JP,JP,LASTNAME2
+42,CCM-1841-0042,12.0,"Carrell, Henry",Amelia Bright,"Carrell, Henry",Amelia Bright,16-Jun-41,16-JUN-41,True,James Ewart,James Evart,JP,JP,OFFICIAL_ORIGINAL
+43,CCM-1841-0043,12.0,"Carson, David",Elisabeth Spoon,"Carson, David",Elisabeth Spoon,14-Jan-41,14-JAN-41,True,James M. Ward,James M. Ward,JP,JP,
+44,CCM-1841-0044,12.0,"Cartwright, Elizabeth",William Dyer,"Cartwright, Elizabeth",William Dyer,20-Dec-41,20-DEC-41,True,William Stewart,William Stewart,JP,JP,
+45,CCM-1841-0045,12.0,"Cavener, Garret",Amelia Stewart,"Cavener, Garret",Amelia Stewart,1-Apr-41,01-APR-41,True,Samuel P. Barr,Samuel P. Barr,GP,GP,
+46,CCM-1841-0046,12.0,"Chaney, Samuel",Elizabeth Ellis,"Chaney, Samuel",Elizabeth Ellis,22-Jun-41,22-JUN-41,True,Hawkins Fuller,Hawkins Fuller,JP,JP,
+47,CCM-1841-0047,11.5,"Chasteen, Jesse B. S.",Cibby Walton,"Chasteen, Jesse",Cibby Walton,9-Nov-41,09-NOV-41,True,William Wallace,Wm. Wallace,JP,JP,FIRSTNAME1; OFFICIAL_ORIGINAL
+48,CCM-1841-0048,12.0,"Collinds, Fanny",David R. McAlister,"Collinds, Fanny",David R. McAlister,12-Oct-41,12-OCT-41,True,William Wallace,Wm. Wallace,JP,JP,OFFICIAL_ORIGINAL
+49,CCM-1841-0049,12.0,"Cottingham, James",Eliza Bell,"Cottingham, James",Eliza Bell,14-Jan-41,14-JAN-41,True,James Gill,James Gill,JP,JP,
+50,CCM-1841-0050,11.727,"Cottingham, John J.",Sarah Jane Mann,"Cottingham, John JI",Sarah Jane Mann,9-Mar-41,09-MAR-41,True,James Gill,James Gill,JP,JP,FIRSTNAME1
+51,CCM-1841-0051,12.0,"Cox, Sarah",James White,"Cox, Sarah",James White,29-Mar-41,29-MAR-41,True,Guilford Dudley,Guilford Dudley,JP,JP,
+52,CCM-1841-0052,12.0,"Cox, Sarah L.",Admiral K. Bosworth,"Cox, Sarah L.",Admiral K. Bosworth,24-Apr-41,24-APR-41,True,James M. Ward,James M. Ward,JP,JP,
+53,CCM-1841-0053,11.4,"Craig, Isaac N.",Elizabeth Boyer,"Craig, Isaac N.",Elizabeth Royer,1-Jul-41,01-JUL-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,LASTNAME2
+54,CCM-1841-0054,12.0,"Cross, George",Menerva Brinegar,"Cross, George",Menerva Brinegar,16-Dec-41,16-DEC-41,True,David Campbell,David Campbell,JP,JP,
+55,CCM-1841-0055,12.0,"Curtis, Nicholas",Sarah Hunt,"Curtis, Nicholas",Sarah Hunt,4-Feb-41,04-FEB-41,True,Samuel Hoge,Samuel Hoge,JP,JP,
+56,CCM-1841-0056,12.0,"Daniels, Isaac",Esther Redden,"Daniels, Isaac",Esther Redden,30-Mar-41,30-MAR-41,True,William D. Watson,W. D. Watson,LD MEC,LD MEC,OFFICIAL_ORIGINAL
+57,CCM-1841-0057,12.0,"Daniels, James",Eliza Bizet,"Daniels, James",Eliza Bizet,2-Sep-41,02-SEP-41,True,S. C. Ashmore,S. C. Ashmore,JP,JP,
+58,CCM-1841-0058,11.047,"Dehart, Charlota",Leleen J. Bevers (Mrs.),"Dehart, Charlota",(Mrs.)Leleen J. Bevers,27-Mar-41,27-MAR-41,True,J. Gruwell,J. Gruwell,JP,JP,FIRSTNAME2; LASTNAME2
+59,CCM-1841-0059,12.0,"Dejarnett, Julia Ann",Charles Sawyer Jr.,"Dejarnett, Julia Ann",Charles Sawyer Jr.,9-Feb-41,09-FEB-41,True,Wm. Allison,Wm. Allison,,NULL,SUFFIX
+60,CCM-1841-0060,10.846,"Dobbs, Nathaniel C.",Julia Ann Berry,"Dobbs, Nathaniel C.",Julia Ann Berry,5-Sep-41,05-SEP-41,True,James Ewart,James Ewart,JP,JP,FIRSTNAME2; LASTNAME2
+61,CCM-1841-0061,12.0,"Dow, John",Mary Bolin,"Dow, John",Mary Bolin,11-Nov-41,11-NOV-41,True,Robert V. Alexander,Robert V. Alexander,,NULL,SUFFIX
+62,CCM-1841-0062,12.0,"Dow, John L.",Mehetible Drummond,"Dow, John L.",Mehetible Drummond,23-Sep-41,23-SEP-41,True,Robert V. Alexander,Robert V. Alexander,,NULL,SUFFIX
+63,CCM-1841-0063,10.907,"Driskill (Mrs.), Christina",Lewis Walton,"Driskill, Christina",(Mrs.)-Lewis Walton,18-Jan-41,18-JAN-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,LASTNAME1; FIRSTNAME2
+64,CCM-1841-0064,12.0,"Drummond, Martha",Aaron Peterson,"Drummond, Martha",Aaron Peterson,2-Nov-41,02-NOV-41,True,Thomas Jeffris,Thos. Jeffris,JP,JP,OFFICIAL_ORIGINAL
+65,CCM-1841-0065,12.0,"Drummond, Mehetible",John L. Dow,"Drummond, Mehetible",John L. Dow,20-Sep-41,20-SEP-41,True,Robert V. Alexander,Robert V. Alexander,,NULL,SUFFIX
+66,CCM-1841-0066,10.779,"Dugger, William",Katharine Jane Logan,"Dugger, William",Katharine Jane Logan,20-Oct-41,20-OCT-41,True,J. Gruwell,J. Gruwell,JP,JP,FIRSTNAME2; LASTNAME2
+67,CCM-1841-0067,12.0,"Dyer, William",Elizabeth Cartwright,"Dyer, william",Elizabeth Cartwright,20-Dec-41,20-DEC-41,True,William Stewart,William Stewart,JP,JP,
+68,CCM-1841-0068,11.824,"Dyer, Elisabeth",Benjamin Austin,"Dyer, Élisabeth",Benjamin Austin,4-Jan-41,04-JAN-41,True,Standley B. Walker,Standley B. Walker,,NULL,FIRSTNAME1; SUFFIX
+69,CCM-1841-0205,12.0,"Eastin, Matilda",William E. Hampton,"Eastin, Matilda",William E. Hampton,23-Sep-41,23-Sep-41,True,Thomas Threlkeld,Thomas Threlkeld,MG,MG,
+70,CCM-1841-0206,12.0,"Eastin, Washington",Margaret R. Larue,"Eastin, Washington",Margaret R. Larue,1-Aug-41,1-Aug-41,True,Thomas Jeffris,Thomas Jeffris,JP,JP,
+71,CCM-1841-0069,11.727,"Eaton, Sarah",Thomas Barker,"Eaton, Sarah",Thomas Baker,27-Sep-41,27-SEP-41,True,John Goodman,John Goodman,MG,MG,LASTNAME2
+72,CCM-1841-0153,12.0,"Eccles, Henry",Elizabeth Ewing,"Eccles, Henry",Elizabeth Ewing,7-Sep-41,7-Sep-41,True,Thomas Threlkeld,Thomas Threlkeld,MG,MG,
+73,CCM-1841-0154,12.0,"Elless, William",Martha Peters,"Elless, William",Martha Peters,15-Jul-41,15-Jul-41,True,J. Gruwell,J. Gruwell,JP,JP,
+74,CCM-1841-0155,12.0,"Ellis, Elizabeth",Samuel Chaney,"Ellis, Elizabeth",Samuel Chaney,15-Jun-41,15-Jun-41,True,Hawkins Fuller,Hawkins Fuller,JP,JP,
+75,CCM-1841-0156,12.0,"Erwin, Estaline M.",William A. Woodson,"Erwin, Estaline M.",William A. Woodson,2-Apr-41,2-Apr-41,True,James Gill,James Gill,JP,JP,
+76,CCM-1841-0157,12.0,"Evinger, Daniel",Mary Jones,"Evinger, Daniel",Mary Jones,11-Mar-41,11-Mar-41,True,Samuel S. Pepper,Samuel S. Pepper,Elder,Elder,
+77,CCM-1841-0158,12.0,"Ewing, Elizabeth",Henry Eccles,"Ewing, Elizabeth",Henry Eccles,2-Sep-41,2-Sep-41,True,Thomas Threlkeld,Thomas Threlkeld,MG,MG,
+78,CCM-1841-0159,12.0,"Faunce, Ephriam M.",Hester Little,"Faunce, Ephriam M.",Hester Little,27-Mar-41,27-Mar-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+79,CCM-1841-0160,12.0,"Fickes, Catherine",Charles Michael,"Fickes, Catherine",Charles Michael,16-Nov-41,16-Nov-41,True,Thomas Jeffris,Thomas Jeffris,JP,JP,
+80,CCM-1841-0161,12.0,"Fleenor, Washington",Mary S. Tool,"Fleenor, Washington",Mary S. Tool,27-Jan-41,27-Jan-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+81,CCM-1841-0162,12.0,"Fraise, Mary Ann",James Wisely,"Fraise, Mary Ann",James Wisely,8-Feb-41,8-Feb-41,True,James Ward,James Ward,JP,JP,
+82,CCM-1841-0163,12.0,"Frost (Mrs.), Susan",Joshua Vanfleet,"Frost (Mrs.), Susan",Joshua Vanfleet,9-Sep-41,9-Sep-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+83,CCM-1841-0164,12.0,"Fulfer, James",Delila Belcher,"Fulfer, James",Delila Belcher,18-Feb-41,18-Feb-41,True,Robert V. Alexander,Robert V. Alexander,,,
+84,CCM-1841-0165,12.0,"Fuller, Sarah J.",John Hoots,"Fuller, Sarah J.",John Hoots,20-Sep-41,20-Sep-41,True,John Apperson,John Apperson,,,
+85,CCM-1841-0166,12.0,"Fuwill, Nancy",James Kennedy,"Fuwill, Nancy",James Kennedy,6-Jan-41,6-Jan-41,True,William C. Bundell,William C. Bundell,,,
+86,CCM-1841-0167,12.0,"Gesner, Reubin A.",Mary Bailey,"Gesner, Reubin A.",Mary Bailey,6-Apr-41,6-Apr-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+87,CCM-1841-0168,12.0,"Gillett, Jane",Marcus Wilson,"Gillett, Jane",Marcus Wilson,21-Aug-41,21-Aug-41,True,Daniel Barham,Daniel Barham,MG,MG,
+88,CCM-1841-0169,12.0,"Goodwin, Lewis H.",Prescilla Thompson,"Goodwin, Lewis H.",Prescilla Thompson,21-Mar-41,21-Mar-41,True,S. W. Huffcut,S. W. Huffcut,MG,MG,
+89,CCM-1841-0170,12.0,"Gordon, Polly Ann",Bartholomew H. McCann,"Gordon, Polly Ann",Bartholomew H. McCann,15-Feb-41,15-Feb-41,True,Daniel Barham,Daniel Barham,MG,MG,
+90,CCM-1841-0171,12.0,"Guthrie, Green G.",Mary J. Vanderen,"Guthrie, Green G.",Mary J. Vanderen,5-Aug-41,5-Aug-41,True,Thomas Threlkeld,Thomas Threlkeld,MG,MG,
+91,CCM-1841-0172,12.0,"Hall, Eliza Jane",Joseph Waltrip,"Hall, Eliza Jane",Joseph Waltrip,4-Oct-41,4-Oct-41,True,Samuel S. Pepper,Samuel S. Pepper,MG,MG,
+92,CCM-1841-0173,12.0,"Hammonds, Thomas",Sinthy Ann Anglin,"Hammonds, Thomas",Sinthy Ann Anglin,1-Dec-41,1-Dec-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+93,CCM-1841-0174,12.0,"Hampton, William E.",Matilda Eastin,"Hampton, William E.",Matilda Eastin,23-Sep-41,23-Sep-41,True,Thomas Threlkeld,Thomas Threlkeld,MG,MG,
+94,CCM-1841-0175,12.0,"Hart, Delila",John H. Campbell,"Hart, Delila",John H. Campbell,30-Jun-41,30-Jun-41,True,Clemme Goar,Clemme Goar,MG,MG,
+95,CCM-1841-0176,12.0,"Heath, Nancy",William Junkin,"Heath, Nancy",William Junkin,22-Jun-41,22-Jun-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+96,CCM-1841-0177,12.0,"Hedges, Benjamin",Malissa Bennett,"Hedges, Benjamin",Malissa Bennett,23-Jul-41,23-Jul-41,True,James Gill,James Gill,JP,JP,
+97,CCM-1841-0178,12.0,"Hedges, Rachel",Samuel E. Scofield,"Hedges, Rachel",Samuel E. Scofield,20-Jan-41,20-Jan-41,True,James Ewart,James Ewart,JP,JP,
+98,CCM-1841-0179,12.0,"Highland, Mary",Henry B. Russell,"Highland, Mary",Henry B. Russell,7-Jan-41,7-Jan-41,True,Thomas Jeffris,Thomas Jeffris,JP,JP,
+99,CCM-1841-0180,12.0,"Honn, Nicholas",Katharine Jennings,"Honn, Nicholas",Katharine Jennings,15-Jul-41,15-Jul-41,True,James Ewart,James Ewart,JP,JP,
+100,CCM-1841-0181,12.0,"Hood, Aaron",Cinthia Ann McIntosh,"Hood, Aaron",Cinthia Ann McIntosh,8-Apr-41,8-Apr-41,True,William H. Martin,William H. Martin,,,
+101,CCM-1841-0182,12.0,"Hood, Benjamin W.",Hannah Skinner,"Hood, Benjamin W.",Hannah Skinner,19-Aug-41,19-Aug-41,True,William D. Watson,William D. Watson,MG,MG,
+102,CCM-1841-0183,12.0,"Hoots, John",Sarah J. Fuller,"Hoots, John",Sarah J. Fuller,23-Sep-41,23-Sep-41,True,John Apperson,John Apperson,,,
+103,CCM-1841-0184,12.0,"Hopping, Mary Elizabeth",Alfred Johnson,"Hopping, Mary Elizabeth",Alfred Johnson,25-Aug-41,25-Aug-41,True,William D. Watson,William D. Watson,MG,MG,
+104,CCM-1841-0185,12.0,"Hulin, Oron",Mary Rodgers,"Hulin, Oron",Mary Rodgers,29-Jul-41,29-Jul-41,True,James Gill,James Gill,JP,JP,
+105,CCM-1841-0186,12.0,"Hunt, Sarah",Nicholas Curtis,"Hunt, Sarah",Nicholas Curtis,1-Jan-41,1-Jan-41,True,Samuel Hoge,Samuel Hoge,JP,JP,
+106,CCM-1841-0187,12.0,"Hutten, Pelina",David Porter,"Hutten, Pelina",David Porter,4-Aug-41,4-Aug-41,True,Samuel S. Pepper,Samuel S. Pepper,MG,MG,
+107,CCM-1841-0188,12.0,"Ingrum, Malinda",James Bolin,"Ingrum, Malinda",James Bolin,11-Nov-41,11-Nov-41,True,Robert V. Alexander,Robert V. Alexander,,,
+108,CCM-1841-0189,12.0,"Jennings, Katharine",Nicholas Honn,"Jennings, Katharine",Nicholas Honn,13-Jul-41,13-Jul-41,True,James Ewart,James Ewart,JP,JP,
+109,CCM-1841-0190,12.0,"Johnson, Alfred",Mary Elizabeth Hopping,"Johnson, Alfred",Mary Elizabeth Hopping,26-Aug-41,26-Aug-41,True,William D. Watson,William D. Watson,MG,MG,
+110,CCM-1841-0191,12.0,"Johnson, Louisa",Samuel V. Little,"Johnson, Louisa",Samuel V. Little,3-Jul-41,3-Jul-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+111,CCM-1841-0192,12.0,"Jones, Katherine",George Birch,"Jones, Katherine",George Birch,19-Mar-41,19-Mar-41,True,Samuel S. Pepper,Samuel S. Pepper,,,
+112,CCM-1841-0193,12.0,"Jones, Mary",Daniel Evinger,"Jones, Mary",Daniel Evinger,27-Feb-41,27-Feb-41,True,Samuel S. Pepper,Samuel S. Pepper,,,
+113,CCM-1841-0194,12.0,"Junkin, William",Nancy Heath,"Junkin, William",Nancy Heath,22-Jun-41,22-Jun-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+114,CCM-1841-0195,12.0,"Kelley, Spear",Emily Lewis,"Kelley, Spear",Emily Lewis,11-Mar-41,11-Mar-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+115,CCM-1841-0196,12.0,"Kennedy, James",Nancy Fuwill,"Kennedy, James",Nancy Fuwill,7-Jan-41,7-Jan-41,True,William C. Bundell,William C. Bundell,TD,TD,
+116,CCM-1841-0197,12.0,"Kingery, John",Nancy Mullin,"Kingery, John",Nancy Mullin,21-Jan-41,21-Jan-41,True,Robert V. Alexander,Robert V. Alexander,,,
+117,CCM-1841-0198,12.0,"Larue, Margaret R.",Washington Eastin,"Larue, Margaret R.",Washington Eastin,30-Jul-41,30-Jul-41,True,Thomas Jeffris,Thomas Jeffris,JP,JP,
+118,CCM-1841-0199,12.0,"Letner, Delila",William J. Lewis,"Letner, Delila",William J. Lewis,24-Feb-41,24-Feb-41,True,Guilford Dudley,Guilford Dudley,JP,JP,
+119,CCM-1841-0200,12.0,"Lewis, William J.",Delila Letner,"Lewis, William J.",Delila Letner,24-Feb-41,24-Feb-41,True,Guilford Dudley,Guilford Dudley,JP,JP,
+120,CCM-1841-0201,12.0,"Lewis, Emily",Spear Kelley,"Lewis, Emily",Spear Kelley,9-Mar-41,9-Mar-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+121,CCM-1841-0202,12.0,"Linn, Mary E.",Stephen Bovell,"Linn, Mary E.",Stephen Bovell,13-Apr-41,13-Apr-41,True,John McDonald,John McDonald,VDM,VDM,
+122,CCM-1841-0203,12.0,"Little, Hester",Ephriam M. Faunce,"Little, Hester",Ephriam M. Faunce,27-Mar-41,27-Mar-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+123,CCM-1841-0204,12.0,"Little, Samuel V.",Louisa Johnson,"Little, Samuel V.",Louisa Johnson,3-Jul-41,3-Jul-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+124,CCM-1841-0070,12.0,"Logan, Katharine Jane",William Dugger,"Logan, Katharine Jane",William Dugger,16-Oct-41,16-OCT-41,True,J. Gruwell,J. Gruwell,JP,JP,
+125,CCM-1841-0071,12.0,"Lookhart, William",Harriet Newell,"Lookhart, William",Harriet Newell,22-Aug-41,22-AUG-41,True,Benjamin Bole,Benjamin Bole,MG,MG,
+126,CCM-1841-0072,12.0,"Low, Eli",Mary Tipton,"Low, Eli",Mary Tipton,12-Sep-41,12-SEP-41,True,Guilford Dudley,Guilford Dudley,JP,JP,
+127,CCM-1841-0073,11.842,"Mann, Sarah Jane",John J. Cottingham,"Mann, Sarah Jane",John J Cottinham,26-Feb-41,26-FEB-41,True,James Gill,James Gill,JP,JP,LASTNAME2
+128,CCM-1841-0074,12.0,"Mastin, James",Polly Campbell,"Mastin, James",Polly Campbell,21-Oct-41,21-OCT-41,True,Thomas Jeffris,Thos. Jeffris,JP,JP,OFFICIAL_ORIGINAL
+129,CCM-1841-0075,12.0,"McAlister, David R.",Fanny Collinds,"McAlister, David R",Fanny Collinds,14-Oct-41,14-OCT-41,True,William Wallace,Wm. Wallace,JP,JP,OFFICIAL_ORIGINAL
+130,CCM-1841-0076,12.0,"McCann, Bartholomew H.",Polly Ann Gordon,"McCann, Bartholomew H",Polly Ann Gordon,15-Feb-41,15-FEB-41,True,Daniel Barham,"D, Barham",MG,MG,OFFICIAL_ORIGINAL
+131,CCM-1841-0077,12.0,"McCommie, Anderson",Emily Jane Baugher,"McCommie, Anderson",Emily Jane Baugher,3-Jun-41,03-JUN-41,True,Wm. Walker,Wm. Walker,JP,JP,
+132,CCM-1841-0078,11.842,"McIntosh, Cinthia Ann",Aaron Hood,"McIntosh, Cintha Ann",Aaron Hood,3-Apr-41,03-APR-41,True,William H. Martin,William H. Martin,, ,FIRSTNAME1
+133,CCM-1841-0079,12.0,"Michael, Charles",Catherine Fickes,"Michael, Charles",Catherine Fickes,18-Nov-41,18-NOV-41,True,Thomas Jeffris,Thos. Jeffris,JP,JP,OFFICIAL_ORIGINAL
+134,CCM-1841-0080,11.625,"Miller, Harriet R.",John F. Parcels,"Miller, Harriet B",John F Parcels,5-May-41,05-MAY-41,True,Thomas Threlkeld,Thos. Threlkeld,MG,MG,FIRSTNAME1; OFFICIAL_ORIGINAL
+135,CCM-1841-0081,12.0,"Minor, Rachel",John Woodall,"Minor, Rachel",John Woodall,28-Sep-41,28-SEP-41,True,Elza Nay,Elza Noy,MG,MG,OFFICIAL_ORIGINAL
+136,CCM-1841-0082,11.214,"Mitchel, Mary",Alfred J. L. Brook,"Mitchel, Mary",Alfred J.L. Brook,7-Apr-41,07-APR-41,True,John McDonald,John McDonald,VDM,VDM,FIRSTNAME2; LASTNAME2
+137,CCM-1841-0083,12.0,"Mitchell, William B.",Elizabeth Zimmerman,"Mitchell, William B",Elizabeth Zimmerman,25-Nov-41,25-NOV-41,True,Samuel Hoge,Samuel Hodge,JP,JP,OFFICIAL_ORIGINAL
+138,CCM-1841-0085,12.0,"Moore, Mary",John Allen,"Moore, Mary",John Allen,26-May-41,26-MAY-41,True,Wm. Walker,Wm. Walker,JP,JP,
+139,CCM-1841-0086,12.0,"Moore, Phebe",Washington Brown,"Moore, Phebe",Washington Brown,2-Aug-41,02-AUG-41,True,Elijah Osburn,Elijah Osburn,LG,LG,
+140,CCM-1841-0084,12.0,"Moore, Henly L.",Sarah Stoddert,"Moore, Henly L",Sarah Stoddert,16-Mar-41,16-MAR-41,True,Henry C. Dunbar,H. C. Dunbar,JP,JP,OFFICIAL_ORIGINAL
+141,CCM-1841-0087,12.0,"Moore, Susan",John Stricklin,"Moore, Susan",John Stricklin,27-Nov-41,27-NOV-41,True,Ebenezer Alexander,Ebenezer Alexander,JP,JP,
+142,CCM-1841-0088,12.0,"Morgan, Katherine Jane",Samuel Ross,"Morgan, Katherine Jane",Samuel Ross,1-Feb-41,01-FEB-41,True,William Wallace,Wm. Wallace,JP,JP,OFFICIAL_ORIGINAL
+143,CCM-1841-0089,10.508,"Morris (Mrs.), Cilia",Othniel Preston,"Morris, Cilia (Mrs)",Othniel Preston,16-Jun-41,16-JUN-41,True,William Stewart,William Stewart,JP,JP,LASTNAME1; FIRSTNAME1
+144,CCM-1841-0090,11.765,"Morrison, William N.",Alphia C. Campbell,"Morrisson, William N",Alphia C Campbell,5-Aug-41,05-AUG-41,True,John McDonald,John McDonald,MG,MG,LASTNAME1
+145,CCM-1841-0091,12.0,"Mullin, Nancy",John Kingery,"Mullin, Nancy",John Kingery,15-Jan-41,15-JAN-41,True,Robert V. Alexander,Robert V. Alexander,, ,
+146,CCM-1841-0092,12.0,"Mullin, Thomas J.",Margaret Ann Bliss,"Mullin, Thomas J",Margaret Ann Bliss,13-Jan-41,13-JAN-41,True,Thomas Jeffris,Thos. Jeffris,JP,JP,OFFICIAL_ORIGINAL
+147,CCM-1841-0093,12.0,"Newell, Harriet",William Lookhart,"Newell, Harriet",William Lookhart,21-Aug-41,21-AUG-41,True,Benjamin Bole,Benjamin Bole,MG,MG,
+148,CCM-1841-0094,12.0,"Nicholson, Matilda",David S. Rankin,"Nicholson, Matilda",David S Rankin,13-Dec-41,13-DEC-41,True,John McDonald,John McDonald,UD,UD,
+149,CCM-1841-0095,12.0,"Noblett, William",Elizabeth Stuck,"Noblett, William",Elizabeth Stuck,6-Jun-41,06-JUN-41,True,William Stewart,William Stewart,JP,JP,
+150,CCM-1841-0096,12.0,"Osbourn, William",Nancy Stimman,"Osbourn, William",Nancy Stimman,23-Dec-41,23-DEC-41,True,Hawkins Fuller,Hawkins Fuller,JP,JP,
+151,CCM-1841-0097,11.429,"Parcels, John F.",Harriet R. Miller,"Pareels, John F",Harriet R Miller,5-May-41,05-MAY-41,True,Thomas Threlkeld,Thos.Threlkeld,LD,LD,LASTNAME1; OFFICIAL_ORIGINAL
+152,CCM-1841-0098,12.0,"Patton, John",Martha R. Barnet,"Patton, John",Martha R Barnet,25-Nov-41,25-NOV-41,True,John McDonald,John McDonald,, ,
+153,CCM-1841-0099,12.0,"Pervis (Pierce), Leroy",Jane Carpenter,"Pervis (Pierce), Leroy",Jane Carpenter,31-Jan-41,31-JAN-41,True,James Gill,James Gill,jp,jp,
+154,CCM-1841-0101,11.692,"Peters, Martha",William Elless,"Petters, Martha",William Elless,12-Jul-41,12-JUL-41,True,J. Gruwell,J. Gruwell,JP,JP,LASTNAME1
+155,CCM-1841-0100,12.0,"Peterson, Aaron",Martha Drummond,"Peterson, Aaron",Martha Drummond,4-Nov-41,04-NOV-41,True,Thomas Jeffris,Thos. Jeffris,JP,JP,OFFICIAL_ORIGINAL
+156,CCM-1841-0102,12.0,"Phipps, James",Sarah Vanmeter,"Phipps, James",Sarah Vanmeter,11-Nov-41,11-NOV-41,True,Thomas Jeffris,Thos. Jeffris,JP,JP,OFFICIAL_ORIGINAL
+157,CCM-1841-0103,11.727,"Phipps, Mariah",Benjamin Wright,"Phipps, Maria",Benjamin Wright,8-Jan-41,08-JAN-41,True,Hull Tower,Hull Tower,MG,MG,FIRSTNAME1
+158,CCM-1841-0104,12.0,"Pitmon, Eleanor",Elihu Pridemore,"Pitmon, Eleanor",Elihu Pridemore,23-Aug-41,23-AUG-41,True,Standley B. Walker,Standley B. Walker,MG,MG,
+159,CCM-1841-0105,12.0,"Porter, David",Pelina Hutten,"Porter, David",Pelina Hutten,5-Aug-41,05-AUG-41,True,Samuel S. Pepper,Samuel S. Pepper,MG,MG,
+160,CCM-1841-0106,10.938,"Preston, Othniel",Cilia Morris (Mrs.),"Preston, Othniel",Mrs. Cilia Morris,16-Jun-41,16-JUN-41,True,William Stewart,William Stewart,JP,JP,FIRSTNAME2; LASTNAME2
+161,CCM-1841-0107,12.0,"Pridemore, Elihu",Eleanor Pitmon,"Pridemore, Elihu",Eleanor Pitmon,24-Aug-41,24-AUG-41,True,Standley B. Walker,Stanley B. Walker,MG,MG,OFFICIAL_ORIGINAL
+162,CCM-1841-0108,12.0,"Rankin, David S.",Matilda Nicholson,"Rankin, David S",Matilda Nicholson,14-Dec-41,14-DEC-41,True,John McDonald,John McDonald,VDM,VDM,
+163,CCM-1841-0109,12.0,"Redden, Esther",Isaac Daniels,"Redden, Esther",Isaac Daniels,22-Mar-41,22-MAR-41,True,William D. Watson,W. D. Watson,MG,MG,OFFICIAL_ORIGINAL
+164,CCM-1841-0110,10.55,"Reynolds (Mrs.), Mary",Constant Williams,"Reynolds, Mary (Mrs)",Constant Williams,25-Nov-41,25-NOV-41,True,Hull Tower,Hull Tower,MG,MG,LASTNAME1; FIRSTNAME1
+165,CCM-1841-0111,12.0,"Rodgers, Mary",Oron Hulin,"Rodgers, Mary",Oron Hulin,28-Jul-41,28-JUL-41,True,James Gill,James Gill,JP,JP,
+166,CCM-1841-0112,12.0,"Ross, Samuel",Katherine Jane Morgan,"Ross, Samuel",Katherine Jane Morgan,3-Feb-41,03-FEB-41,True,William Wallace,Wm Wallace,JP,JP,OFFICIAL_ORIGINAL
+167,CCM-1841-0113,12.0,"Russell, Henry B.",Mary Highland,"Russell, Henry B",Mary Highland,14-Jan-41,14-JAN-41,True,Thomas Jeffris,Thos. Jeffris,JP,JP,OFFICIAL_ORIGINAL
+168,CCM-1841-0114,11.054,"Sawyer Jr., Charles",Julia Ann Dejarnett,"Sawyer, Charles Jr",Julia Ann Dejarnett,9-Feb-41,09-FEB-41,True,Wm. Allison,Wm. Allison,, ,LASTNAME1; FIRSTNAME1
+169,CCM-1841-0115,12.0,"Scofield, Samuel E.",Rachel Hedges,"Scofield, Samuel E",Rachel Hedges,24-Jan-41,24-JAN-41,True,James Ewart,James Ewart,JP,JP,
+170,CCM-1841-0116,12.0,"Scott, Abigail",Oliver Beals,"Scott, Abigail",Oliver Beals,25-Aug-41,25-AUG-41,True,not given,not given,, ,
+171,CCM-1841-0117,12.0,"Sealey, William",Susan Belcher,"Sealey, William",Susan Belcher,2-Sep-41,02-SEP-41,True,Robert V. Alexander,Robert U. Alexander,, ,OFFICIAL_ORIGINAL
+172,CCM-1841-0118,12.0,"Shaw, Emily A.",Benjamin Beavers,"Shaw, Emily A",Benjamin Beavers,13-Mar-41,13-MAR-41,True,John W. Parson,John W. Parson,MG,MG,
+173,CCM-1841-0119,12.0,"Skinner, Hannah",Benjamin W. Hood,"Skinner, Hannah",Benjamin W Hood,16-Aug-41,16-AUG-41,True,William D. Watson,William D. Watson,MG,MG,
+174,CCM-1841-0120,12.0,"Spoon, Elisabeth",David Carson,"Spoon, Elisabeth",David Carson,11-Jan-41,11-JAN-41,True,James M. Ward,James W. Ward,JP,JP,OFFICIAL_ORIGINAL
+175,CCM-1841-0121,12.0,"Stewart, Amelia",Garret Cavener,"Stewart, Amelia",Garret Cavener,23-Mar-41,23-MAR-41,True,Samuel P. Barr,Samuel P. Barr,MG,MG,
+176,CCM-1841-0122,11.769,"Stimman, Nancy",William Osbourn,"Stimman, Nancy",William Osburn,14-Dec-41,14-DEC-41,True,Hawkins Fuller,Hawkins Fuller,JP,JP,LASTNAME2
+177,CCM-1841-0123,12.0,"Stinson, Rebecca",Daniel G. W. Ames,"Stinson, Rebecca",Daniel G.W Ames,5-Jul-41,05-JUL-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+178,CCM-1841-0124,12.0,"Stoddert, Sarah",Henly L. Moore,"Stoddert, Sarah",Henly L Moore,16-Mar-41,16-MAR-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+179,CCM-1841-0125,12.0,"Stone, Lydia",Levi F. Beals,"Stone, Lydia",Levi F. Beals,22-May-41,22-MAY-41,True,C. C. Boar,C. C. Goar,MG,MG,OFFICIAL_ORIGINAL
+180,CCM-1841-0126,12.0,"Stricklin, John",Susan Moore,"Stricklin, John",Susan Moore,1-Dec-41,01-DEC-41,True,Ebenezer Alexander,EEbenezer Alexander,,,OFFICIAL_ORIGINAL
+181,CCM-1841-0127,11.867,"Stuck, Elizabeth",William Noblett,"Stuck, Elizabeth",WWilliam Noblett,2-Jun-41,02-JUN-41,True,William Stewart,William Stewart,JP,JP,FIRSTNAME2
+182,CCM-1841-0128,12.0,"Stull, Temperance",David Black,"Stull, Temperance",David Black,17-Apr-41,17-APR-41,True,James Gill,James Gill,JP,JP,
+183,CCM-1841-0129,12.0,"Thompson, Prescilla",Lewis H. Goodwin,"Thompson, Prescilla",Lewis H.  Goodwin,18-Mar-41,18-MAR-41,True,S. W. Huffcut,S. W. Huffcut,MG,MG,
+184,CCM-1841-0130,12.0,"Tipton, Mary",Eli Low,"Tipton, Mary",Eli Low,11-Sep-41,11-SEP-41,True,Guilford Dudley,Guilford Dudley,JP,JP,
+185,CCM-1841-0131,12.0,"Tool, Mary S.",Washington Fleenor,"Tool, Mary S.",Washington Fleenor,27-Jan-41,27-JAN-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,
+186,CCM-1841-0132,12.0,"Tully, Dillard",Katharine Berry,"Tully, Dillard",Katharine Berry,15-Aug-41,15-AUG-41,True,J. Goodwin,J. Goodwin,ECC,ECC,
+187,CCM-1841-0133,12.0,"Vanderen, Mary J.",Green G. Guthrie,"Vanderen, Mary J.",Green G. Guthrie,2-Aug-41,02-AUG-41,True,Thomas Threlkeld,Thos. Threlkeld,MG,MG,OFFICIAL_ORIGINAL
+188,CCM-1841-0134,12.0,"Vanfleet, Joshua",Susan Frost (Mrs.),"Vanfleet, Joshua",Susan Frost (Mrs.),9-Sep-41,09-SEP-41,True,Henry C. Dunbar,H. C. Dunbar,JP,JP,OFFICIAL_ORIGINAL
+189,CCM-1841-0135,12.0,"Vanmeter, Sarah",James Phipps,"Vanmeter, Sarah",James Phipps,10-Nov-41,10-NOV-41,True,Thomas Jeffris,Thos. Jeffris,JP,JP,OFFICIAL_ORIGINAL
+190,CCM-1841-0136,12.0,"Walters, Josephus",Sarah Wells,"Walters, Josephus",Sarah Wells,7-Jan-41,07-JAN-41,True,David Winkler,David Winkler,JP,JP,
+191,CCM-1841-0137,12.0,"Walters, Nancy",Andrew Caldwell,"Walters, Nancy",Andrew Caldwell,26-Feb-41,26-FEB-41,True,David Dryden,David Dryden,JP,JP,
+192,CCM-1841-0138,12.0,"Walton, Cibby",Jesse B. S. Chasteen,"Walton, Cibby",Jesse B. S. Chasteen,1-Nov-41,01-NOV-41,True,William Wallace,Wm. Wallace,JP,JP,OFFICIAL_ORIGINAL
+193,CCM-1841-0139,11.526,"Walton, Lewis",Christina Driskill (Mrs.),"Walton, Lewis",Christina Driskill,21-Jan-41,21-JAN-41,True,Henry C. Dunbar,Henry C. Dunbar,JP,JP,LASTNAME2
+194,CCM-1841-0140,12.0,"Waltrip, Joseph",Eliza Jane Hall,"Waltrip, Joseph",Eliza Jane Hall,4-Oct-41,04-OCT-41,True,Samuel S. Pepper,S. S. Pepper,MG,MG,OFFICIAL_ORIGINAL
+195,CCM-1841-0141,11.857,"Weaver, Katharine",John Winkleback,"Weaver, Katharine",John Winkleblack,3-Mar-41,03-MAR-41,True,S. B. Shelledy,S. B. Slelledy,JP,JP,LASTNAME2; OFFICIAL_ORIGINAL
+196,CCM-1841-0142,12.0,"Wells, Sarah",Josephus Walters,"Wells, Sarah",Josephus Walters,4-Jan-41,04-JAN-41,True,David Winkler,David Winkler,JP,JP,
+197,CCM-1841-0143,12.0,"White, James",Sarah Cox,"White, James",Sarah Cox,1-Apr-41,01-APR-41,True,Guilford Dudley,Guilford Dudley,JP,JP,
+198,CCM-1841-0144,12.0,"Williams, Constant",Mary Reynolds (Mrs.),"Williams, Constant",Mary Reynolds (Mrs.),25-Nov-41,25-NOV-41,True,Hull Tower,Hull Tower,MG,MG,
+199,CCM-1841-0145,12.0,"Willson, Isaac",Rebecca Ashby,"Willson, Isaac",Rebecca Ashby,4-Feb-41,04-FEB-41,True,Samuel S. Pepper,Samuel S. Pepper,PG,PG,
+200,CCM-1841-0146,12.0,"Wilson, Marcus",Jane Gillett,"Wilson, Marcus",Jane Gillett,26-Aug-41,26-AUG-41,True,Daniel Barham,Daniel Barham,MG,MG,
+201,CCM-1841-0147,12.0,"Winkleback, John",Katharine Weaver,"Winkleback, John",Katharine Weaver,4-Mar-41,04-MAR-41,True,S. B. Shelledy,S. B. Shelledy,JP,JP,
+202,CCM-1841-0148,12.0,"Wisely, James",Mary Ann Fraise,"Wisely, James",Mary Ann Fraise,14-Feb-41,14-FEB-41,True,James Ward,James Ward,JP,JP,
+203,CCM-1841-0149,12.0,"Woodall, John",Rachel Minor,"Woodall, John",Rachel Minor,30-Sep-41,30-SEP-41,True,Elza Nay,Elza Nay,MG,MG,
+204,CCM-1841-0150,12.0,"Woodson, William A.",Estaline M. Erwin,"Woodson, William A.",Estaline M. Erwin,8-Apr-41,08-APR-41,True,James Gill,James Gill,JP,JP,
+205,CCM-1841-0151,11.667,"Wright, Benjamin",Mariah Phipps,"Wright, Benjamin",Moriah Phipps,14-Jan-41,14-JAN-41,True,Hull Tower,Hull Tower,MG,MG,FIRSTNAME2
+206,CCM-1841-0152,12.0,"Zimmerman, Elizabeth",William B. Mitchell,"Zimmerman, Elizabeth",William B. Mitchell,23-Nov-41,23-NOV-41,True,Samuel Hoge,Samuel Hoge,JP,JP,

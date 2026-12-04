@@ -1,0 +1,30 @@
+﻿pair,record_a,record_b,indexed_a,indexed_b,date_a,date_b,date_equal,source_verified,name_similarity,exact_reversed_names,officiant_a,officiant_b,suffix_a,suffix_b,review_priority
+3,CCM-1841-0003,CCM-1841-0025,"Anderson, Benjamin / Lieutitia F. Black","Black, Lieutitia F. / Benjamin Anderson",30-SEP-41,28-SEP-41,False,False,95.9,False,S. C. Ashmore,S. C. Ashmore,JP,Jp,SOURCE_DATE_CHECK
+5,CCM-1841-0005,CCM-1841-0145,"Asby, Rebecca / Isaac Willson","Willson, Isaac / Rebecca Ashby",03-FEB-41,04-FEB-41,False,False,95.8,False,Samuel S. Pepper,Samuel S. Pepper,MG,PG,SOURCE_DATE_CHECK
+6,CCM-1841-0006,CCM-1841-0068,"Austin, Benjamin / Elisabeth Dyer","Dyer, Élisabeth / Benjamin Austin",05-JAN-41,04-JAN-41,False,False,99.3,False,Standley B. Walker,Standley B. Walker,MG,NULL,SOURCE_DATE_CHECK
+7,CCM-1841-0007,CCM-1841-0167,"Bailey, Mary / Reubin A. Gesner","Gesner, Reubin A. / Mary Bailey",06-APR-41,6-Apr-41,True,False,96.2,False,H. C. Dunbar,Henry C. Dunbar,JP,JP,LOW
+8,CCM-1841-0008,CCM-1841-0069,"Barker, Thomas / Sarah Eason","Eaton, Sarah / Thomas Baker",28-OCT-41,27-SEP-41,False,False,88.9,False,John Goodman,John Goodman,ECC,MG,SOURCE_DATE_CHECK
+10,CCM-1841-0010,CCM-1841-0077,"Baugher, Emily Jame / Anderson McCommie","McCommie, Anderson / Emily Jane Baugher",27-MAY-41,03-JUN-41,False,False,98.7,False,Wm. Walker,Wm. Walker,JP,JP,SOURCE_DATE_CHECK
+14,CCM-1841-0014,CCM-1841-0039,"Beel, Thomas / Nancy E. Campbell","Campbell, Nancy E. / Thomas Bell",23-DEC-41,21-DEC-41,False,False,90.5,False,D. Barham,D. Barham,MG,MG Bapt.,SOURCE_DATE_CHECK
+19,CCM-1841-0019,CCM-1841-0060,"Berry, Julia Ann / Nathaniel C. Dobbs","Dobbs, Nathaniel C. / Julia Ann Berry",03-SEP-41,05-SEP-41,False,False,88.5,False,James Ewart,James Ewart,JP,JP,SOURCE_DATE_CHECK
+20,CCM-1841-0020,CCM-1841-0132,"Berry, Katharine / Dilard Tully","Tully, Dillard / Katharine Berry",13-AUG-41,15-AUG-41,False,False,99.1,False,J. Goodwin,J. Goodwin,MG ECC,ECC,SOURCE_DATE_CHECK
+21,CCM-1841-0021,CCM-1841-0058,"Bevers, Leleen / Charlota Dehart","Dehart, Charlota / (Mrs.)Leleen J. Bevers",01-APR-41,27-MAR-41,False,False,97.0,False,J. Gruwell,J. Gruwell,JP,JP,SOURCE_DATE_CHECK
+25,CCM-1841-0026,CCM-1841-0092,"Bliss, Margaret Ann / Thomas J. zullin","Mullin, Thomas J / Margaret Ann Bliss",13-JAN-41,13-JAN-41,True,False,93.7,False,Thos. Jeffris,Thos. Jeffris,JP,JP,LOW
+26,CCM-1841-0027,CCM-1841-0053,"Bloyer, Elizabeth / Isaac N. Craig","Craig, Isaac N. / Elizabeth Royer",01-JUL-41,01-JUL-41,True,False,89.6,False,Henry C. Dunbar,Henry C. Dunbar,JP,JP,LOW
+33,CCM-1841-0034,CCM-1841-0082,"Brook, Alfred J.L. / Mary Mitchel","Mitchel, Mary / Alfred J.L. Brook",08-APR-41,07-APR-41,False,False,92.0,False,John McDonald,John McDonald,UDM,VDM,SOURCE_DATE_CHECK
+36,CCM-1841-0037,CCM-1841-0090,"Campbell, Alphia C / William N. Morrison","Morrisson, William N / Alphia C Campbell",03-AUG-41,05-AUG-41,False,False,95.0,False,John McDonald,John McDonald,MG,MG,SOURCE_DATE_CHECK
+39,CCM-1841-0041,CCM-1841-0099,"Carpenter, Jane / Leroy Pierce","Pervis (Pierce), Leroy / Jane Carpenter",16-JAN-41,31-JAN-41,False,False,87.3,False,James Gill,James Gill,JP,jp,SOURCE_DATE_CHECK
+44,CCM-1841-0047,CCM-1841-0138,"Chasteen, Jesse / Cibby Walton","Walton, Cibby / Jesse B. S. Chasteen",09-NOV-41,01-NOV-41,False,False,98.0,False,Wm. Wallace,Wm. Wallace,JP,JP,SOURCE_DATE_CHECK
+46,CCM-1841-0050,CCM-1841-0073,"Cottingham, John JI / Sarah Jane Mann","Mann, Sarah Jane / John J Cottinham",09-MAR-41,26-FEB-41,False,False,96.9,False,James Gill,James Gill,JP,JP,SOURCE_DATE_CHECK
+50,CCM-1841-0059,CCM-1841-0114,"Dejarnett, Julia Ann / Charles Sawyer Jr.","Sawyer, Charles Jr / Julia Ann Dejarnett",09-FEB-41,09-FEB-41,True,False,93.1,False,Wm. Allison,Wm. Allison,NULL, ,LOW
+52,CCM-1841-0063,CCM-1841-0139,"Driskill, Christina / (Mrs.)-Lewis Walton","Walton, Lewis / Christina Driskill",18-JAN-41,21-JAN-41,False,False,97.2,False,Henry C. Dunbar,Henry C. Dunbar,JP,JP,SOURCE_DATE_CHECK
+54,CCM-1841-0066,CCM-1841-0070,"Dugger, William / Katharine Jane Logan","Logan, Katharine Jane / William Dugger",20-OCT-41,16-OCT-41,False,False,87.0,False,J. Gruwell,J. Gruwell,JP,JP,SOURCE_DATE_CHECK
+58,CCM-1841-0078,CCM-1841-0181,"McIntosh, Cintha Ann / Aaron Hood","Hood, Aaron / Cinthia Ann McIntosh",03-APR-41,8-Apr-41,False,False,99.4,False,William H. Martin,William H. Martin, ,,SOURCE_DATE_CHECK
+60,CCM-1841-0080,CCM-1841-0097,"Miller, Harriet B / John F Parcels","Pareels, John F / Harriet R Miller",05-MAY-41,05-MAY-41,True,False,93.1,False,Thos. Threlkeld,Thos.Threlkeld,MG,LD,LOW
+66,CCM-1841-0089,CCM-1841-0106,"Morris, Cilia (Mrs) / Othniel Preston","Preston, Othniel / Mrs. Cilia Morris",16-JUN-41,16-JUN-41,True,False,95.5,False,William Stewart,William Stewart,JP,JP,LOW
+69,CCM-1841-0095,CCM-1841-0127,"Noblett, William / Elizabeth Stuck","Stuck, Elizabeth / WWilliam Noblett",06-JUN-41,02-JUN-41,False,False,99.2,False,William Stewart,William Stewart,JP,JP,SOURCE_DATE_CHECK
+70,CCM-1841-0096,CCM-1841-0122,"Osbourn, William / Nancy Stimman","Stimman, Nancy / William Osburn",23-DEC-41,14-DEC-41,False,False,97.1,False,Hawkins Fuller,Hawkins Fuller,JP,JP,SOURCE_DATE_CHECK
+71,CCM-1841-0101,CCM-1841-0154,"Petters, Martha / William Elless","Elless, William / Martha Peters",12-JUL-41,15-Jul-41,False,False,97.1,False,J. Gruwell,J. Gruwell,JP,JP,SOURCE_DATE_CHECK
+73,CCM-1841-0103,CCM-1841-0151,"Phipps, Maria / Benjamin Wright","Wright, Benjamin / Moriah Phipps",08-JAN-41,14-JAN-41,False,False,96.7,False,Hull Tower,Hull Tower,MG,MG,SOURCE_DATE_CHECK
+76,CCM-1841-0110,CCM-1841-0144,"Reynolds, Mary (Mrs) / Constant Williams","Williams, Constant / Mary Reynolds (Mrs.)",25-NOV-41,25-NOV-41,True,False,90.7,False,Hull Tower,Hull Tower,MG,MG,LOW
+87,CCM-1841-0141,CCM-1841-0147,"Weaver, Katharine / John Winkleblack","Winkleback, John / Katharine Weaver",03-MAR-41,04-MAR-41,False,False,98.2,False,S. B. Slelledy,S. B. Shelledy,JP,JP,SOURCE_DATE_CHECK

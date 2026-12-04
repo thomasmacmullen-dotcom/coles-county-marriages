@@ -1,0 +1,7 @@
+﻿MARRIAGE,RECORD_ID,RECIPROCAL_RECORD_ID,PRINTED_DATE,RECIPROCAL_PRINTED_DATE,OLD_FLAG,NEW_FLAG,EVIDENCE,STATUS
+Allen / Moore,CCM-1841-0001,CCM-1841-0085,28-May-41,26-May-41,OK,SOURCE_DATE_CONFLICT_VERIFIED,"1976 publication, both indexed entries transcribed by user",VERIFIED
+Allen / Moore,CCM-1841-0085,CCM-1841-0001,26-May-41,28-May-41,OK,SOURCE_DATE_CONFLICT_VERIFIED,"1976 publication, both indexed entries transcribed by user",VERIFIED
+Ames / Stinson,CCM-1841-0002,CCM-1841-0123,7-Jul-41,5-Jul-41,OK,SOURCE_DATE_CONFLICT_VERIFIED,"1976 publication, both indexed entries transcribed by user",VERIFIED
+Ames / Stinson,CCM-1841-0123,CCM-1841-0002,5-Jul-41,7-Jul-41,OK,SOURCE_DATE_CONFLICT_VERIFIED,"1976 publication, both indexed entries transcribed by user",VERIFIED
+Barnet / Patton,CCM-1841-0009,CCM-1841-0098,23-Nov-41,25-Nov-41,OK,SOURCE_DATE_CONFLICT_VERIFIED,"1976 publication, both indexed entries transcribed by user",VERIFIED
+Barnet / Patton,CCM-1841-0098,CCM-1841-0009,25-Nov-41,23-Nov-41,OK,SOURCE_DATE_CONFLICT_VERIFIED,"1976 publication, both indexed entries transcribed by user",VERIFIED

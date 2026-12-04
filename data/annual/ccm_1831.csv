@@ -1,0 +1,57 @@
+﻿LASTNAME1,FIRSTNAME1,FIRSTNAME2,LASTNAME2,MARRIAGE_DATE_ORIGINAL,MARRIAGE_DATE_NORMALIZED,DATE_REVIEW_FLAG,OFFICIAL_ORIGINAL,OFFICIAL_NORMALIZED,SUFFIX
+Anglin,Elisha,Catherine,Duty,21-SEP-31,1831-09-21,OK,John Parker,John Parker,RMG
+Baker,Suton,Bitha,Preston,31-MAR-31,1831-03-31,OK,James Graham,James Graham,MG
+Berry,Elizabeth W.,Henry,Sargent,11-DEC-31,1831-12-11,OK,Samuel Ashmore,Samuel Ashmore,JP
+Brown,James Y.,Elizabeth,Glasscock,24-NOV-31,1831-11-24,OK,James P. Jones,James P. Jones,JP
+Cann,James,Mary,Richeson,09-JUN-31,1831-06-09,OK,Wm. Barnes,William Barnes,JP
+Campbell,George,Elizabeth,Collins,14-SEP-31,1831-09-14,OK,George West,George West,RMG
+Clark,Angeline,John H.,Modrall,21-JUN-31,1831-06-21,OK,George West,George West,RMG
+Clayton,Thomas,Amelia,Grace,07-DEC-31,1831-12-07,OK,Samuel Ashmore,Samuel Ashmore,JP
+Collins,Elizabeth,George,Campbell,14-SEP-31,1831-09-14,OK,George West,George West,RMG
+Cunningham,Polly,Jacob,Slovet,31-MAR-31,1831-03-31,OK,James Graham,James Graham,LD
+Doughty,James,Polly,Teel,14-APR-31,1831-04-14,OK,Wm. Martin,William Martin,RM
+Doughty,Sally,Van S.,Eastin,20-MAY-31,1831-05-20,OK,Abram H. Hollis,Abram H. Hollis,RM
+Drake,William,Mary,Gilstrap,24-JUL-31,1831-07-24,OK,Wm. Martin,William Martin,RMG
+Duty,Catherine,Elisha,Anglin,21-SEP-31,1831-09-21,OK,John Parker,John Parker,RMG
+Eastin,Van S.,Sally,Doughty,20-MAY-31,1831-05-20,OK,Abram H. Hollis,Abram H. Hollis,RM
+Ellington,Nathan,Fanny Mariah,Yocum,29-SEP-31,1831-09-29,OK,James Graham,James Graham,LD
+Fleming,John,Matilda,Neel,20-OCT-31,1831-10-20,OK,Daniel Barham,Daniel Barham,RM
+Fuller,Margaret,Samuel W.,Goodrich,22-JUN-31,1831-06-22,OK,Frederick Shoot,Frederick Shoot,RM
+Gibbs,Elias,Angeline,Needham,17-FEB-31,1831-02-17,OK,Rob't. Miller,Robert Miller,Esq
+Gilstrap,Mary,William,Drake,24-JUL-31,1831-07-24,OK,Wm. Martin,William Martin,RMG
+Glasscock,Elizabeth,James Y.,Brown,24-OCT-31,1831-10-24,OK,James P. Jones,James P. Jones,JP
+Goodrich,Samuel W.,Margaret,Fuller,22-JUN-31,1831-06-22,OK,Frederick Shoot,Frederick Shoot,RM
+Grace,Amelia,Thomas,Clayton,07-DEC-31,1831-12-07,OK,Samuel Ashmore,Samuel Ashmore,JP
+Groves,Permelia I.,Charles,Schammahorn,10-JUN-31,1831-06-10,OK,John Parker,John Parker,RMG
+Jenkins,Elizabeth,Write,Williams,03-JUL-31,1831-07-03,OK,John Parker,John Parker,RMG
+Jones,John G.,Mary,White,13-JUL-31,1831-07-13,OK,Levi Jordan,Levi Jordan,JP
+Lane,William,Mary,Wilkey,10-MAR-31,1831-03-10,OK,Frederick Shoot,Frederick Shoot,RM
+Lee,Ichabod,Angeline,Parker,13-NOV-31,1831-11-13,OK,Stanley B. Walker,Standley B. Walker,
+Lindley,Polly,Hiram,Little,05-JUN-31,1831-06-05,OK,Geo. M. Hanson,George M. Hanson,LD
+Little,Hiram,Polly,Lindley,05-JUN-31,1831-06-05,OK,Geo. M. Hanson,George M. Hanson,LD
+Long,Agnes,James,Williams,21-FEB-31,1831-02-21,OK,Daniel Barham,Daniel Barham,RM
+Modrall,John H.,Angeline,Clark,21-JUN-31,1831-06-21,OK,George West,George West,RMG
+Needham,Angeline,Elias,Gibbs,27-FEB-31,1831-02-27,OK,Rob't. Miller,Robert Miller,Esq.
+Neel,Elizabeth,John,Tuggle,04-AUG-31,1831-08-04,OK,Geo. M. Hanson,George M. Hanson,LD
+Neel,Matilda,John,Fleming,20-OCT-31,1831-10-20,OK,Daniel Barham,Daniel Barham,RM
+Odell,Jacob,Lucinda,White,20-DEC-31,1831-12-20,OK,Robert Miller,Robert Miller,JP
+Parker,Angeline,Ichabod,Lee,13-NOV-31,1831-11-13,OK,Stanley B. Walker,Standley B. Walker,
+Preston,Bitha,Suton,Baker,31-MAR-31,1831-03-31,OK,James Graham,James Graham,LD
+Rees,Elizabeth,Martin,Rees,19-JUN-31,1831-06-19,OK,Frederick Shoot,Frederick Shoot,RM
+Rees,Martin,Elizabeth,Rees,21-SEP-31,1831-09-21,OK,Frederick Shoot,Frederick Shoot,RM
+Richeson,Mary,James,Cann,09-JUN-31,1831-06-09,OK,Wm. Barnes,William Barnes,JP
+Sargent,Henry,Elizabeth W.,Berry,11-DEC-31,1831-12-11,OK,Samuel Ashmore,Samuel Ashmore,JP
+Schammahorn,Charles,Permelia I.,Groves,10-JUN-31,1831-06-10,OK,John Parker,John Parker,RMG
+Slovet,Jacob,Polly,Cunningham,31-MAR-31,1831-03-31,OK,James Graham,James Graham,LD
+Stewart,Patence,Vincent,Strader,31-DEC-31,1831-12-31,OK,Frederick Shoot,Frederick Shoot,PG
+Stewart,Sally,Rawley,Strader,10-MAR-31,1831-03-10,OK,Frederick Shoot,Frederick Shoot,PG
+Strader,Rawley,Sally,Stewart,10-MAR-31,1831-03-10,OK,Frederick Shoot,Frederick Shoot,PG
+Strader,Vincent,Patence,Stewart,31-DEC-31,1831-12-31,OK,Frederick Shoot,Frederick Shoot,PG
+Teel,Polly,James,Doughty,14-APR-31,1831-04-14,OK,Wm. Martin,William Martin,RM
+Tuggle,John,Elizabeth,Neel,04-AUG-31,1831-08-04,OK,Geo. M. Hanson,George M. Hanson,LD
+White,Lucinda,Jacob,Odell,20-DEC-31,1831-12-20,OK,Robert Miller,Robert Miller,JP
+White,Mary,John G.,Jones,13-JUL-31,1831-07-13,OK,Levi Jordan,Levi Jordan,JP
+Wilkey,Mary,William,Lane,10-MAR-31,1831-03-10,OK,Frederick Shoot,Frederick Shoot,RM
+Williams,James,Agnes,Long,21-FEB-31,1831-02-21,OK,Daniel Barham,Daniel Barham,RM
+Williams,Write,Elizabeth,Jenkins,03-JUL-31,1831-07-03,OK,John Parker,John Parker,MG
+Yocum,Fanny Mariah,Nathan,Ellington,29-SEP-31,1831-09-29,OK,James Graham,James Graham,LD

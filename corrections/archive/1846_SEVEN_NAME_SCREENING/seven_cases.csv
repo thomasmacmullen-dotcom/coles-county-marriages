@@ -1,0 +1,8 @@
+record_id_a,record_id_b,marriage,priority,entry_a_issue,entry_b_reference,recommended_action
+CCM-1846-0010,CCM-1846-0169,Black / Elum,HIGH: field placement,FIRSTNAME2=Esther; LASTNAME2=Maria Elum,Reciprocal: Esther Marie Elum,Check printed Black entry; probable bride given-name/surname split error
+CCM-1846-0020,CCM-1846-0068,Graham / Olmsted,MEDIUM: surname spelling,Olmsted,Olmstead,Check printed entries if exact indexed surname desired; preserve if source differs
+CCM-1846-0088,CCM-1846-0170,Taylor / Enyeart,MEDIUM: surname spelling,Enyeart,Enyart,Check printed entries if exact indexed surname desired; preserve if source differs
+CCM-1846-0091,CCM-1846-0044,Thomas / Larue,LOW: given-name spelling,Elizabeth,Elisabeth,No immediate check needed; do not silently harmonize
+CCM-1846-0099,CCM-1846-0130,Wallace / Busby,HIGH: field placement,FIRSTNAME2=Harriet; LASTNAME2=Ellen Busby,Reciprocal: Harriett Ellen Busby,Check printed Wallace entry; probable bride given-name/surname split error
+CCM-1846-0107,CCM-1846-0124,White / Price,HIGH: field placement,FIRSTNAME2=Beni White; LASTNAME2=Jr,"Reciprocal: White, Beni / Mary Price",Check printed Price entry; White should be surname and Jr likely suffix
+CCM-1846-0113,CCM-1846-0181,Wilds / Gillenwaters,MEDIUM: surname spelling,Gillinwaters,Gillenwaters,Check printed entries if exact indexed surname desired; preserve if source differs

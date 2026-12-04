@@ -1,0 +1,189 @@
+﻿LASTNAME1,FIRSTNAME1,FIRSTNAME2,LASTNAME2,MARRIAGE_DATE_ORIGINAL,MARRIAGE_DATE_NORMALIZED,DATE_REVIEW_FLAG,OFFICIAL_ORIGINAL,OFFICIAL_NORMALIZED,SUFFIX
+Abbott (Mrs.),Lucinda,Alexander,Montgomery,4-MAR-44,1844-03-04,OK,John M. Wood,John M. Wood,MG
+Adams,Susan,James A.,Hutton,18-AUG-44,1844-08-18,SOURCE_DATE_CONFLICT_VERIFIED,Robert Graham,Robert Graham,MG
+Adkins,John M.,Frances Ann,Woodson,20-NOV-44,1844-11-20,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+Adkins,Nancy,Joseph,Lewis,20-NOV-44,1844-11-20,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+Ashby Jr.,John,Mary M.,Barrick,20-JAN-44,1844-01-20,OK,S. S. Pepper,S. S. Pepper,MECC
+Ashmore,Hezekiah Andrew S.,Dorcas Rachel,Newman,21-FEB-44,1844-02-21,OK,James Ashmore,James Ashmore,MG
+Austin,Candis,Felix R.,Parker,4-JUN-44,1844-06-04,OK,William Gilman,William Gilman,JP
+Austin,Nathan,Harriet,Walker,21-JAN-44,1844-01-21,OK,John Dougherty,John Dougherty,MG
+Balch,William B.,Mary Ann,Faris,12-NOV-44,1844-11-12,OK,J. Bennet,J. Bennet,VDM
+Barker,Caroline,George P.,White,18-NOV-44,1844-11-18,OK,Hugh N. Patterson,Hugh N. Patterson,MG
+Barnett,Sally Ann,John,Brown,4-SEP-44,1844-09-04,OK,Jas. M. Bagley,James F. Bagley,JP
+Barnham,Julia Ann,Isaac,Chowning,25-MAR-44,1844-03-25,SOURCE_DATE_CONFLICT_VERIFIED,Daniel Barham,Daniel Barham,MG BC
+Barrick,Mary M.,John,Ashby Jr.,20-JAN-44,1844-01-20,OK,S. S. Pepper,Samuel S. Pepper,MG
+Barton,Stephen,Eliza Ann,Curtis,23-MAY-44,1844-05-23,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Beals,Jesse,Mary Ann,Horton,12-DEC-44,1844-12-12,SOURCE_DATE_CONFLICT_VERIFIED,Benjamin S. Bole,Benjamin S. Bole,MG
+Biggs,Jane,Elija,Stivers,27-JUL-44,1844-07-27,OK,G. Dudley,G. Dudley,JP
+Black,Rachel W.,H. W.,Chapman,25-SEP-44,1844-09-25,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+Boothley,Josiah S.,Elizabeth,Peyton,26-NOV-44,1844-11-26,OK,J. Chamberland,J. Chamberland,MG
+Botkin,David,Sarah Ann,Campbell,22-MAR-44,1844-03-22,OK,Mathew Baker,Matthew Baker,UDM
+Bovell,Esther,Eli S.,Thayer,17-SEP-44,1844-09-17,SOURCE_DATE_CONFLICT_VERIFIED,John McDonald,John McDonald,MG VDM
+Boville,James H.,Frances,Glass,27-AUG-44,1844-08-27,OK,John McDonald,John McDonald,MG VDM
+Brandenburge,James,Nety,Cooper,25-JAN-44,1844-01-25,OK,J. M. Hulin,J. M. Hulin,JP
+Brown,John,Sally Ann,Barnett,4-SEP-44,1844-09-04,OK,Jas. M. Bagley,James M. Bagley,JP
+Brody,James,Jane,Wilson,11-MAR-44,1844-03-11,OK,William Gilman,William Gilman,JP
+Brooks,Robert A.,Dorcas D.,Lilly,3-JUN-44,1844-06-03,OK,John A. Steele,John A. Steele,
+Campbell,John Jackson,Anna Allen,Wallingsford,16-FEB-44,1844-02-16,OK,Thomas Jeffris,Thomas Jeffris,JP
+Campbell,Sarah Ann,David,Botkin,22-MAR-44,1844-03-22,OK,Mathew Baker,Matthew Baker,MG VDM
+Carter,Jane,Caleb (Samuel),Reed,22-FEB-44,1844-02-22,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Carver,Anson,Mary,Shafer,12-JUN-44,1844-06-12,SOURCE_DATE_CONFLICT_VERIFIED,Peter Garrison,Peter Garrison,JP
+Cassidy,Daniel S.,Abigail,Parker,17-OCT-44,1844-10-17,OK,not given,,
+Cavins,Sarah Ann,William,Moffett,21-DEC-44,1844-12-21,OK,Wm. Allison,William Allison,
+Cooper,Nety,James,Brandenburge,25-JAN-44,1844-01-25,OK,J. M. Hulin,James Hulin,JP
+Chadwell,Charles,Margaret,Sperry,13-JAN-44,1844-01-13,OK,H. C. Blundell,H. C. Blundell,LE
+Chapman,H. W.,Rachel W.,Black,25-SEP-44,1844-09-25,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+Chowning,Isaac,Julia Ann,Barnham,26-MAR-44,1844-03-26,SOURCE_DATE_CONFLICT_VERIFIED,Daniel Barham,Daniel Barham,MG BC
+Cochran,William C.,Ruth Maria,Wood,5-OCT-44,1844-10-05,SOURCE_DATE_CONFLICT_VERIFIED,Isaac Gruwell,Isaac Gruwell,JP
+Coleman,Phebe,John,Patter,9-JUL-44,1844-07-09,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+Collins,Daniel,Hannah,Pain,25-SEP-44,1844-09-25,OK,Thomas M. Creighton,Thomas M. Creighton,JP
+Collins,Fanny,Curtis,Wilson,13-JUL-44,1844-07-13,OK,John Hopping,John Hopping,JP
+Collins,Mary,Daniel R.,McAlister,8-FEB-44,1844-02-08,OK,Thomas M. Creighton,Thomas M. Creighton,
+Cooper,Larkin,Delinda,Johnson,8-NOV-44,1844-11-08,SOURCE_DATE_CONFLICT_VERIFIED,Peter Garrison,Peter Garrison,JP
+Curtis,Eliza Ann,Stephen,Barton,23-MAY-44,1844-05-23,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Curtis,Philander,Elizabeth Ann,Modrell,15-JAN-44,1844-01-15,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+Devore,Hannah,Isaac,Long,19-SEP-44,1844-09-19,SOURCE_DATE_CONFLICT_VERIFIED,S. B. Ross,S. B. Ross,MG LDMEC
+Dyer,Levina,Burvill,Miller,2-OCT-44,1844-10-02,OK,Peter Garrison,Peter Garrison,JP
+Elder,William,Jane,Osburn,22-JAN-44,1844-01-22,OK,G. M. Hanson,George M. Hanson,MG
+Ellis,John,Susan,McIntosh,11-JUN-44,1844-06-11,OK,not given,,
+Ervin,Eleanor,Dennis,Lewis,15-MAR-44,1844-03-15,OK,Guilford Dudley,Guilford Dudley,JP
+Ervin,Sabina,William,Stephens,30-MAR-44,1844-03-30,OK,William Gilman,William Gilman,JP
+Faris,Mary Ann,William B.,Balch,12-NOV-44,1844-11-12,OK,J. Bennet,J. Bennet,MG VDM
+Flint,Elizabeth,Jesse,Jackson,29-AUG-44,1844-08-29,OK,William Gilman,William Gilman,JP
+Fuquay,Henry,Harriet,Sumner,19-FEB-44,1844-02-19,OK,William Gilman,William Gilman,JP
+Gaston,Ovilla (Orville),Harvey W.,Peters,23-AUG-44,1844-08-23,OK,Wm. D. Watson,William D. Watson,MG
+Gerkin,Ammarhine,Samuel,Pipher,11-JUL-44,1844-07-11,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Gesner,Mariah,Owen,Sweeney (Seeney),14-MAR-44,1844-03-14,OK,William Gilman,William Gilman,JP
+Gibbs,William,Sarah,Miller,4-APR-44,1844-04-04,OK,R. M. Newport,Richard M. Newport,MG
+Gillinwaters,John,Matilda,Knowles,22-AUG-44,1844-08-22,OK,Benjamin S. Bole,Benjamin S. Bole,MG
+Glass,Frances,James H.,Boville,27-AUG-44,1844-08-27,OK,John McDonald,John McDonald,MG
+Glasscock,Kimball,Margaret,Reat,31-JAN-44,1844-01-31,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Gorden,Elizabeth C.,John,Phipps,19-DEC-44,1844-12-19,OK,Daniel Barham,Daniel Barham,MG BC
+Graham,Alpheus N.,Mary Ann,Sousely,1-JAN-44,1844-01-01,SOURCE_DATE_CONFLICT_VERIFIED,Henry C. Dunbar,Henry C. Dunbar,JP
+Green,Mary,Abraham,Wiggs,16-JUN-44,1844-06-16,SOURCE_DATE_CONFLICT_VERIFIED,Peter Garrison,Peter Garrison,JP
+Griffin,James A.,Susannah,Lansdown,14-JUN-44,1844-06-14,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+Hagins,John,Emily Jane,Walton,9-APR-44,1844-04-09,OK,J. Hopping,John Hopping,JP
+Hawkins,Oliver D.,Mary,Lafler (Safler),21-MAR-44,1844-03-21,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Henson,Gideon,Elizabeth,Wibely (Mrs.),7-OCT-44,1844-10-07,OK,Wm. D. Watson,William D. Watson,MG
+Haxton,Prudence,William A.,Taylor,26-SEP-44,1844-09-26,OK,Daniel Barham,Daniel Barham,MG BC
+Highland,Robert,Agnes,Williams,24-OCT-44,1844-10-24,OK,Daniel Barham,Daniel Barham,MG BC
+Hopper,Uriah,Nancy,Peyton,4-MAR-44,1844-03-04,OK,G. M. Hanson,George M. Hanson,LD
+Horton,Mary Ann,Jesse,Beals,11-DEC-44,1844-12-11,SOURCE_DATE_CONFLICT_VERIFIED,Benjamin S. Bole,Benjamin S. Bole,MG
+Hughbanks,Margaret,Isaac,White,18-SEP-44,1844-09-18,SOURCE_DATE_CONFLICT_VERIFIED,Robert Graham,Robert Graham,MG MEC
+Hutton,James A.,Susan,Adams,19-AUG-44,1844-08-19,SOURCE_DATE_CONFLICT_VERIFIED,Robert Graham,Robert Graham,MG MEC
+Jackson,Jesse,Elizabeth,Flint,29-AUG-44,1844-08-29,OK,William Gilman,William Gilman,JP
+Johnson,Delinda,Larkin,Cooper,18-NOV-44,1844-11-18,SOURCE_DATE_CONFLICT_VERIFIED,Peter Garrison,Peter Garrison,JP
+Kelly,"James, Jr",Elizabeth C.,Sullivan,25-DEC-44,1844-12-25,OK,Robert S. Mills,Robert S. Mills,Esq. Jp
+Keyes,Irsula,Isaiah,Moody,27-AUG-44,1844-08-27,OK,Wm. G. Gordon,William G. Gordon,
+Kies,Elizabeth C.,William,Killar,13-FEB-44,1844-02-13,OK,Wm. Gilmore,William Gilmore,JP
+Killar,William,Elizabeth C.,Kies,13-FEB-44,1844-02-13,OK,Wm. Gilmore,William Gilmore,JP
+Knowles,Matilda,John,Gillinwaters,22-AUG-44,1844-08-22,OK,Benjamin S. Bole,Benjamin S. Bole,MG
+Koontz (Mrs.),Elvira T.,Lewis,Walker,9-JUL-44,1844-07-09,OK,William Gilman,William Gilman,JP
+Lafler (Safler),Mary,Oliver D.,Hawkins,21-MAR-44,1844-03-21,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Langston,Rachel,Robert,Rightsell,4-NOV-44,1844-11-04,OK,Wm. Allison,William Allison,
+Lansdown,Susannah,James A.,Griffin,14-JUN-44,1844-06-14,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+Laughlin,Milvena,Amos L.,Varnness,11-SEP-44,1844-09-11,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+Leming,Martha Ann,Joseph,McMorris,22-NOV-44,1844-11-22,OK,J. M. Hulin,J. M. Hulin,JP
+Lewis,Dennis,Eleanor,Ervin,15-MAR-44,1844-03-15,OK,Guilford Dudley,Guilford Dudley,JP
+Lewis,Joseph,Nancy,Adkins,20-NOV-44,1844-11-20,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+Lewis,William Jackson,Mary,Morgan,1-MAY-44,1844-05-01,OK,J. M. Eastin,J. M. Eastin,JP
+Lilly,Dorcas D.,Robert A.,Brooks,3-JUN-44,1844-06-03,OK,John A. Steele,John A. Steele,
+Linder,Lettisha,M.C.,Rightsell,29-AUG-44,1844-08-29,OK,William Gilman,William Gilman,JP
+Long,Isaac,Hannah,Devore,22-SEP-44,1844-09-22,SOURCE_DATE_CONFLICT_VERIFIED,S. B. Ross,S. B. Ross,LDMC
+Lough,William,Elizabeth C.,Parcels,11-SEP-44,1844-09-11,OK,Robert S. Mills,Robert S. Mills,JP
+Lytle,Samuel L.,Margaret,Price,14-DEC-44,1844-12-14,OK,J. M. Hulin,J. M. Hulin,JP
+McAlister,Daniel R.,Mary,Collins,8-FEB-44,1844-02-08,OK,Thomas M. Creighton,Thomas M. Creighton,
+McAlister,Eliza,James,Walton,28-SEP-44,1844-09-28,OK,J. M. Moddrell,John M. Modrell,JP
+McCullough,Nancy Ann,Andrew Jackson Samuel,Sutton,12-AUG-44,1844-08-12,OK,Wm. G. Gordon,William G. Gordon,
+McGahan,Eliza,Andrew B.,Woodson,11-SEP-44,1844-09-11,OK,Mathew Baker,Matthew Baker,MG VDM
+McIntosh,Susan,John,Ellis,11-JUN-44,1844-06-11,OK,not given,,
+McMorris,Joseph,Martha Ann,Leming,22-NOV-44,1844-11-22,OK,J. M. Hulin,J. M. Hulin,JP
+Merrifield,John C.,Hannah,Mullen,10-FEB-44,1844-02-10,OK,C. F. Scranton,Charles F. Scranton,JP
+Miller,Burvill,Levina,Dyer,2-OCT-44,1844-10-02,OK,Peter Garrison,Peter Garrison,JP
+Miller,Sarah,William,Gibbs,4-APR-44,1844-04-04,OK,R. M. Newport,Richard M. Newport,MG
+Mitchell,William T.,Teileta,Shipley,23-AUG-44,1844-08-23,OK,James Ashmore,James Ashmore,MG
+Modrell,Elizabeth Ann,Philander,Curtis,15-JAN-44,1844-01-15,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+Moffett,William,Sarah Ann,Cavins,21-DEC-44,1844-12-21,OK,Wm. Allison,William Allison,
+Montgomery,Alexander,Lucinda,Abbott (Mrs.),4-MAR-44,1844-03-04,OK,John M. Wood,John M. Wood,MG
+Moody,Isaiah,Irsula,Keyes,27-AUG-44,1844-08-27,OK,Wm. G. Gordon,William G. Gordon,
+Morgan,Mary,William Jackson,Lewis,1-MAY-44,1844-05-01,OK,J. M. Eastin,John M. Eastin,JP
+Morris,Eliza,John,Walker,13-JAN-44,1844-01-13,OK,Robert S. Mills,Robert S. Mills,JP
+Mullen,Hannah,John C.,Merrifield,10-FEB-44,1844-02-10,OK,C. F. Scranton,C. F. Scranton,JP
+Munson,Sarah D.,Benjamin D.,Turney,9-OCT-44,1844-10-09,OK,R. M. Newport,R. N Newnoort,MG
+Newman,Dorcas Rachel,Hezekiah Andrew S.,Ashmore,21-FEB-44,1844-02-21,OK,James Ashmore,James Ashmore,
+Norfolk,Mary Louisa,Thomas H.,Wingate,9-MAY-44,1844-05-09,OK,John McDonald,John McDonald,MG
+Osborn,James J.,Pamelia,Sawyer,22-JAN-44,1844-01-22,OK,G. M. Hanson,George M. Hanson,MG
+Osburn,Jane,William,Elder,22-JAN-44,1844-01-22,OK,G. M. Hanson,George M. Hanson,MG
+Owens,John H.,Levicy,Sallee,25-DEC-44,1844-12-25,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Pain,Hannah,Daniel,Collins,25-SEP-44,1844-09-25,OK,Thomas M. Creighton,Thomas M. Creighton,JP
+Parcels,Elizabeth C.,William,Lough,11-SEP-44,1844-09-11,OK,Robert S. Mills,Robert S. Mills,JP
+Parker,Abigail,Daniel S.,Cassidy,17-OCT-44,1844-10-17,OK,not given,,
+Parker,Felix R.,Candis,Austin,4-JUN-44,1844-06-04,OK,William Gilman,William Gilman,JP
+Patter,John,Phebe,Coleman,9-JUL-44,1844-07-09,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+Peters,Harvey W.,Ovilla (Orville),Gaston,23-AUG-44,1844-08-23,OK,Wm. D. Watson,William D. Watson,MG
+Peyton,Elizabeth,Josiah S.,Boothley,26-NOV-44,1844-11-26,OK,J. Chamberland,J. Chamberland,MG
+Peyton,Nancy,Uriah,Hopper,4-MAR-44,1844-03-04,OK,G. M. Hanson,George M. Hanson,MG
+Phipps,John,Elizabeth C.,Gorden,19-DEC-44,1844-12-19,OK,Daniel Barham,Daniel Barham,MG
+Pipher,Samuel,Ammarhine,Gerkin,11-JUL-44,1844-07-11,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Price,Margaret,Samuel L.,Lytle,14-DEC-44,1844-12-14,OK,J. M. Hulin,J. M. Hulin,JP
+Reat,Margaret,Kimball,Glasscock,31-JAN-44,1844-01-31,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Reed,Caleb (Samuel),Jane,Carter,22-FEB-44,1844-02-22,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Rennels,Armilda,William,Stone,6-MAR-44,1844-03-06,OK,J. Goodman,J. Goodman,MG
+Rennels,Thomas,Susan,Stone,20-MAR-44,1844-03-20,OK,J. Goodman,J. Goodman,MG
+Richards,James,Martha,Henson,7-OCT-44,1844-10-07,OK,Wm. D. Watson,William D. Watson,MG
+Rightsell,M.C.,Lettisha,Linder,29-AUG-44,1844-08-29,OK,William Gilman,William Gilman,JP
+Rightsell,Robert,Rachel,Langston,4-NOV-44,1844-11-04,OK,Wm. Allison,William Allison,
+Riser,Catharine,Richard,Stoddert,25-DEC-44,1844-12-25,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Sallee,Levicy,John H.,Owens,25-DEC-44,1844-12-25,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Sawyer,Pamelia,James J.,Osborn,22-JAN-44,1844-01-22,OK,G. M. Hanson,George M. Hanson,MG
+Shafer,Mary,Anson,Carver,12-JAN-44,1844-01-12,SOURCE_DATE_CONFLICT_VERIFIED,Peter Garrison,Peter Garrison,JP
+Shipley,Teileta,William T.,Mitchell,23-AUG-44,1844-08-23,OK,James Ashmore,James Ashmore,MG
+Skinner,William,Ann,Woodson (Mrs.),23-SEP-44,1844-09-23,SOURCE_DATE_CONFLICT_VERIFIED,Mathew Baker,Matthew Baker,VDM
+Smails,John,Elizabeth,Wallace (Mrs.),7-FEB-44,1844-02-07,OK,J. Hopping,John Hopping,JP
+Smith,James,Sarah,Wallingford,20-MAR-44,1844-03-20,OK,Thomas Jeffris,Thomas Jeffries,JP
+Sousely,Mary Ann,Alpheus N.,Graham,31-DEC-44,1844-12-31,SOURCE_DATE_CONFLICT_VERIFIED,Henry C. Dunbar,Henry C. Dunbar,JP
+Sperry,Margaret,Charles,Chadwell,13-JAN-44,1844-01-13,OK,H. C. Blundell,H. C. Blundell,MG
+Stephens,William,Sabina,Ervin,30-MAR-44,1844-03-30,OK,William Gilman,William Gilman,JP
+Stivers,Elija,Jane,Biggs,27-JUL-44,1844-07-27,OK,G. Dudley,G. Dudley,JP
+Stoddert,Richard,Catharine,Riser,25-DEC-44,1844-12-25,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Stone,Susan,Thomas,Rennels,20-MAR-44,1844-03-20,OK,J. Goodman,J. Goodman,MG ECC
+Stone,William,Armilda,Rennels,6-MAR-44,1844-03-06,OK,J. Goodman,J. Goodman,MG ECC
+Sullivan,Elizabeth C.,"James, Jr",Kelly,25-DEC-44,1844-12-25,OK,Robert S. Mills,Robert S. Mills,JP
+Sumner,Harriet,Henry,Fuquay,19-FEB-44,1844-02-19,OK,William Gilman,William Gilman,JP
+Sutherland,Rebecca,Charles,Wilson,6-NOV-44,1844-11-06,OK,Robert S. Mills,Robert S. Mills,JP
+Sutton,Andrew Jackson Samuel,Nancy Ann,McCullough,12-AUG-44,1844-08-12,OK,Wm. G. Gordon,William G. Gordon,
+Sweeney (Seeney),Owen,Mariah,Gesner,14-MAR-44,1844-03-14,OK,William Gilman,William G. Gordon,
+Taylor,William A.,Prudence,Haxton,26-SEP-44,1844-09-26,OK,Daniel Barham,Daniel Barham,MG
+Thayer,Eli S.,Esther,Bovell,18-SEP-44,1844-09-18,SOURCE_DATE_CONFLICT_VERIFIED,John McDonald,John McDonald,VDM
+Thomas,Nathan,Mary Louisa,Winkler,26-FEB-44,1844-02-26,OK,Wm. D. Watson,William D. Watson,LDMEC
+Turney,Benjamin D.,Sarah D.,Munson,9-OCT-44,1844-10-09,OK,R. M. Newport,R. M. Newport,MG
+Tutwiler,Susan,Nicholas S.,Wiley,14-JUN-44,1844-06-14,SOURCE_DATE_CONFLICT_VERIFIED,S. S. Pepper,Samuel S. Pepper,MG
+Varnness,Amos L.,Milvena,Laughlin,11-SEP-44,1844-09-11,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+Walker,Harriet,Nathan,Austin,21-JAN-44,1844-01-21,OK,John Dougherty,John Dougherty,HG
+Walker,John,Eliza,Morris,13-JAN-44,1844-01-13,OK,Robert S. Mills,Robert S. Mills,PJJ
+Walker,Lewis,Elvira T.,Koontz (Mrs.),9-JUL-44,1844-07-09,OK,William Gilman,William Gilman,JP
+Walker,Lewis F.,Amanda,Wilkins,4-JUN-44,1844-06-04,OK,William Gilman,William Gilman,JP
+Wallace (Mrs.),Elizabeth,John,Smails,7-FEB-44,1844-02-07,OK,J. Hopping,John Hopping,JP
+Wallingford,Sarah,James,Smith,20-MAR-44,1844-03-20,OK,Thomas Jeffris,Thomas Jeffries,JP
+Wallingsford,Anna Allen,John Jackson,Campbell,16-FEB-44,1844-02-16,OK,Thomas Jeffris,Thomas Jeffris,JP
+Walton,Emily Jane,John,Hagins,9-APR-44,1844-04-09,OK,J. Hopping,John Hopping,JP
+Walton,James,Eliza,McAlister,28-SEP-44,1844-09-28,OK,J. M. Moddrell,John H. Modrell,JP
+Whipple,Elizabeth,Francis,Willoughby,16-JAN-44,1844-01-16,OK,Guilford Dudley,Guilford Dudley,JP
+White,George P.,Caroline,Barker,18-NOV-44,1844-11-18,OK,Hugh N. Patterson,Hugh N. Patterson,PG
+White,Isaac,Margaret,Hughbanks,19-SEP-44,1844-09-19,SOURCE_DATE_CONFLICT_VERIFIED,Robert Graham,Robert Graham,PG
+Wibely (Mrs.),Elizabeth,Gideon,Henson,7-OCT-44,1844-10-07,OK,Wm. D. Watson,William D. Watson,MG
+Wiggs,Abraham,Mary,Green,16-JAN-44,1844-01-16,SOURCE_DATE_CONFLICT_VERIFIED,Peter Garrison,Peter Garrison,JP
+Wiley,Nicholas S.,Susan,Tutwiler,14-JAN-44,1844-01-14,SOURCE_DATE_CONFLICT_VERIFIED,S. S. Pepper,Samuel S. Pepper,MCC
+Wilkins,Amanda,Lewis F.,Walker,4-JUN-44,1844-06-04,OK,William Gilman,William Gilman,JP
+Williams,Agnes,Robert,Highland,24-OCT-44,1844-10-24,OK,Daniel Barham,Daniel Barham,MG BC
+Willoughby,Francis,Elizabeth,Whipple,16-JAN-44,1844-01-16,OK,Guilford Dudley,Guilford Dudley,JP
+Wilson,Charles,Rebecca,Sutherland,6-NOV-44,1844-11-06,OK,Robert S. Mills,Robert S. Mills,JP
+Wilson,Curtis,Fanny,Collins,13-JUL-44,1844-07-13,OK,John Hopping,John Hopping,JP
+Wilson,Jane,James,Brody,11-MAR-44,1844-03-11,OK,William Gilman,William Gilman,JP
+Wingate,Thomas H.,Mary Louisa,Norfolk,9-MAY-44,1844-05-09,OK,John McDonald,John McDonald,VDM
+Winkler,Mary Louisa,Nathan,Thomas,26-FEB-44,1844-02-26,OK,Wm. D. Watson,William D. Watson,MG
+Wood,Ruth Maria,William C.,Cochran,6-OCT-44,1844-10-06,SOURCE_DATE_CONFLICT_VERIFIED,Isaac Gruwell,Isaac Gruwell,JP
+Woodson,Andrew B.,Eliza,McGahan,11-SEP-44,1844-09-11,OK,Mathew Baker,Matthew Baker,VDM
+Woodson (Mrs.),Ann,William,Skinner,2-SEP-44,1844-09-02,SOURCE_DATE_CONFLICT_VERIFIED,Mathew Baker,Matthew Baker,VDM
+Woodson,Frances Ann,John M.,Adkins,20-NOV-44,1844-11-20,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+Henson,Martha,James,Richards,7-OCT-44,1844-10-07,OK,Wm. D. Watson,William D. Watson,MG

@@ -1,0 +1,6 @@
+﻿record_id_1,indexed_name_1,spouse_1,date_1,record_id_2,indexed_name_2,spouse_2,date_2,reciprocal_name_similarity,same_date,review
+CCM-1836-0007,"Arnold, Thompson",Jane Wall,11-Apr-36,CCM-1836-0145,"Wall, Jane",Arnold Thompson,11-Apr-36,0.571,yes,source check
+CCM-1836-0031,"Clements, Clemmons Mary",Regin C. Martins,30-Mar-36,CCM-1836-0105,"Martin, Rezin C.",Mary Clements,30-Mar-36,0.814,yes,source check
+CCM-1836-0036,"Connely, Mary Ann",Jourdon Johnston,18-Feb-36,CCM-1836-0084,"Johnston, Jourdon",Nancy Connely,18-Feb-36,0.833,yes,source check
+CCM-1836-0037,"Connely, Nancy",Isaac Johnston,3-Mar-36,CCM-1836-0083,"Johnston, Issac",Mary Ann Connely,3-Mar-36,0.783,yes,source check
+CCM-1836-0045,"Crawford, Telitha Ann",Drake Thomas,3-Nov-36,CCM-1836-0049,"Drake, Thomas",Telitha Ann Crawford,3-Nov-36,0.591,yes,source check

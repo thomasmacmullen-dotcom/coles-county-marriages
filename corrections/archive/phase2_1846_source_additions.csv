@@ -1,0 +1,58 @@
+﻿SOURCE_ROW,YEAR,RECORD_ID,LASTNAME1,FIRSTNAME1,FIRSTNAME2,LASTNAME2,MARRIAGE_DATE_ORIGINAL,MARRIAGE_DATE_NORMALIZED,DATE_REVIEW_FLAG,OFFICIAL_ORIGINAL,OFFICIAL_NORMALIZED,SUFFIX
+1,1846,CCM-1846-0126,Brooks,Bluford E.,Sarah Ellen,McMorris,19-May-46,1846-05-19,OK,Samuel S. Pepper,Samuel S. Pepper,EC
+2,1846,CCM-1846-0127,Brown,Mary Ann,William,Drake,31-Mar-46,1846-03-31,OK,L. T. Gilbert,Larkin T. Gilbert,MG
+3,1846,CCM-1846-0128,Brown,Sarah,Lewis,Decker,21-Oct-46,1846-10-21,OK,Matthew Baker,Matthew Baker,MG VDM
+4,1846,CCM-1846-0129,Buck,Hiram,Martha A.,Hammitt,7-Sep-46,1846-09-07,OK,William D. Watson,William D. Watson,LD
+5,1846,CCM-1846-0130,Busby,Harriett Ellen,Andrew G.,Wallace,19-Nov-46,1846-11-19,OK,William D. Watson,William D. Watson,LD
+6,1846,CCM-1846-0131,Busby,William D.,Letticia A.,Black,3-Apr-46,1846-04-03,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+7,1846,CCM-1846-0132,Campbell,Hiram,Martha Ann,Cox,3-Feb-46,1846-02-03,OK,J. M. Logan,J. M. Logan,JP
+8,1846,CCM-1846-0133,Campbell,Jane L.,George M.,Hanson,27-Mar-46,1846-03-27,OK,Wm. Allison,William Allison,
+9,1846,CCM-1846-0134,Campbell,Vincent C.,Hannah P.,Bole,5-May-46,1846-05-05,OK,B. S. Bole,B. S. Bole,PC
+10,1846,CCM-1846-0135,Carpenter,Nathaniel,Julia Ann,Mann,8-Apr-46,1846-04-08,OK,J. H. Hulin,J. H. Hulin,JP
+11,1846,CCM-1846-0136,Carter,Thena,Solomon,Collins,20-Oct-46,1846-10-20,OK,Thomas H. Creighton,Thomas H. Creighton,JP
+12,1846,CCM-1846-0137,Cartwright,William,Sarah,Johns,7-Nov-46,1846-11-07,OK,Mathew Baker,Matthew Baker,VEM
+13,1846,CCM-1846-0138,Chadd,David,Amanda,Rosebury,30-Mar-46,1846-03-30,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+14,1846,CCM-1846-0139,Chadd,Martha Ellen,John Hamilton,Ruth,28-May-46,1846-05-28,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+15,1846,CCM-1846-0140,Chapman,Harriet S.,William D.,Latshaw,11-Apr-46,1846-04-11,OK,John Shields,John Shields,MG
+16,1846,CCM-1846-0141,Cheesman,Nancy Jane,James M.,Scott,4-May-46,1846-05-04,OK,John M. Moddrell,John M. Modrell,JP
+17,1846,CCM-1846-0142,Cheesman,Thomas B.,Margaret,Waters,11-Oct-46,1846-10-11,OK,Wm. Gilman,William Gilman,JP
+18,1846,CCM-1846-0143,Cirts,William,Irena,Strader,23-Dec-46,1846-12-23,OK,Amos Wright,Amos Wright,JP
+19,1846,CCM-1846-0144,Coen,Margaret,John M.,Gray,23-Aug-46,1846-08-23,OK,John McDonald,John McDonald,MG
+20,1846,CCM-1846-0145,Coffee,Ann,David,Winkler,7-May-46,1846-05-07,OK,William D. Watson,William D. Watson,MG
+21,1846,CCM-1846-0146,Collins,Solomon,Thena,Carter,20-Oct-46,1846-10-20,OK,Thomas H. Creighton,Thomas H. Creighton,JP
+22,1846,CCM-1846-0147,Conklin,John B.,Rebecca,Davis,8-Aug-46,1846-08-08,OK,William D. Gage,William D. Gage,MG
+23,1846,CCM-1846-0148,Connely,Josiah Washington,Emilea,Stewart,28-Aug-46,1846-08-28,OK,John Burtner,John Burtner,MG
+24,1846,CCM-1846-0149,Cox,Mahalia,David,Bates,13-Feb-46,1846-02-13,OK,John M. Moddrell,John M. Modrell,JP
+25,1846,CCM-1846-0150,Cox,Martha Ann,Hiram,Campbell,3-Feb-46,1846-02-03,OK,J. M. Logan,J. M. Logan,JP
+26,1846,CCM-1846-0151,Cox,Mary Jane,George L.,Walton,16-Sep-46,1846-09-16,OK,Guilford Dudley,Guilford Dudley,JP
+27,1846,CCM-1846-0152,Crawford,James,Margaret H. (Mrs.),Walden,26-Nov-46,1846-11-26,OK,James Ashmore,James Ashmore,MG
+28,1846,CCM-1846-0153,Cutler,Benjamin P.,Pamelia Ann,Hughbanks,13-Apr-46,1846-04-13,OK,Guilford Dudley,Guilford Dudley,JP
+29,1846,CCM-1846-0154,Daniels,Alcy,David,Long,15-Aug-46,1846-08-15,OK,William D. Watson,William D. Watson,MG
+30,1846,CCM-1846-0155,Darnell,Aaron,Polly,Janes,17-Jan-46,1846-01-17,OK,John Shields,John Shields,MG
+31,1846,CCM-1846-0156,Davis,Rebecca,John B.,Conklin,8-Aug-46,1846-08-08,OK,William D. Gage,William D. Gage,MG
+32,1846,CCM-1846-0157,Decker,Lewis,Sarah,Brown,21-Oct-46,1846-10-21,OK,Matthew Baker,Matthew Baker,VDM
+33,1846,CCM-1846-0158,Devore,Cornelius,Sarah Elizabeth,Vaughn,18-May-46,1846-05-18,OK,Wm. Moffett,William Moffett,JP
+34,1846,CCM-1846-0159,Devore,Joseph,Mary Eliza,Ostrom,14-May-46,1846-05-14,OK,W. W. Gannaway,W. W. Gannaway,LD
+35,1846,CCM-1846-0160,Devore,Lydia,Moses,Bass,15-Jan-46,1846-01-15,OK,W. W. Gannaway,W. W. Gannaway,LD
+36,1846,CCM-1846-0161,Drake,William,Mary Ann,Brown,31-Mar-46,1846-03-31,OK,L. T. Gilbert,Larkin T. Gilbert,MG
+37,1846,CCM-1846-0162,Dryden,Eliza,James G.,Bovell,2-May-46,1846-05-02,OK,John McDonald,John McDonald,MG VDM
+38,1846,CCM-1846-0163,Earnheart,Elisha G.,Lucy,Eastin,11-May-46,1846-05-11,OK,Hiram Buck,Hiram Buck,MG
+39,1846,CCM-1846-0164,Eastin,Harmon,Margaret,Fulfer,25-May-46,1846-05-25,OK,Thomas Jeffris,Thomas Jeffries,JP
+40,1846,CCM-1846-0165,Eastin,Lucy,Elisha G.,Earnheart,11-May-46,1846-05-11,OK,Hiram Buck,Hiram Buck,MG
+41,1846,CCM-1846-0166,Elless,Nancy,John B.,McDowell,10-Mar-46,1846-03-10,OK,J. H. Bagley,James H. Bagley,JP
+42,1846,CCM-1846-0167,Ellis,Israel,Philadelphia G. (Mrs.),White,28-Dec-46,1846-12-28,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+43,1846,CCM-1846-0168,Ellis,Jesse K.,Nancy,Faller,15-Aug-46,1846-08-15,OK,Amos Prentice,Amos Prentice,MG
+44,1846,CCM-1846-0169,Elum,Esther Marie,Jonathan,Black,21-May-46,1846-05-21,OK,Wm. Gilman,William Gilman,JP
+45,1846,CCM-1846-0170,Enyart,Levi M.,Susan Ann,Taylor,7-Oct-46,1846-10-07,OK,Thomas Jeffris,Thomas Jeffries,JP
+46,1846,CCM-1846-0171,Faller,Nancy,Jesse K.,Ellis,15-Aug-46,1846-08-15,OK,Amos Prentice,Amos Prentice,MG
+47,1846,CCM-1846-0172,Farmer,Elizabeth,William L.,Bevel,17-Jul-46,1846-07-17,OK,William Moffett,William Moffett,JP
+48,1846,CCM-1846-0173,Farmer,Lany,George,Lookhart,24-Dec-46,1846-12-24,OK,William Moffett,William Moffett,JP
+49,1846,CCM-1846-0174,Fisher,Julia A.,Daniel,Rynear,19-Mar-46,1846-03-19,OK,Hiram Buck,Hiram Buck,NG
+50,1846,CCM-1846-0175,Foster,James,Elizabeth,Lewis,11-Apr-46,1846-04-11,OK,Wn. Brian,Wn. Brian,JP
+51,1846,CCM-1846-0176,Frost,Eliza Ann,Madison,Glasscock,22-Dec-46,1846-12-22,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+52,1846,CCM-1846-0177,Fudge,Jane,David S.,Watson,4-Nov-46,1846-11-04,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+53,1846,CCM-1846-0178,Fulfer,Margaret,Harmon,Eastin,25-May-46,1846-05-25,OK,Thomas Jeffris,Thomas Jeffries,JP
+54,1846,CCM-1846-0179,Furry,Mary,Wiley,White,26-May-46,1846-05-26,OK,Thomas Jeffris,Thomas Jeffries,JP
+55,1846,CCM-1846-0180,Gilbert,John,Francis,Stone,21-Dec-46,1846-12-21,OK,John Goodwin,John Goodwin,ECC
+56,1846,CCM-1846-0181,Gillenwaters,Mazora,John,Wilds,29-Mar-46,1846-03-29,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+57,1846,CCM-1846-0182,Gillett,Angelina,Jacob,Teel,29-Dec-46,1846-12-29,OK,H. C. Dunbar,Henry C. Dunbar,JP

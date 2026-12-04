@@ -1,0 +1,36 @@
+﻿RECORD_ID_A,RECORD_ID_B,COUPLE,DATE_A,DATE_B,DATE_DIFFERENCE,OFFICIANT_A,OFFICIANT_B,SUFFIX_A,SUFFIX_B,OFFICIANT_DIFFERENCE,SUFFIX_DIFFERENCE
+CCM-1846-0057,CCM-1846-0126,Sarah Ellen McMorris / Bluford E. Brooks,1846-05-19,1846-05-19,NO,Samuel S. Pepper,Samuel S. Pepper,MG,EC,NO,YES
+CCM-1846-0127,CCM-1846-0161,Mary Ann Brown / William Drake,1846-03-31,1846-03-31,NO,L. T. Gilbert,L. T. Gilbert,MG,MG,NO,NO
+CCM-1846-0128,CCM-1846-0157,Sarah Brown / Lewis Decker,1846-10-21,1846-10-21,NO,Matthew Baker,Matthew Baker,MG VDM,VDM,NO,YES
+CCM-1846-0027,CCM-1846-0129,Martha A. Hammitt / Hiram Buck,1846-09-07,1846-09-07,NO,W. D. Watson,William D. Watson,MG LD,LD,YES,YES
+CCM-1846-0132,CCM-1846-0150,Hiram Campbell / Martha Ann Cox,1846-02-03,1846-02-03,NO,J. M. Logan,J. M. Logan,JP,JP,NO,NO
+CCM-1846-0029,CCM-1846-0133,George M. Hanson / Jane L. Campbell,1846-03-27,1846-03-27,NO,Wm. Allison,Wm. Allison,,,NO,NO
+CCM-1846-0013,CCM-1846-0134,Hannah P. Bole / Vincent C. Campbell,1846-05-05,1846-05-05,NO,B.S. Bole,B. S. Bole,MG MEPC,PC,YES,YES
+CCM-1846-0052,CCM-1846-0135,Julia Ann Mann / Nathaniel Carpenter,1846-04-08,1846-04-08,NO,J. H. Hulin,J. H. Hulin,JP,JP,NO,NO
+CCM-1846-0136,CCM-1846-0146,Thena Carter / Solomon Collins,1846-10-20,1846-10-20,NO,Thomas H. Creighton,Thomas H. Creighton,JP,JP,NO,NO
+CCM-1846-0040,CCM-1846-0137,Sarah Johns / William Cartwright,1846-11-07,1846-11-07,NO,Mathew Baker,Mathew Baker,MG VEM,VEM,NO,YES
+CCM-1846-0070,CCM-1846-0138,Amanda Rosebury / David Chadd,1846-03-30,1846-03-30,NO,S. C. Ashmore,Samuel C. Ashmore,JP,JP,YES,NO
+CCM-1846-0045,CCM-1846-0140,William D. Latshaw / Harriet S. Chapman,1846-04-11,1846-04-11,NO,John Sheilds,John Shields,MG,MG,YES,NO
+CCM-1846-0075,CCM-1846-0141,James M. Scott / Nancy Jane Cheesman,1846-05-04,1846-05-04,NO,James Moddrell,John M. Moddrell,JP,JP,YES,NO
+CCM-1846-0101,CCM-1846-0142,Margaret Waters / Thomas B. Cheesman,1846-10-11,1846-10-11,NO,Wm. Gilman,Wm. Gilman,JP,JP,NO,NO
+CCM-1846-0086,CCM-1846-0143,Irena Strader / William Cirts,1846-12-23,1846-12-23,NO,Amos Wright,Amos Wright,JP,JP,NO,NO
+CCM-1846-0021,CCM-1846-0144,John M. Gray / Margaret Coen,1846-08-23,1846-08-23,NO,John McDonald,John McDonald,VDM,MG,NO,YES
+CCM-1846-0117,CCM-1846-0145,David Winkler / Ann Coffee,1846-05-07,1846-05-07,NO,William D. Watson,William D. Watson,LD,MG,NO,YES
+CCM-1846-0147,CCM-1846-0156,John B. Conklin / Rebecca Davis,1846-08-08,1846-08-08,NO,William D. Gage,William D. Gage,MG,MG,NO,NO
+CCM-1846-0082,CCM-1846-0148,Emilea Stewart / Josiah Washington Connely,1846-08-28,1846-08-28,NO,John Burtner,John Burtner,MG,MG,NO,NO
+CCM-1846-0008,CCM-1846-0149,David Bates / Mahalia Cox,1846-02-13,1846-02-13,NO,John M. Moddrell,John M. Moddrell,JP,JP,NO,NO
+CCM-1846-0047,CCM-1846-0154,David Long / Alcy Daniels,1846-08-15,1846-08-15,NO,William D. Watson,William D. Watson,LD,MG,NO,YES
+CCM-1846-0038,CCM-1846-0155,Polly Janes / Aaron Darnell,1846-01-17,1846-01-17,NO,John Shields,John Shields,MG,MG,NO,NO
+CCM-1846-0121,CCM-1846-0159,Mary Eliza Ostrom / Joseph Devore,1846-05-14,1846-05-14,NO,W. W. Gannaway,W. W. Gannaway,MG LD,LD,NO,YES
+CCM-1846-0007,CCM-1846-0160,Moses Bass / Lydia Devore,1846-06-15,1846-01-15,YES,W. W. Gannaway,W. W. Gannaway,,LD,NO,YES
+CCM-1846-0016,CCM-1846-0162,James G. Bovell / Eliza Dryden,1846-05-02,1846-05-02,NO,John Mcdonald,John McDonald,VDM,MG VDM,YES,YES
+CCM-1846-0163,CCM-1846-0165,Elisha G. Earnheart / Lucy Eastin,1846-05-11,1846-05-11,NO,Hiram Buck,Hiram Buck,MG,MG,NO,NO
+CCM-1846-0164,CCM-1846-0178,Harmon Eastin / Margaret Fulfer,1846-05-25,1846-05-25,NO,Thomas Jeffris,Thomas Jeffris,JP,JP,NO,NO
+CCM-1846-0055,CCM-1846-0166,John B. McDowell / Nancy Elless,1846-03-10,1846-03-10,NO,J. H. Bagley,J. H. Bagley,JP,JP,NO,NO
+CCM-1846-0168,CCM-1846-0171,Jesse K. Ellis / Nancy Faller,1846-08-15,1846-08-15,NO,Amos Prentice,Amos Prentice,MG,MG,NO,NO
+CCM-1846-0048,CCM-1846-0173,George Lookhart / Lany Farmer,1846-12-24,1846-12-24,NO,Wm. Moffett,William Moffett,JP,JP,YES,NO
+CCM-1846-0046,CCM-1846-0175,Elizabeth Lewis / James Foster,1846-04-11,1846-04-11,NO,Wn. Brian,Wn. Brian,JP,JP,NO,NO
+CCM-1846-0019,CCM-1846-0176,Madison Glasscock / Eliza Ann Frost,1846-12-22,1846-12-22,NO,T. Threlkeld,Thomas Threlkeld,MG,MG,YES,NO
+CCM-1846-0102,CCM-1846-0177,David S. Watson / Jane Fudge,1846-11-04,1846-11-04,NO,Thos. Threlkeld,Thomas Threlkeld,MG,MG,YES,NO
+CCM-1846-0110,CCM-1846-0179,Wiley White / Mary Furry,1846-05-26,1846-05-26,NO,Thomas Jeffris,Thomas Jeffris,JP CC,JP,NO,YES
+CCM-1846-0089,CCM-1846-0182,Jacob Teel / Angelina Gillett,1846-12-29,1846-12-29,NO,H. C. Dunbar,H. C. Dunbar,JP,JP,NO,NO

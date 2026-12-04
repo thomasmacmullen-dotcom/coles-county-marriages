@@ -1,0 +1,207 @@
+﻿LASTNAME1,FIRSTNAME1,FIRSTNAME2,LASTNAME2,MARRIAGE_DATE_ORIGINAL,MARRIAGE_DATE_NORMALIZED,DATE_REVIEW_FLAG,OFFICIAL_ORIGINAL,OFFICIAL_NORMALIZED,SUFFIX
+Allen,John,Mary,Moore,28-MAY-41,1841-05-28,SOURCE_DATE_CONFLICT_VERIFIED,Wm. Walker,William Walker,JP
+Ames,Daniel G.W.,Rebecca,Stinson,07-JUL-41,1841-07-07,SOURCE_DATE_CONFLICT_VERIFIED,Henry C. Dunbar,Henry C. Dunbar,JP
+Anderson,Benjamin,Lieutitia F.,Black,30-SEP-41,1841-09-30,SOURCE_DATE_CONFLICT_VERIFIED,S. C. Ashmore,S. C. Ashmore,JP
+Anglin,Sinthy Ann,Thomas,Hammonds,01-DEC-41,1841-12-01,OK,H. C. Dunbar,Henry C. Dunbar,NULL
+Ashby,Rebecca,Isaac,Willson,03-FEB-41,1841-02-03,SOURCE_DATE_CONFLICT_VERIFIED,Samuel S. Pepper,Samuel S. Pepper,MG
+Austin,Benjamin,Elisabeth,Dyer,05-JAN-41,1841-01-05,SOURCE_DATE_CONFLICT_VERIFIED,Standley B. Walker,Standley B. Walker,MG
+Bailey,Mary,Reubin A.,Gesner,06-APR-41,1841-04-06,OK,H. C. Dunbar,Henry C. Dunbar,JP
+Barker,Thomas,Sarah,Eaton,28-OCT-41,1841-10-28,SOURCE_DATE_CONFLICT_VERIFIED,John Goodman,John Goodman,ECC
+Barnet,Martha R.,John,Patton,23-NOV-41,1841-11-23,SOURCE_DATE_CONFLICT_VERIFIED,John McDonald,John McDonald,NULL
+Baugher,Emily Jane,Anderson,McCommie,27-MAY-41,1841-05-27,SOURCE_DATE_CONFLICT_VERIFIED,Wm. Walker,William Walker,JP
+Beals,Levi F.,Lydia,Stone,22-MAY-41,1841-05-22,OK,C. C. Boar,C. C. Boar,PG
+Beals,Oliver,Abigail,Scott,25-AUG-41,1841-08-25,OK,not given,not given,NULL
+Beavers,Benjamin,Emily A.,Shaw,18-MAR-41,1841-03-18,SOURCE_DATE_CONFLICT_VERIFIED,John W. Parson,John W. Parson,PME
+Bell,Thomas,Nancy E.,Campbell,23-DEC-41,1841-12-23,SOURCE_DATE_CONFLICT_VERIFIED,D. Barham,D. Barham,MG
+Belcher,Delila,James,Fulfer,16-FEB-41,1841-02-16,SOURCE_DATE_CONFLICT_VERIFIED,Robt. Alexander,Robert Alexander,JP
+Belcher,Susan,William,Sealey,14-AUG-41,1841-08-14,SOURCE_DATE_CONFLICT_VERIFIED,Robert V. Alexander,Robert V. Alexander,JP
+Bell,Eliza,James,Cottingham,05-JAN-41,1841-01-05,SOURCE_DATE_CONFLICT_VERIFIED,James Gill,James Gill,JP
+Bennett,Malissa,Benjamin,Hedges,17-JUL-41,1841-07-17,SOURCE_DATE_CONFLICT_VERIFIED,James Gill,James Gill,JP
+Berry,Julia Ann,Nathaniel C.,Dobbs,03-SEP-41,1841-09-03,SOURCE_DATE_CONFLICT_VERIFIED,James Ewart,James Ewart,JP
+Berry,Katharine,Dillard,Tully,13-AUG-41,1841-08-13,SOURCE_DATE_CONFLICT_VERIFIED,J. Goodwin,John Goodwin,MG ECC
+Bevers (Mrs.),Leleen J.,Charlota,Dehart,01-APR-41,1841-04-01,SOURCE_DATE_CONFLICT_VERIFIED,J. Gruwell,J. Gruwell,JP
+Birch,George,Katherine,Jones,25-MAR-41,1841-03-25,SOURCE_DATE_CONFLICT_VERIFIED,Samuel S. Pepper,Samuel S. Pepper,NULL
+Bizet,Eliza,James,Daniels,01-SEP-41,1841-09-01,SOURCE_DATE_CONFLICT_VERIFIED,S. C. Ashmore,S. C. Ashmore,JP
+Black,David,Temperance,Stull,20-APR-41,1841-04-20,SOURCE_DATE_CONFLICT_VERIFIED,James Gill,James Gill,JP
+Black,Lieutitia F.,Benjamin,Anderson,28-SEP-41,1841-09-28,SOURCE_DATE_CONFLICT_VERIFIED,S. C. Ashmore,S. C. Ashmore,Jp
+Bliss,Margaret Ann,Thomas J.,Mullin,13-JAN-41,1841-01-13,OK,Thos. Jeffris,Thomas Jeffries,JP
+Boyer,Elizabeth,Isaac N.,Craig,01-JUL-41,1841-07-01,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Bolin,James,Malinda,Ingrum,11-NOV-41,1841-11-11,OK,Robert Alexander,Robert Alexander,JP
+Bolin,Mary,John,Dow,08-NOV-41,1841-11-08,SOURCE_DATE_CONFLICT_VERIFIED,Robert Alexander,Robert Alexander,JP
+Bosworth,Admiral K,Sarah L.,Cox,06-MAY-41,1841-05-06,SOURCE_DATE_CONFLICT_VERIFIED,James M. Ward,James M. Ward,JP
+Bovell,Stephen,Mary E.,Linn,15-APR-41,1841-04-15,SOURCE_DATE_CONFLICT_VERIFIED,John McDonald,John McDonald,UDM
+Bright,Amelia,Henry,Carrell,16-JUN-41,1841-06-16,OK,James Ewart,James Ewart,JP
+Brinegar,Menerva,George,Cross,15-DEC-41,1841-12-15,SOURCE_DATE_CONFLICT_VERIFIED,David Campbell,David Campbell,JP
+Brook,Alfred J.L.,Mary,Mitchel,08-APR-41,1841-04-08,SOURCE_DATE_CONFLICT_VERIFIED,John McDonald,John McDonald,UDM
+Brown,Washington,Phebe,Moore,02-AUG-41,1841-08-02,OK,Elijah Osburn,Elijah Osburn,LG
+Caldwell,Andrew,Nancy,Walters,26-FEB-41,1841-02-26,OK,David Dryden,David Dryden,JP
+Campbell,Alphia C,William N.,Morrison,03-AUG-41,1841-08-03,SOURCE_DATE_CONFLICT_VERIFIED,John McDonald,John McDonald,MG
+Campbell,John H.,Delila,Hart,05-JUL-41,1841-07-05,SOURCE_DATE_CONFLICT_VERIFIED,Clemme Goar,Clemme Goar,MG
+Campbell,Nancy E.,Thomas,Bell,21-DEC-41,1841-12-21,SOURCE_DATE_CONFLICT_VERIFIED,D. Barham,D. Barham,MG Bapt.
+Campbell,Polly,James,Mastin,19-OCT-41,1841-10-19,SOURCE_DATE_CONFLICT_VERIFIED,Thos. Jeffris,Thomas Jeffries,JP
+Carpenter,Jane,Leroy,Pervis (Pierce),16-JAN-41,1841-01-16,SOURCE_DATE_CONFLICT_VERIFIED,James Gill,James Gill,JP
+Carrell,Henry,Amelia,Bright,16-JUN-41,1841-06-16,OK,James Evart,James Evart,JP
+Carson,David,Elisabeth,Spoon,14-JAN-41,1841-01-14,SOURCE_DATE_CONFLICT_VERIFIED,James M. Ward,James M. Ward,JP
+Cartwright,Elizabeth,William,Dyer,20-DEC-41,1841-12-20,OK,William Stewart,William Stewart,JP
+Cavener,Garret,Amelia,Stewart,01-APR-41,1841-04-01,SOURCE_DATE_CONFLICT_VERIFIED,Samuel P. Barr,Samuel P. Barr,GP
+Chaney,Samuel,Elizabeth,Ellis,22-JUN-41,1841-06-22,SOURCE_DATE_CONFLICT_VERIFIED,Hawkins Fuller,Hawkins Fuller,JP
+Chasteen,Jesse B. S.,Cibby,Walton,09-NOV-41,1841-11-09,SOURCE_DATE_CONFLICT_VERIFIED,Wm. Wallace,William Wallace,JP
+Collinds,Fanny,David R.,McAlister,12-OCT-41,1841-10-12,SOURCE_DATE_CONFLICT_VERIFIED,Wm. Wallace,William Wallace,JP
+Cottingham,James,Eliza,Bell,14-JAN-41,1841-01-14,SOURCE_DATE_CONFLICT_VERIFIED,James Gill,James Gill,JP
+Cottingham,John J.,Sarah Jane,Mann,09-MAR-41,1841-03-09,SOURCE_DATE_CONFLICT_VERIFIED,James Gill,James Gill,JP
+Cox,Sarah,James,White,29-MAR-41,1841-03-29,SOURCE_DATE_CONFLICT_VERIFIED,Guilford Dudley,Guilford Dudley,JP
+Cox,Sarah L.,Admiral K.,Bosworth,24-APR-41,1841-04-24,SOURCE_DATE_CONFLICT_VERIFIED,James M. Ward,James M. Ward,JP
+Craig,Isaac N.,Elizabeth,Boyer,01-JUL-41,1841-07-01,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Cross,George,Menerva,Brinegar,16-DEC-41,1841-12-16,SOURCE_DATE_CONFLICT_VERIFIED,David Campbell,David Campbell,JP
+Curtis,Nicholas,Sarah,Hunt,04-FEB-41,1841-02-04,SOURCE_DATE_CONFLICT_VERIFIED,Samuel Hoge,Samuel Hoge,JP
+Daniels,Isaac,Esther,Redden,30-MAR-41,1841-03-30,SOURCE_DATE_CONFLICT_VERIFIED,W. D. Watson,William D. Watson,LD MEC
+Daniels,James,Eliza,Bizet,02-SEP-41,1841-09-02,SOURCE_DATE_CONFLICT_VERIFIED,S. C. Ashmore,S. C. Ashmore,JP
+Dehart,Charlota,Leleen J.,Bevers (Mrs.),27-MAR-41,1841-03-27,SOURCE_DATE_CONFLICT_VERIFIED,J. Gruwell,J. Gruwell,JP
+Dejarnett,Julia Ann,Charles,Sawyer Jr.,09-FEB-41,1841-02-09,OK,Wm. Allison,William Allison,NULL
+Dobbs,Nathaniel C.,Julia Ann,Berry,05-SEP-41,1841-09-05,SOURCE_DATE_CONFLICT_VERIFIED,James Ewart,James Ewart,JP
+Dow,John,Mary,Bolin,11-NOV-41,1841-11-11,SOURCE_DATE_CONFLICT_VERIFIED,Robert V. Alexander,Robert V. Alexander,NULL
+Dow,John L.,Mehetible,Drummond,23-SEP-41,1841-09-23,SOURCE_DATE_CONFLICT_VERIFIED,Robert V. Alexander,Robert V. Alexander,NULL
+Driskill (Mrs.),Christina,Lewis,Walton,18-JAN-41,1841-01-18,SOURCE_DATE_CONFLICT_VERIFIED,Henry C. Dunbar,Henry C. Dunbar,JP
+Drummond,Martha,Aaron,Peterson,02-NOV-41,1841-11-02,SOURCE_DATE_CONFLICT_VERIFIED,Thos. Jeffris,Thomas Jeffries,JP
+Drummond,Mehetible,John L.,Dow,20-SEP-41,1841-09-20,SOURCE_DATE_CONFLICT_VERIFIED,Robert V. Alexander,Robert V. Alexander,NULL
+Dugger,William,Katharine Jane,Logan,20-OCT-41,1841-10-20,SOURCE_DATE_CONFLICT_VERIFIED,J. Gruwell,J. Gruwell,JP
+Dyer,william,Elizabeth,Cartwright,20-DEC-41,1841-12-20,OK,William Stewart,William Stewart,JP
+Dyer,Elisabeth,Benjamin,Austin,04-JAN-41,1841-01-04,SOURCE_DATE_CONFLICT_VERIFIED,Standley B. Walker,Standley B. Walker,NULL
+Eaton,Sarah,Thomas,Barker,27-SEP-41,1841-09-27,SOURCE_DATE_CONFLICT_VERIFIED,John Goodman,John Goodman,MG
+Eccles,Henry,Elizabeth,Ewing,7-Sep-41,1841-09-07,SOURCE_DATE_CONFLICT_VERIFIED,Thomas Threlkeld,Thomas Threlkeld,MG
+Elless,William,Martha,Peters,15-Jul-41,1841-07-15,SOURCE_DATE_CONFLICT_VERIFIED,J. Gruwell,J. Gruwell,JP
+Ellis,Elizabeth,Samuel,Chaney,15-Jun-41,1841-06-15,SOURCE_DATE_CONFLICT_VERIFIED,Hawkins Fuller,Hawkins Fuller,JP
+Erwin,Estaline M.,William A.,Woodson,2-Apr-41,1841-04-02,SOURCE_DATE_CONFLICT_VERIFIED,James Gill,James Gill,JP
+Evinger,Daniel,Mary,Jones,11-Mar-41,1841-03-11,SOURCE_DATE_CONFLICT_VERIFIED,Samuel S. Pepper,Samuel S. Pepper,Elder
+Ewing,Elizabeth,Henry,Eccles,2-Sep-41,1841-09-02,SOURCE_DATE_CONFLICT_VERIFIED,Thomas Threlkeld,Thomas Threlkeld,MG
+Faunce,Ephriam M.,Hester,Little,27-Mar-41,1841-03-27,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Fickes,Catherine,Charles,Michael,16-Nov-41,1841-11-16,SOURCE_DATE_CONFLICT_VERIFIED,Thomas Jeffris,Thomas Jeffries,JP
+Fleenor,Washington,Mary S.,Tool,27-Jan-41,1841-01-27,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Fraise,Mary Ann,James,Wisely,8-Feb-41,1841-02-08,SOURCE_DATE_CONFLICT_VERIFIED,James Ward,James Ward,JP
+Frost (Mrs.),Susan,Joshua,Vanfleet,9-Sep-41,1841-09-09,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Fulfer,James,Delila,Belcher,18-Feb-41,1841-02-18,SOURCE_DATE_CONFLICT_VERIFIED,Robert V. Alexander,Robert V. Alexander,
+Fuller,Sarah J.,John,Hoots,20-Sep-41,1841-09-20,SOURCE_DATE_CONFLICT_VERIFIED,John Apperson,John Apperson,
+Fuwill,Nancy,James,Kennedy,6-Jan-41,1841-01-06,SOURCE_DATE_CONFLICT_VERIFIED,William C. Bundell,William C. Bundell,
+Gesner,Reubin A.,Mary,Bailey,6-Apr-41,1841-04-06,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Gillett,Jane,Marcus,Wilson,21-Aug-41,1841-08-21,SOURCE_DATE_CONFLICT_VERIFIED,Daniel Barham,Daniel Barham,MG
+Goodwin,Lewis H.,Prescilla,Thompson,21-Mar-41,1841-03-21,SOURCE_DATE_CONFLICT_VERIFIED,S. W. Huffcut,Sylvester W. Huffcut,MG
+Gordon,Polly Ann,Bartholomew H.,McCann,15-Feb-41,1841-02-15,OK,Daniel Barham,Daniel Barham,MG
+Guthrie,Green G.,Mary J.,Vanderen,5-Aug-41,1841-08-05,SOURCE_DATE_CONFLICT_VERIFIED,Thomas Threlkeld,Thomas Threlkeld,MG
+Hall,Eliza Jane,Joseph,Waltrip,4-Oct-41,1841-10-04,OK,Samuel S. Pepper,Samuel S. Pepper,MG
+Hammonds,Thomas,Sinthy Ann,Anglin,1-Dec-41,1841-12-01,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Hampton,William E.,Matilda,Eastin,23-Sep-41,1841-09-23,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+Hart,Delila,John H.,Campbell,30-Jun-41,1841-06-30,SOURCE_DATE_CONFLICT_VERIFIED,Clemme Goar,Clemme Goar,MG
+Heath,Nancy,William,Junkin,22-Jun-41,1841-06-22,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Hedges,Benjamin,Malissa,Bennett,23-Jul-41,1841-07-23,SOURCE_DATE_CONFLICT_VERIFIED,James Gill,James Gill,JP
+Hedges,Rachel,Samuel E.,Scofield,20-Jan-41,1841-01-20,SOURCE_DATE_CONFLICT_VERIFIED,James Ewart,James Ewart,JP
+Highland,Mary,Henry B.,Russell,7-Jan-41,1841-01-07,SOURCE_DATE_CONFLICT_VERIFIED,Thomas Jeffris,Thomas Jeffries,JP
+Honn,Nicholas,Katharine,Jennings,15-Jul-41,1841-07-15,SOURCE_DATE_CONFLICT_VERIFIED,James Ewart,James Ewart,JP
+Hood,Aaron,Cinthia Ann,McIntosh,8-Apr-41,1841-04-08,SOURCE_DATE_CONFLICT_VERIFIED,William H. Martin,William H. Martin,
+Hood,Benjamin W.,Hannah,Skinner,19-Aug-41,1841-08-19,SOURCE_DATE_CONFLICT_VERIFIED,William D. Watson,William D. Watson,MG
+Hoots,John,Sarah J.,Fuller,23-Sep-41,1841-09-23,SOURCE_DATE_CONFLICT_VERIFIED,John Apperson,John Apperson,
+Hopping,Mary Elizabeth,Alfred,Johnson,25-Aug-41,1841-08-25,SOURCE_DATE_CONFLICT_VERIFIED,William D. Watson,William D. Watson,MG
+Hulin,Oron,Mary,Rodgers,29-Jul-41,1841-07-29,SOURCE_DATE_CONFLICT_VERIFIED,James Gill,James Gill,JP
+Hunt,Sarah,Nicholas,Curtis,1-Jan-41,1841-01-01,SOURCE_DATE_CONFLICT_VERIFIED,Samuel Hoge,Samuel Hoge,JP
+Hutten,Pelina,David,Porter,4-Aug-41,1841-08-04,SOURCE_DATE_CONFLICT_VERIFIED,Samuel S. Pepper,Samuel S. Pepper,MG
+Ingrum,Malinda,James,Bolin,11-Nov-41,1841-11-11,OK,Robert V. Alexander,Robert V. Alexander,
+Jennings,Katharine,Nicholas,Honn,13-Jul-41,1841-07-13,SOURCE_DATE_CONFLICT_VERIFIED,James Ewart,James Ewart,JP
+Johnson,Alfred,Mary Elizabeth,Hopping,26-Aug-41,1841-08-26,SOURCE_DATE_CONFLICT_VERIFIED,William D. Watson,William D. Watson,MG
+Johnson,Louisa,Samuel V.,Little,3-Jul-41,1841-07-03,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Jones,Katherine,George,Birch,19-Mar-41,1841-03-19,SOURCE_DATE_CONFLICT_VERIFIED,Samuel S. Pepper,Samuel S. Pepper,
+Jones,Mary,Daniel,Evinger,27-Feb-41,1841-02-27,SOURCE_DATE_CONFLICT_VERIFIED,Samuel S. Pepper,Samuel S. Pepper,
+Junkin,William,Nancy,Heath,22-Jun-41,1841-06-22,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Kelley,Spear,Emily,Lewis,11-Mar-41,1841-03-11,SOURCE_DATE_CONFLICT_VERIFIED,Henry C. Dunbar,Henry C. Dunbar,JP
+Kennedy,James,Nancy,Fuwill,7-Jan-41,1841-01-07,SOURCE_DATE_CONFLICT_VERIFIED,William C. Bundell,William C. Bundell,TD
+Kingery,John,Nancy,Mullin,21-Jan-41,1841-01-21,SOURCE_DATE_CONFLICT_VERIFIED,Robert V. Alexander,Robert V. Alexander,
+Larue,Margaret R.,Washington,Eastin,30-Jul-41,1841-07-30,SOURCE_DATE_CONFLICT_VERIFIED,Thomas Jeffris,Thomas Jeffries,JP
+Letner,Delila,William J.,Lewis,24-Feb-41,1841-02-24,OK,Guilford Dudley,Guilford Dudley,JP
+Lewis,Emily,Spear,Kelley,9-Mar-41,1841-03-09,SOURCE_DATE_CONFLICT_VERIFIED,Henry C. Dunbar,Henry C. Dunbar,JP
+Lewis,William J.,Delila,Letner,24-Feb-41,1841-02-24,OK,Guilford Dudley,Guilford Dudley,JP
+Linn,Mary E.,Stephen,Bovell,13-Apr-41,1841-04-13,SOURCE_DATE_CONFLICT_VERIFIED,John McDonald,John McDonald,VDM
+Little,Hester,Ephriam M.,Faunce,27-Mar-41,1841-03-27,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Little,Samuel V.,Louisa,Johnson,3-Jul-41,1841-07-03,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Logan,Katharine Jane,William,Dugger,16-OCT-41,1841-10-16,SOURCE_DATE_CONFLICT_VERIFIED,J. Gruwell,J. Gruwell,JP
+Lookhart,William,Harriet,Newell,22-AUG-41,1841-08-22,SOURCE_DATE_CONFLICT_VERIFIED,Benjamin Bole,Benjamin Bole,MG
+Low,Eli,Mary,Tipton,12-SEP-41,1841-09-12,SOURCE_DATE_CONFLICT_VERIFIED,Guilford Dudley,Guilford Dudley,JP
+Mann,Sarah Jane,John J,Cottingham,26-FEB-41,1841-02-26,SOURCE_DATE_CONFLICT_VERIFIED,James Gill,James Gill,JP
+Mastin,James,Polly,Campbell,21-OCT-41,1841-10-21,SOURCE_DATE_CONFLICT_VERIFIED,Thos. Jeffris,Thomas Jeffries,JP
+McAlister,David R,Fanny,Collinds,14-OCT-41,1841-10-14,SOURCE_DATE_CONFLICT_VERIFIED,Wm. Wallace,William Wallace,JP
+McCann,Bartholomew H,Polly Ann,Gordon,15-FEB-41,1841-02-15,OK,"D, Barham",D Barham,MG
+McCommie,Anderson,Emily Jane,Baugher,03-JUN-41,1841-06-03,SOURCE_DATE_CONFLICT_VERIFIED,Wm. Walker,William Walker,JP
+McIntosh,Cinthia Ann,Aaron,Hood,03-APR-41,1841-04-03,SOURCE_DATE_CONFLICT_VERIFIED,William H. Martin,William H. Martin, 
+Michael,Charles,Catherine,Fickes,18-NOV-41,1841-11-18,SOURCE_DATE_CONFLICT_VERIFIED,Thos. Jeffris,Thomas Jeffries,JP
+Miller,Harriet R.,John F,Parcels,05-MAY-41,1841-05-05,OK,Thos. Threlkeld,Thomas Threlkeld,MG
+Minor,Rachel,John,Woodall,28-SEP-41,1841-09-28,SOURCE_DATE_CONFLICT_VERIFIED,Elza Noy,Elza Noy,MG
+Mitchel,Mary,Alfred J. L.,Brook,07-APR-41,1841-04-07,SOURCE_DATE_CONFLICT_VERIFIED,John McDonald,John McDonald,VDM
+Mitchell,William B,Elizabeth,Zimmerman,25-NOV-41,1841-11-25,SOURCE_DATE_CONFLICT_VERIFIED,Samuel Hodge,Samuel Hodge,JP
+Moore,Henly L,Sarah,Stoddert,16-MAR-41,1841-03-16,OK,H. C. Dunbar,Henry C. Dunbar,JP
+Moore,Mary,John,Allen,26-MAY-41,1841-05-26,SOURCE_DATE_CONFLICT_VERIFIED,Wm. Walker,William Walker,JP
+Moore,Phebe,Washington,Brown,02-AUG-41,1841-08-02,OK,Elijah Osburn,Elijah Osburn,LG
+Moore,Susan,John,Stricklin,27-NOV-41,1841-11-27,SOURCE_DATE_CONFLICT_VERIFIED,Ebenezer Alexander,Ebenezer Alexander,JP
+Morgan,Katherine Jane,Samuel,Ross,01-FEB-41,1841-02-01,SOURCE_DATE_CONFLICT_VERIFIED,Wm. Wallace,William Wallace,JP
+Morris (Mrs.),Cilia,Othniel,Preston,16-JUN-41,1841-06-16,OK,William Stewart,William Stewart,JP
+Morrison,William N,Alphia C,Campbell,05-AUG-41,1841-08-05,SOURCE_DATE_CONFLICT_VERIFIED,John McDonald,John McDonald,MG
+Mullin,Nancy,John,Kingery,15-JAN-41,1841-01-15,SOURCE_DATE_CONFLICT_VERIFIED,Robert V. Alexander,Robert V. Alexander, 
+Mullin,Thomas J,Margaret Ann,Bliss,13-JAN-41,1841-01-13,OK,Thos. Jeffris,Thomas Jeffries,JP
+Newell,Harriet,William,Lookhart,21-AUG-41,1841-08-21,SOURCE_DATE_CONFLICT_VERIFIED,Benjamin Bole,Benjamin Bole,MG
+Nicholson,Matilda,David S,Rankin,13-DEC-41,1841-12-13,SOURCE_DATE_CONFLICT_VERIFIED,John McDonald,John McDonald,UD
+Noblett,William,Elizabeth,Stuck,06-JUN-41,1841-06-06,SOURCE_DATE_CONFLICT_VERIFIED,William Stewart,William Stewart,JP
+Osbourn,William,Nancy,Stimman,23-DEC-41,1841-12-23,SOURCE_DATE_CONFLICT_VERIFIED,Hawkins Fuller,Hawkins Fuller,JP
+Parcels,John F,Harriet R,Miller,05-MAY-41,1841-05-05,OK,Thos.Threlkeld,Thomas Threlkeld,LD
+Patton,John,Martha R,Barnet,25-NOV-41,1841-11-25,SOURCE_DATE_CONFLICT_VERIFIED,John McDonald,John McDonald, 
+Pervis (Pierce),Leroy,Jane,Carpenter,31-JAN-41,1841-01-31,SOURCE_DATE_CONFLICT_VERIFIED,James Gill,James Gill,jp
+Peterson,Aaron,Martha,Drummond,04-NOV-41,1841-11-04,SOURCE_DATE_CONFLICT_VERIFIED,Thos. Jeffris,Thomas Jeffries,JP
+Peters,Martha,William,Elless,12-JUL-41,1841-07-12,SOURCE_DATE_CONFLICT_VERIFIED,J. Gruwell,J. Gruwell,JP
+Phipps,James,Sarah,Vanmeter,11-NOV-41,1841-11-11,SOURCE_DATE_CONFLICT_VERIFIED,Thos. Jeffris,Thomas Jeffries,JP
+Phipps,Mariah,Benjamin,Wright,08-JAN-41,1841-01-08,SOURCE_DATE_CONFLICT_VERIFIED,Hull Tower,Hull Tower,MG
+Pitmon,Eleanor,Elihu,Pridemore,23-AUG-41,1841-08-23,SOURCE_DATE_CONFLICT_VERIFIED,Standley B. Walker,Standley B. Walker,MG
+Porter,David,Pelina,Hutten,05-AUG-41,1841-08-05,SOURCE_DATE_CONFLICT_VERIFIED,Samuel S. Pepper,Samuel S. Pepper,MG
+Preston,Othniel,Cilia,Morris (Mrs.),16-JUN-41,1841-06-16,OK,William Stewart,William Stewart,JP
+Pridemore,Elihu,Eleanor,Pitmon,24-AUG-41,1841-08-24,SOURCE_DATE_CONFLICT_VERIFIED,Stanley B. Walker,Standley B. Walker,MG
+Rankin,David S,Matilda,Nicholson,14-DEC-41,1841-12-14,SOURCE_DATE_CONFLICT_VERIFIED,John McDonald,John McDonald,VDM
+Redden,Esther,Isaac,Daniels,22-MAR-41,1841-03-22,SOURCE_DATE_CONFLICT_VERIFIED,W. D. Watson,William D. Watson,MG
+Reynolds (Mrs.),Mary,Constant,Williams,25-NOV-41,1841-11-25,OK,Hull Tower,Hull Tower,MG
+Rodgers,Mary,Oron,Hulin,28-JUL-41,1841-07-28,SOURCE_DATE_CONFLICT_VERIFIED,James Gill,James Gill,JP
+Ross,Samuel,Katherine Jane,Morgan,03-FEB-41,1841-02-03,SOURCE_DATE_CONFLICT_VERIFIED,Wm Wallace,William Wallace,JP
+Russell,Henry B,Mary,Highland,14-JAN-41,1841-01-14,SOURCE_DATE_CONFLICT_VERIFIED,Thos. Jeffris,Thomas Jeffries,JP
+Sawyer Jr.,Charles,Julia Ann,Dejarnett,09-FEB-41,1841-02-09,OK,Wm. Allison,William Allison, 
+Scofield,Samuel E,Rachel,Hedges,24-JAN-41,1841-01-24,SOURCE_DATE_CONFLICT_VERIFIED,James Ewart,James Ewart,JP
+Scott,Abigail,Oliver,Beals,25-AUG-41,1841-08-25,OK,not given,not given, 
+Sealey,William,Susan,Belcher,02-SEP-41,1841-09-02,SOURCE_DATE_CONFLICT_VERIFIED,Robert U. Alexander,Robert U. Alexander, 
+Shaw,Emily A,Benjamin,Beavers,13-MAR-41,1841-03-13,SOURCE_DATE_CONFLICT_VERIFIED,John W. Parson,John W. Parson,MG
+Skinner,Hannah,Benjamin W,Hood,16-AUG-41,1841-08-16,SOURCE_DATE_CONFLICT_VERIFIED,William D. Watson,William D. Watson,MG
+Spoon,Elisabeth,David,Carson,11-JAN-41,1841-01-11,SOURCE_DATE_CONFLICT_VERIFIED,James W. Ward,James W. Ward,JP
+Stewart,Amelia,Garret,Cavener,23-MAR-41,1841-03-23,SOURCE_DATE_CONFLICT_VERIFIED,Samuel P. Barr,Samuel P. Barr,MG
+Stimman,Nancy,William,Osbourn,14-DEC-41,1841-12-14,SOURCE_DATE_CONFLICT_VERIFIED,Hawkins Fuller,Hawkins Fuller,JP
+Stinson,Rebecca,Daniel G.W,Ames,05-JUL-41,1841-07-05,SOURCE_DATE_CONFLICT_VERIFIED,Henry C. Dunbar,Henry C. Dunbar,JP
+Stoddert,Sarah,Henly L,Moore,16-MAR-41,1841-03-16,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Stone,Lydia,Levi F.,Beals,22-MAY-41,1841-05-22,OK,C. C. Goar,C. C. Goar,MG
+Stricklin,John,Susan,Moore,01-DEC-41,1841-12-01,SOURCE_DATE_CONFLICT_VERIFIED,EEbenezer Alexander,EEbenezer Alexander,
+Stuck,Elizabeth,William,Noblett,02-JUN-41,1841-06-02,SOURCE_DATE_CONFLICT_VERIFIED,William Stewart,William Stewart,JP
+Stull,Temperance,David,Black,17-APR-41,1841-04-17,SOURCE_DATE_CONFLICT_VERIFIED,James Gill,James Gill,JP
+Thompson,Prescilla,Lewis H. ,Goodwin,18-MAR-41,1841-03-18,SOURCE_DATE_CONFLICT_VERIFIED,S. W. Huffcut,Sylvester W. Huffcut,MG
+Tipton,Mary,Eli,Low,11-SEP-41,1841-09-11,SOURCE_DATE_CONFLICT_VERIFIED,Guilford Dudley,Guilford Dudley,JP
+Tool,Mary S.,Washington,Fleenor,27-JAN-41,1841-01-27,OK,Henry C. Dunbar,Henry C. Dunbar,JP
+Tully,Dillard,Katharine,Berry,15-AUG-41,1841-08-15,SOURCE_DATE_CONFLICT_VERIFIED,J. Goodwin,John Goodwin,ECC
+Vanderen,Mary J.,Green G.,Guthrie,02-AUG-41,1841-08-02,SOURCE_DATE_CONFLICT_VERIFIED,Thos. Threlkeld,Thomas Threlkeld,MG
+Vanfleet,Joshua,Susan,Frost (Mrs.),09-SEP-41,1841-09-09,OK,H. C. Dunbar,Henry C. Dunbar,JP
+Vanmeter,Sarah,James,Phipps,10-NOV-41,1841-11-10,SOURCE_DATE_CONFLICT_VERIFIED,Thos. Jeffris,Thomas Jeffries,JP
+Walters,Josephus,Sarah,Wells,07-JAN-41,1841-01-07,SOURCE_DATE_CONFLICT_VERIFIED,David Winkler,David Winkler,JP
+Walters,Nancy,Andrew,Caldwell,26-FEB-41,1841-02-26,OK,David Dryden,David Dryden,JP
+Walton,Cibby,Jesse B. S.,Chasteen,01-NOV-41,1841-11-01,SOURCE_DATE_CONFLICT_VERIFIED,Wm. Wallace,William Wallace,JP
+Walton,Lewis,Christina,Driskill (Mrs.),21-JAN-41,1841-01-21,SOURCE_DATE_CONFLICT_VERIFIED,Henry C. Dunbar,Henry C. Dunbar,JP
+Waltrip,Joseph,Eliza Jane,Hall,04-OCT-41,1841-10-04,OK,S. S. Pepper,Samuel S. Pepper,MG
+Weaver,Katharine,John,Winkleback,03-MAR-41,1841-03-03,SOURCE_DATE_CONFLICT_VERIFIED,S. B. Slelledy,S. B. Slelledy,JP
+Wells,Sarah,Josephus,Walters,04-JAN-41,1841-01-04,SOURCE_DATE_CONFLICT_VERIFIED,David Winkler,David Winkler,JP
+White,James,Sarah,Cox,01-APR-41,1841-04-01,SOURCE_DATE_CONFLICT_VERIFIED,Guilford Dudley,Guilford Dudley,JP
+Williams,Constant,Mary,Reynolds (Mrs.),25-NOV-41,1841-11-25,OK,Hull Tower,Hull Tower,MG
+Willson,Isaac,Rebecca,Ashby,04-FEB-41,1841-02-04,SOURCE_DATE_CONFLICT_VERIFIED,Samuel S. Pepper,Samuel S. Pepper,PG
+Wilson,Marcus,Jane,Gillett,26-AUG-41,1841-08-26,SOURCE_DATE_CONFLICT_VERIFIED,Daniel Barham,Daniel Barham,MG
+Winkleback,John,Katharine,Weaver,04-MAR-41,1841-03-04,SOURCE_DATE_CONFLICT_VERIFIED,S. B. Shelledy,Stephen B. Shelledy,JP
+Wisely,James,Mary Ann,Fraise,14-FEB-41,1841-02-14,SOURCE_DATE_CONFLICT_VERIFIED,James Ward,James Ward,JP
+Woodall,John,Rachel,Minor,30-SEP-41,1841-09-30,SOURCE_DATE_CONFLICT_VERIFIED,Elza Nay,Elza Nay,MG
+Woodson,William A.,Estaline M.,Erwin,08-APR-41,1841-04-08,SOURCE_DATE_CONFLICT_VERIFIED,James Gill,James Gill,JP
+Wright,Benjamin,Mariah,Phipps,14-JAN-41,1841-01-14,SOURCE_DATE_CONFLICT_VERIFIED,Hull Tower,Hull Tower,MG
+Zimmerman,Elizabeth,William B.,Mitchell,23-NOV-41,1841-11-23,SOURCE_DATE_CONFLICT_VERIFIED,Samuel Hoge,Samuel Hoge,JP
+Eastin,Matilda,William E.,Hampton,23-Sep-41,1841-09-23,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+Eastin,Washington,Margaret R.,Larue,1-Aug-41,1841-08-01,SOURCE_DATE_CONFLICT_VERIFIED,Thomas Jeffris,Thomas Jeffries,JP

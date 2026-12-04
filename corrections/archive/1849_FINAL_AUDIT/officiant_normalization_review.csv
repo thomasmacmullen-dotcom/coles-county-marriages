@@ -1,0 +1,9 @@
+﻿RECORD_ID_1,RECORD_ID_2,ENTRY_1,ENTRY_2,NAME_DIFF,DATE_1,DATE_2,DATE_FLAG_1,DATE_FLAG_2,OFFICIAL_ORIGINAL_1,OFFICIAL_ORIGINAL_2,OFFICIAL_NORMALIZED_1,OFFICIAL_NORMALIZED_2,SUFFIX_1,SUFFIX_2,NAME_MISMATCH,DATE_MISMATCH,NORMALIZED_OFFICIANT_MISMATCH,ORIGINAL_OFFICIANT_MISMATCH,SUFFIX_MISMATCH
+CCM-1849-0101,CCM-1849-0135,"Gruwell, Mary / Malden Janes","Janes, Malden / Mary Gruwell",,25-OCT-49,25-OCT-49,OK,OK,Not Given,not given,Not Given,not given,,,False,False,True,True,False
+CCM-1849-0103,CCM-1849-0215,"Hall, Jabece / Sophia Walker","Walker, Sophia / Jabece Hall",,22-JUL-49,22-JUL-49,OK,OK,Not given,not given,Not given,not given,, ,False,False,True,True,False
+CCM-1849-0111,CCM-1849-0249,"Hart, John C. / Rosa Ann Linder","Linder, Rosa Ann / John C. Hart",,11-DEC-49,11-Dec-49,OK,OK,W.W Bishop,W. W. Bishop,W. W Bishop,W. W. Bishop,CC,CC,False,False,True,True,False
+CCM-1849-0152,CCM-1849-0250,"Moore, Amanda Jane / John K. Louthan","Louthan, John K. / Amanda Jane Moore",,26-NOV-49,26-Nov-49,OK,OK,Jas.Adams,Jas. Adams,James Adams,Jas. Adams,MG VDM,MG VDM,False,False,True,True,False
+CCM-1849-0179,CCM-1849-0216,"Rennels, Edmund / Martha Waltrip","Waltrip, Martha / Edmund Rennels",,21-FEB-49,21-FEB-49,OK,OK,John Goodman,John.Goodman,John Goodman,John. Goodman,MG,MG ECC,False,False,True,True,True
+CCM-1849-0180,CCM-1849-0214,"Rennels, Henry / Mary Walker","Walker, Mary / Henry Rennels",,17-FEB-49,17-FEB-49,OK,OK,John Goodman,J.Goodman,John Goodman,J. Goodman,MG,MG ECC,False,False,True,True,True
+CCM-1849-0186,CCM-1849-0263,"Roberts, Ann E. / Robert A. Mitchell","Mitchell, Robert A. / Ann E. Roberts",,19-MAR-49,19-Mar-49,OK,OK,J.McDonald,John McDonald,J. McDonald,John McDonald,MG VDM,MG VDM,False,False,True,True,False
+CCM-1849-0195,CCM-1849-0260,"Skidmore, John / Susan McKinzy","McKinzy, Susan / John Skidmore",,07-MAR-49,7-Mar-49,OK,OK,R.S.Mills,Robert S. Mills,R. S. Mills,Robert S. Mills,JP,,False,False,True,True,True

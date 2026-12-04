@@ -1,0 +1,4 @@
+﻿record_id_1,indexed_name_1,spouse_1,date_1,record_id_2,indexed_name_2,spouse_2,date_2,reciprocal_name_similarity,same_date,review
+CCM-1836-0015,"Bell, James",Margaret Brown,19-Feb-36,CCM-1836-0024,"Brown, Margaret",James Bell,19-Dec-36,1.0,no,routine
+CCM-1836-0028,"Cate, Nancy",Mark (Mack) Short,17-Mar-36,CCM-1836-0129,"Short, Mark",Nancy Cate,5-Jun-36,0.917,no,routine
+CCM-1836-0152,"Williams, Reubin",Sally Sheets,5-Sep-36,CCM-1836-0128,"Sheets, Sally",Reubin Williams,15-Sep-36,1.0,no,routine

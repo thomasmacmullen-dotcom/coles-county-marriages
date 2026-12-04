@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the project and the original 1976 publication."
+title: "Coles County Early Marriages Project (1831–1850)"
+type: dataset
+authors:
+  - family-names: MacMullen
+    given-names: Thomas
+repository-code: "https://github.com/thomasmacmullen-dotcom/coles-county-marriages"
+keywords:
+  - genealogy
+  - digital humanities
+  - historical records
+  - Coles County Illinois

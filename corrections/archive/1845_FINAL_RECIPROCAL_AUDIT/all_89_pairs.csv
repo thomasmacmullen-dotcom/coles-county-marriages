@@ -1,0 +1,90 @@
+﻿RECORD_ID_A,INDEX_A,DATE_A,DATE_FLAG_A,RECORD_ID_B,INDEX_B,DATE_B,DATE_FLAG_B,PAIR_CLASS,DATE_DIFFERENCE
+CCM-1845-0001,"Abbott, Catharine / Samuel Lewis",03-Mar-45,OK,CCM-1845-0107,"Lewis, Samuel / Catharine Abbott",03-Mar-45,OK,exact,NO
+CCM-1845-0002,"Abbott, Elizabeth / Samuel Dehart",06-Nov-45,OK,CCM-1845-0056,"Dehart, Samuel / Elizabeth Abbott",06-Nov-45,OK,exact,NO
+CCM-1845-0003,"Adams, John J. / Caroline Dryden",25-Jan-45,OK,CCM-1845-0063,"Dryden, Caroline / John J Adams",25-Jan-45,OK,exact,NO
+CCM-1845-0004,"Allgood, William / Margaret Patterson",06-May-45,SOURCE_DATE_CONFLICT_VERIFIED,CCM-1845-0140,"Patterson, Margaret / William Allgood",05-May-45,SOURCE_DATE_CONFLICT_VERIFIED,exact,YES
+CCM-1845-0005,"Allison, Andrew H. / Hannah E. Dryden",27-Dec-45,OK,CCM-1845-0064,"Dryden, Hannah E. / Andrew.H Allison",27-Dec-45,OK,exact,NO
+CCM-1845-0006,"Anderson, Mary / George L. Catlin",29-Jan-45,OK,CCM-1845-0036,"Catlin, George L. / Mary Elizabeth Anderson",29-Jan-45,OK,variation,NO
+CCM-1845-0007,"Ansley, Elizabeth / Mathias Beavers",31-Dec-45,OK,CCM-1845-0017,"Beavers, Mathias / Elizabeth Ansley",31-Dec-45,OK,exact,NO
+CCM-1845-0008,"Anson, Elizabeth L. / William Love",22-Nov-45,OK,CCM-1845-0109,"Love, William / Elizabeth L Anson",22-Nov-45,OK,exact,NO
+CCM-1845-0009,"Apperson, Sidney M. / Willis A. Clark",22-Dec-45,OK,CCM-1845-0042,"Clark, Willis A. / Sidney M. Apperson",22-Dec-45,OK,exact,NO
+CCM-1845-0010,"Ashby, Leathy Ann / George W. Brooks",21-Mar-45,OK,CCM-1845-0027,"Brooks, George W. / Leathy Ann Ashby",21-Mar-45,OK,exact,NO
+CCM-1845-0011,"Ashmore, Margaret M. / Samuel R. Austin",08-May-45,OK,CCM-1845-0015,"Austin, Samuel R. / Margaret M. Ashmore",08-May-45,OK,exact,NO
+CCM-1845-0012,"Ashmore, Samuel H. / Matilda Boyers",16-Jun-45,OK,CCM-1845-0023,"Boyers, Matilda / Samuel H. Ashmore",16-Jun-45,OK,exact,NO
+CCM-1845-0013,"Ashmore, Eliza Jane (Mrs.) / Shelton Carter",31-Dec-45,OK,CCM-1845-0035,"Carter, Shelton Mrs. / Eliza Jane Ashmore",31-Dec-45,OK,variation,NO
+CCM-1845-0014,"Augden, Alexander / Adeline L. Coleman",17-May-45,OK,CCM-1845-0043,"Coleman, Adaline L. / Alexander Augden",17-May-45,OK,variation,NO
+CCM-1845-0016,"Barnés, Nathaniel / Susannah Fowler",24-Feb-45,OK,CCM-1845-0076,"Fowler, Susannsh / Nathaniel Barnes",24-Feb-45,OK,variation,NO
+CCM-1845-0018,"Bell, Dennis / Rachel Morris",13-Sep-45,OK,CCM-1845-0131,"Morris, Rachel / Dennis Bell",13-Sep-45,OK,exact,NO
+CCM-1845-0019,"Benjamin, William S. / Mary Lowry",27-Apr-45,OK,CCM-1845-0112,"Lowry, Mary / William S Benjamin",27-Apr-45,OK,exact,NO
+CCM-1845-0020,"Birch, Martha / John J. Logan",15-Nov-45,OK,CCM-1845-0108,"Logan, John J / Martha Birch",15-Nov-45,OK,exact,NO
+CCM-1845-0021,"Black, Josiah O. / Margaret Ann Perkins",29-Dec-45,OK,CCM-1845-0142,"Perkins, Margaret Ann / Josiah O Black",29-Dec-45,OK,exact,NO
+CCM-1845-0022,"Blair, Lucinda / William Moody",07-Jan-45,OK,CCM-1845-0129,"Moody, William / Lucinda Blair",07-Jan-45,OK,exact,NO
+CCM-1845-0024,"Bradford, Lydia / William Cossel",24-Dec-45,OK,CCM-1845-0047,"Cossel, William / Lydia Bradford",24-Dec-45,OK,exact,NO
+CCM-1845-0025,"Braun, Malinda / Thomas K. Fleming",22-Nov-45,OK,CCM-1845-0074,"Fleming, Thomas K. / Malinda Braun",22-Nov-45,OK,exact,NO
+CCM-1845-0026,"Brocket, Frederick Mrs / Margaret Sanders",03-Dec-45,OK,CCM-1845-0152,"Sanders, Margaret (Mrs) / Frederick Brocket",03-Dec-45,OK,variation,NO
+CCM-1845-0028,"Brown, Elizabeth / Harriet-calvin L. Burt",25-Feb-45,OK,CCM-1845-0032,"Burt, Calvin L. / Elizabeth Harriet Brown",25-Feb-45,OK,variation,NO
+CCM-1845-0029,"Brown, Jacob J. / Ann Elizabeth Javins",20-Jun-45,OK,CCM-1845-0096,"Javins, Ann Elizabeth / Jacob J Brown",20-Jun-45,OK,exact,NO
+CCM-1845-0030,"Bruster, Amanda / Henry C. Dunbar",18-Feb-45,OK,CCM-1845-0066,"Dunbar, Henry Clay / Amanda Bruster",18-Feb-45,OK,variation,NO
+CCM-1845-0031,"Bruster, Vienna / Robert Lawrence",05-Mar-45,OK,CCM-1845-0104,"Lawrence, Robert / Vienna Bruster",05-Mar-45,OK,exact,NO
+CCM-1845-0033,"Campbell, Mary / Richard Champion",19-Nov-45,OK,CCM-1845-0038,"Champion, Richard / Mary Campbell",19-Nov-45,OK,exact,NO
+CCM-1845-0034,"Cannedy, Joseph / Maria Grege",08-Jan-45,OK,CCM-1845-0086,"Gregg, Meria / Joseph Cannedy",08-Jan-45,OK,variation,NO
+CCM-1845-0037,"Chadd, Mary / William Kirkpatrick",18-Jan-45,OK,CCM-1845-0102,"Kirkpatrick, William / Mary Chadd",18-Jan-45,OK,exact,NO
+CCM-1845-0039,"Clark, Katherine / Jeremiah Craig",22-Dec-45,OK,CCM-1845-0048,"Craig, Jeremiah / Katherine Clark",22-Dec-45,OK,exact,NO
+CCM-1845-0040,"Clark, Malinda / John H. Rardin",06-Mar-45,OK,CCM-1845-0148,"Rardin, John H. / Malinda Clark",06-Mar-45,OK,exact,NO
+CCM-1845-0041,"Clark, Ruth / James Parker",19-Jun-45,SOURCE_DATE_CONFLICT_VERIFIED,CCM-1845-0139,"Parker, James / Ruth Clark",19-Jul-45,SOURCE_DATE_CONFLICT_VERIFIED,exact,YES
+CCM-1845-0044,"Coon, Adam Jr. / Eunice Goben",17-Jan-45,OK,CCM-1845-0082,"Goben, Eunice / Adam Coon Jr.",17-Jan-45,OK,variation,NO
+CCM-1845-0045,"Coon, Isaae / Susannah McCord",23-Oct-45,OK,CCM-1845-0119,"McCord, Susannah / Isaac Coon",23-Oct-45,OK,variation,NO
+CCM-1845-0046,"Cossel, Michael Jr. / Martha McCord",31-Dec-45,OK,CCM-1845-0118,"McCord, Martha / Michael Cossel (Jr.)",31-Dec-45,OK,variation,NO
+CCM-1845-0049,"Crawford, Elizabeth / George Penn",18-Nov-45,OK,CCM-1845-0141,"Penn, George / Elizabeth Crawford",18-Nov-45,OK,exact,NO
+CCM-1845-0050,"Cropper, Sarah / Micajah Philips",06-May-45,OK,CCM-1845-0143,"Philips, Micajah / Sarah Cropper",06-May-45,OK,exact,NO
+CCM-1845-0051,"Cross, John / Margaret Farmer",10-Feb-45,OK,CCM-1845-0072,"Farmer, Margaret / John Cross",10-Feb-45,OK,exact,NO
+CCM-1845-0052,"Curry, Thomas J. / Beborah Matthews",04-Dec-45,OK,CCM-1845-0115,"Matthews, Deborah / Thomas J Curry",04-Dec-45,OK,variation,NO
+CCM-1845-0053,"Curry, William P. / Nancy Jane Nash",20-May-45,OK,CCM-1845-0134,"Nash, Nancy Jane / William P Curry",20-May-45,OK,exact,NO
+CCM-1845-0054,"Daugherty, John B. / Eliza Ellen Wiggins",31-Oct-45,OK,CCM-1845-0171,"Wiggins, Eliza Ellen / John B Daugherty",31-Oct-45,OK,exact,NO
+CCM-1845-0055,"Davis, William / Eliza Hays",25-Jan-45,OK,CCM-1845-0090,"Hays, Eliza / William Davis",25-Jan-45,OK,exact,NO
+CCM-1845-0057,"Donaldson, Sally J. / Thomas Lowden",13-Jan-45,OK,CCM-1845-0111,"Lowden, Thomas / Sally J Donaldson",13-Jan-45,OK,exact,NO
+CCM-1845-0058,"Donelson, Mary dane / Hiram Sullivan",27-Aug-45,OK,CCM-1845-0158,"Sullivan, Hiram / Mary Jane Donelson",27-Aug-45,OK,variation,NO
+CCM-1845-0059,"Donica, Elvira / Washington Hannon",16-Jul-45,OK,CCM-1845-0089,"Hannon, Gi.Washington / Elvira Donica",16-Jul-45,OK,variation,NO
+CCM-1845-0060,"Donica, Greenbury / Bathsheba Hannon",03-Mar-45,OK,CCM-1845-0088,"Hannon, Bathsheba / Greenbury Donica",03-Mar-45,OK,exact,NO
+CCM-1845-0061,"Dow, Benjamin R. / Gemima Jane Howard",13-Mar-45,OK,CCM-1845-0093,"Howard, Gemima Jane / Benjamin R. Dow",13-Mar-45,OK,exact,NO
+CCM-1845-0062,"Dowing, Elizabeth / John Frame",05-Nov-45,OK,CCM-1845-0077,"Frame, John / Elizabeth Downing",05-Nov-45,OK,variation,NO
+CCM-1845-0065,"Dugger, Luvina Ann / Malden Jones",29-Nov-45,OK,CCM-1845-0098,"Jones, Malden / Luvina Ann Dugger",29-Nov-45,OK,exact,NO
+CCM-1845-0067,"Eastin, Delila / Thomas Ervin",19-Apr-45,OK,CCM-1845-0070,"Ervin, Thomas / Delila Eastin",19-Apr-45,OK,exact,NO
+CCM-1845-0068,"Eaton, Nancy / James Plew",30-Oct-45,OK,CCM-1845-0144,"Plew, James / Nancy Eaton",30-Oct-45,OK,exact,NO
+CCM-1845-0069,"Eckley, Stephen R. / Elizabeth Eliza Walker",24-Jul-45,OK,CCM-1845-0164,"Walker, Elizabeth Eliza / Stephen R Eckley",24-Jul-45,OK,exact,NO
+CCM-1845-0071,"Evans, Susannah / Hezekieh Vandoren",30-Oct-45,OK,CCM-1845-0162,"Vandoren, Hezekiah / Susannah Evans",30-Oct-45,OK,variation,NO
+CCM-1845-0073,"Fleenor, Levica G. / William McGee",26-Dec-45,OK,CCM-1845-0117,"Mc Gee, William / Levica G Fleenor",26-Dec-45,OK,exact,NO
+CCM-1845-0075,"Foster, Joseph / Susan Shaw",27-Jan-45,OK,CCM-1845-0153,"Shaw, Susan / Joseph Foster",27-Jan-45,OK,exact,NO
+CCM-1845-0078,"Fuller, Mary / John Whitley",28-Jan-45,SOURCE_DATE_CONFLICT_VERIFIED,CCM-1845-0170,"Whitley, John / Mary Fuller",28-Jun-45,SOURCE_DATE_CONFLICT_VERIFIED,exact,YES
+CCM-1845-0079,"Galbreath, Mariah / Moses Jarvis",24-Mar-45,OK,CCM-1845-0095,"Jarvis, Moses / Mariah Galbreath",24-Mar-45,OK,exact,NO
+CCM-1845-0080,"Galladay, Mary Ann / Aaron Reeves",10-Dec-45,OK,CCM-1845-0149,"Reeves, Aaron / Mary Ann Galladay",10-Dec-45,OK,exact,NO
+CCM-1845-0081,"Goben, Abigail / William Junken",03-Nov-45,OK,CCM-1845-0100,"Junken, William / Abigail Goben",03-Nov-45,OK,exact,NO
+CCM-1845-0083,"Gobin Jr., James B. / Adaline Wells",22-Jan-45,SOURCE_DATE_CONFLICT_VERIFIED,CCM-1845-0168,"Wells, Adaline / James B. Gobin Jr.",22-Jun-45,SOURCE_DATE_CONFLICT_VERIFIED,exact,YES
+CCM-1845-0084,"Gordon, Susannah / Wiley Veach",31-Dec-45,OK,CCM-1845-0163,"Veach, Wiley / Susannah Gordon",31-Dec-45,OK,exact,NO
+CCM-1845-0085,"Grant, George K. / Mary C. Mann",28-Nov-45,OK,CCM-1845-0113,"Mann, Mary C / George K Grant",28-Nov-45,OK,exact,NO
+CCM-1845-0087,"Hancock, America / James A. Watson",15-Jan-45,OK,CCM-1845-0165,"Watson, James A. / America Hancock",15-Jan-45,OK,exact,NO
+CCM-1845-0091,"Heath, Darcas / Daniel Parker",08-Jan-45,OK,CCM-1845-0138,"Parker, Daniel / Darcas Heath",08-Jan-45,OK,exact,NO
+CCM-1845-0092,"Hopkins, William / Sarah Winkler",07-Mar-45,OK,CCM-1845-0176,"Winkler, Sarah / William Hopkins",07-Mar-45,OK,exact,NO
+CCM-1845-0094,"Hustin, John / Susan Weaver",25-Jan-45,OK,CCM-1845-0167,"Weaver, Susan / John Hustin",25-Jan-45,OK,exact,NO
+CCM-1845-0097,"Jones, Albert G. / Sarah M Vanderen",16-Jun-45,OK,CCM-1845-0161,"Vanderen, Sarah M. / Albert G Jones",16-Jun-45,OK,exact,NO
+CCM-1845-0099,"Jones, Rebecca G. / William Miller",24-Dec-45,OK,CCM-1845-0123,"Miller, William / Rebecca G Jones",24-Dec-45,OK,exact,NO
+CCM-1845-0101,"Kennedy, Eliza Jane / Joseph Mitchell",06-Nov-45,OK,CCM-1845-0125,"Mitchell, Joseph / Eliza Jane Kennedy",06-Nov-45,OK,exact,NO
+CCM-1845-0103,"Ballow, Charles / Elizabeth Mouser (Mrs.)",15-Mar-45,OK,CCM-1845-0132,"Mouser (Mrs.), Elizabeth / Charles Ballow",15-Mar-45,OK,exact,NO
+CCM-1845-0105,"Levitt, Ignatius / Elizabeth Martin",22-Dec-45,OK,CCM-1845-0114,"Martin, Elizabeth / Ignatius Levitt",22-Dec-45,OK,exact,NO
+CCM-1845-0106,"Lewis, Margaret (Mrs.) / Lewis Reeves",27-Nov-45,OK,CCM-1845-0150,"Reeves, Lewis / (Mrs) Margaret Lewis",27-Nov-45,OK,variation,NO
+CCM-1845-0110,"Low, Sarah Elizabeth / Parmenas Watson",12-Feb-45,OK,CCM-1845-0166,"Watson, Parmenas / Sarah Elizabeth Low",12-Feb-45,OK,exact,NO
+CCM-1845-0116,"Matthews, Mary Ann / Jacob Price",31-Jul-45,OK,CCM-1845-0145,"Price, Jacob / Mary Ann Mathews",31-Jul-45,OK,variation,NO
+CCM-1845-0120,"McIntosh, Melinda L. / James Moore",10-Nov-45,OK,CCM-1845-0130,"Moore, James / Melinda L McIntosh",10-Nov-45,OK,exact,NO
+CCM-1845-0121,"McUmber, Henry / Esther Rabe",28-Jan-45,OK,CCM-1845-0146,"Rabe, Esther / Henry McUmber",28-Jan-45,OK,exact,NO
+CCM-1845-0122,"Michael, Mary / Abraham Wilson",22-Dec-45,OK,CCM-1845-0174,"Wilson, Abraham / Mary Michael",22-Dec-45,OK,exact,NO
+CCM-1845-0124,"Minor, Lucy / John Woodall",30-May-45,OK,CCM-1845-0177,"Woodall, John / Lucy Minor",30-May-45,OK,exact,NO
+CCM-1845-0126,"Mitchell, Margaret J. / James Moffett",28-Apr-45,OK,CCM-1845-0128,"Moffett, James / Margaret J Mitchell",28-Apr-45,OK,exact,NO
+CCM-1845-0127,"Mitchell, Mary Elizabeth / Eli Wiley",30-Jan-45,OK,CCM-1845-0172,"Wiley, Eli / Mary Elizabeth Mitchell",30-Jan-45,OK,exact,NO
+CCM-1845-0133,"Nash, Mary / John Nichols",24-Jun-45,OK,CCM-1845-0135,"Nichols, John / Mary Nash",24-Jun-45,OK,exact,NO
+CCM-1845-0136,"Nolind, George W / Sally Terry",11-Oct-45,OK,CCM-1845-0159,"Terry, Sally / George W Nolind",11-Oct-45,OK,exact,NO
+CCM-1845-0137,"Orchard, Mary Ann / Samuel Smith",12-Aug-45,OK,CCM-1845-0155,"Smith, Samuel / Mary Ann Orchard",12-Aug-45,OK,exact,NO
+CCM-1845-0147,"Rankin, James M. / Mary Woods",10-Mar-45,OK,CCM-1845-0179,"Woods, Mary / James M Rankin",10-Mar-45,OK,exact,NO
+CCM-1845-0151,"Robinson, Alcy Jane / John Turner",10-Oct-45,OK,CCM-1845-0160,"Turner, John / Alcy Jane Robinson",10-Oct-45,OK,exact,NO
+CCM-1845-0154,"Sherwood, Thomas C. / Eliza A Woods",07-Feb-45,OK,CCM-1845-0178,"Woods, Eliza A. / Thomas C Sherwood",07-Feb-45,OK,exact,NO
+CCM-1845-0156,"Stone, John / Pamelia White",11-Jan-45,OK,CCM-1845-0169,"White, Pamelia / John Stone",11-Jan-45,OK,exact,NO
+CCM-1845-0157,"Sublet, James H. / Letitia Wiley",07-Oct-45,OK,CCM-1845-0173,"Wiley, Letitia / James H Sublet",07-Oct-45,OK,exact,NO

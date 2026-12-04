@@ -1,0 +1,179 @@
+﻿LASTNAME1,FIRSTNAME1,FIRSTNAME2,LASTNAME2,MARRIAGE_DATE_ORIGINAL,MARRIAGE_DATE_NORMALIZED,DATE_REVIEW_FLAG,OFFICIAL_ORIGINAL,OFFICIAL_NORMALIZED,SUFFIX
+Abbott,Catharine,Samuel,Lewis,03-Mar-45,1845-03-03,OK,W. D. Watson,William D. Watson,MG
+Abbott,Elizabeth,Samuel,Dehart,06-Nov-45,1845-11-06,OK,G. M. Hansen,George M. Hanson,MG
+Adams,John J.,Caroline,Dryden,25-Jan-45,1845-01-25,OK,John McDonald,John McDonald,VDM
+Allgood,William,Margaret,Patterson,06-May-45,1845-05-06,SOURCE_DATE_CONFLICT_VERIFIED,J. Chamberlin,John Chamberlin,
+Allison,Andrew H.,Hannah E.,Dryden,27-Dec-45,1845-12-27,OK,J. McDonald,J. McDonald,VDM
+Anderson,Mary Elizabeth,George L.,Catlin,29-Jan-45,1845-01-29,OK,David Barham,David Barham,
+Ansley,Elizabeth,Mathias,Beavers,31-Dec-45,1845-12-31,OK,J. A. Hulin,J. A. Hulin,JP
+Anson,Elizabeth L.,William,Love,22-Nov-45,1845-11-22,OK,W. W. Gannaway,W. W. Gannaway,MG
+Apperson,Sidney M.,Willis A.,Clark,22-Dec-45,1845-12-22,OK,G. M. Hansen,George M. Hanson,MG
+Ashby,Leathy Ann,George W.,Brooks,21-Mar-45,1845-03-21,OK,E. Pepper MG,E. Pepper MG,MGC
+Ashmore,Margaret M.,Samuel R.,Austin,08-May-45,1845-05-08,OK,T Hardin,Thomas Hardin,JP
+Ashmore,Samuel H.,Matilda,Boyers,16-Jun-45,1845-06-16,OK,J M. Moddrill,J M. Moddrill,JP
+Ashmore (Mrs.),Eliza Jane,Shelton,Carter,31-Dec-45,1845-12-31,OK,John M.   Moddrell,John M. Moddrell,
+Augden,Alexander,Adeline L.,Coleman,17-May-45,1845-05-17,OK,S C. Ashmore,S C. Ashmore,JP
+Austin,Samuel R.,Margaret M.,Ashmore,08-May-45,1845-05-08,OK,T Hardin,Thomas Hardin,JP
+Barnes,Nathaniel,Susannah,Fowler,24-Feb-45,1845-02-24,OK,John M. Moddrell,John M. Moddrell,
+Beavers,Mathias,Elizabeth,Ansley,31-Dec-45,1845-12-31,OK,J.A Hulin,J. A Hulin,JP
+Bell,Dennis,Rachel,Morris,13-Sep-45,1845-09-13,OK,Wm. Gilman,William Gilman,Jp
+Benjamin,William S.,Mary,Lowry,27-Apr-45,1845-04-27,OK,T. Threlkeld,T. Threlkeld,MG
+Birch,Martha,John J.,Logan,15-Nov-45,1845-11-15,OK,Wm Tichner,William Tichner,
+Black,Josiah O.,Margaret Ann,Perkins,29-Dec-45,1845-12-29,OK,J.A Steele,John A. Steele,MG
+Blair,Lucinda,William,Moody,07-Jan-45,1845-01-07,OK,J. H Modrell,John H. Modrell,JP
+Boyers,Matilda,Samuel H.,Ashmore,16-Jun-45,1845-06-16,OK,J. H Modrell,John H. Modrell,JP
+Bradford,Lydia,William,Cossel,24-Dec-45,1845-12-24,OK,Wm. Gilman,William Gilman,Jp
+Braun,Malinda,Thomas K.,Fleming,22-Nov-45,1845-11-22,OK,John M. Logan,John M. Logan,JP
+Brocket,Frederick,Margaret,Sanders (Mrs.),03-Dec-45,1845-12-03,OK,Ebenezer Alexander,Ebenezer Alexander,
+Brooks,George W.,Leathy Ann,Ashby,21-Mar-45,1845-03-21,OK,E. Pepper,E. Pepper,Mcc
+Brown,Elizabeth Harriet,Calvin L.,Burt,25-Feb-45,1845-02-25,OK,D. R. Williams,D. R. Williams,
+Brown,Jacob J.,Ann Elizabeth,Javins,20-Jun-45,1845-06-20,OK,W. D Gage,W. D Gage,MG MEC
+Bruster,Amanda,Henry C.,Dunbar,18-Feb-45,1845-02-18,OK,T. Jeffris,Thom. Jeffris,JP
+Bruster,Vienna,Robert,Lawrence,05-Mar-45,1845-03-05,OK,T. Jeffris,Thom. Jeffris,JP
+Burt,Calvin L.,Elizabeth Harriet,Brown,25-Feb-45,1845-02-25,OK,D. R. Williams,D. R. Williams,
+Campbell,Mary,Richard,Champion,19-Nov-45,1845-11-19,OK,Clemme Goar,Clemme Goar,MG
+Cannedy,Joseph,Maria,Gregg,08-Jan-45,1845-01-08,OK,J. W. Woods,John W. Woods,
+Carter,Shelton,Eliza Jane,Ashmore (Mrs.),31-Dec-45,1845-12-31,OK,John M.   Moddrell,John M. Moddrell,
+Catlin,George L.,Mary Elizabeth,Anderson,29-Jan-45,1845-01-29,OK,David Barham,David Barham,
+Chadd,Mary,William,Kirkpatrick,18-Jan-45,1845-01-18,OK,Thos. H. Creighton,Thomas H. Creighton,JP
+Champion,Richard,Mary,Campbell,19-Nov-45,1845-11-19,OK,Clemme Goar,Clemme Goar,MG
+Clark,Katherine,Jeremiah,Craig,22-Dec-45,1845-12-22,OK,G. M. Hansen,George M. Hanson,MG
+Clark,Malinda,John H.,Rardin,06-Mar-45,1845-03-06,OK,Wm. Gilman,William Gilman,JP
+Clark,Ruth,James,Parker,19-Jun-45,1845-06-19,SOURCE_DATE_CONFLICT_VERIFIED,John M.   Moddrell,John M. Moddrell,
+Clark,Willis A.,Sidney M.,Apperson,22-Dec-45,1845-12-22,OK,G. H. Hansen,G. H. Hansen,HG
+Coleman,Adaline L.,Alexander,Augden,17-May-45,1845-05-17,OK,S. C. Ashmore,S. C. Ashmore,JP
+Coon Jr.,Adam,Eunice,Goben,17-Jan-45,1845-01-17,OK,J. M. Hulin,J. M. Hulin,
+Coon,Isaae,Susannah,McCord,23-Oct-45,1845-10-23,OK,Wm. Gilmen,William Gilman,JP
+Cossel Jr.,Michael,Martha,McCord,31-Dec-45,1845-12-31,OK,Wm. Gilman,William Gilman,
+Cossel,William,Lydia,Bradford,24-Dec-45,1845-12-24,OK,Wm. Gilmen,William Gilman,JP
+Craig,Jeremiah,Katherine,Clark,22-Dec-45,1845-12-22,OK,G. M.Hansen,George M. Hanson,MG
+Crawford,Elizabeth,George,Penn,18-Nov-45,1845-11-18,OK,E. Alexander,E. Alexander,JP
+Cropper,Sarah,Micajah,Philips,06-May-45,1845-05-06,OK,G. M. Hansen,George M. Hanson,MG
+Cross,John,Margaret,Farmer,10-Feb-45,1845-02-10,OK,L. T. Gilbert,Larkin T. Gilbert,MG
+Curry,Thomas J.,Beborah,Matthews,04-Dec-45,1845-12-04,OK,L. T. Gilbert,Larkin T. Gilbert,MG
+Curry,William P.,Nancy Jane,Nash,20-May-45,1845-05-20,OK,L. T. Gilbert,Larkin T. Gilbert,MG
+Daugherty,John B.,Eliza Ellen,Wiggins,31-Oct-45,1845-10-31,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+Davis,William,Eliza,Hays,25-Jan-45,1845-01-25,OK,John M. Logan,John M. Logan,JP
+Dehart,Samuel,Elizabeth,Abbott,06-Nov-45,1845-11-06,OK,G.M. Hanson,George M. Hanson,LD
+Donaldson,Sally J.,Thomas,Lowden,13-Jan-45,1845-01-13,OK,Peter Garrison,Peter Garrison,JP
+Donelson,Mary Jane,Hiram,Sullivan,27-Aug-45,1845-08-27,OK,Wm. Gilman,William Gilman,
+Donica,Elvira,G. Washington,Hannon,16-Jul-45,1845-07-16,OK,John M. Moddrell,John M. Moddrell,
+Donica,Greenbury,Bathsheba,Hannon,03-Mar-45,1845-03-03,OK,J. H. Moddrell,John H. Modrell,JP
+Dow,Benjamin R.,Gemima Jane,Howard,13-Mar-45,1845-03-13,OK,T. Jeffris,Thom. Jeffris,JP
+Downing,Elizabeth,John,Frame,05-Nov-45,1845-11-05,OK,G. Dudley,G. Dudley,
+Dryden,Caroline,John J,Adams,25-Jan-45,1845-01-25,OK,John McDonald,John McDonald,MG VDM
+Dryden,Hannah E.,Andrew.H,Allison,27-Dec-45,1845-12-27,OK,John McDonald,John McDonald,MG VDM
+Dugger,Luvina Ann,Malden,Jones,29-Nov-45,1845-11-29,OK,J. M. Logan,J. M. Logan,JP
+Dunbar,Henry Clay,Amanda,Bruster,18-Feb-45,1845-02-18,OK,T. Jeffries,Thomas Jeffries,JP
+Eastin,Delila,Thomas,Ervin,19-Apr-45,1845-04-19,OK,J. M Eastin,John M. Eastin,JP
+Eaton,Nancy,James,Plew,30-Oct-45,1845-10-30,OK,Wm. Gilman,William Gilman,JP
+Eckley,Stephen R.,Elizabeth Eliza,Walker,24-Jul-45,1845-07-24,OK,Robert Rutherford,Robert Rutherford,VDM
+Ervin,Thomas,Delila,Eastin,19-Apr-45,1845-04-19,OK,J. M Eastin,John M. Eastin,JP
+Evans,Susannah,Hezekieh,Vandoren,30-Oct-45,1845-10-30,OK,Wm. Bruner,William Bruner,
+Farmer,Margaret,John,Cross,10-Feb-45,1845-02-10,OK,L.T Gilbert,Larkin T. Gilbert,MG
+Fleenor,Levica G.,William,McGee,26-Dec-45,1845-12-26,OK,Wm Gilman,William Gilman,JP
+Fleming,Thomas K.,Malinda,Braun,22-Nov-45,1845-11-22,OK,Jhon M. Logan,Jhon M. Logan,JP
+Foster,Joseph,Susan,Shaw,27-Jan-45,1845-01-27,OK,Wm. Bryan,William Bryan,JP
+Fowler,Susannah,Nathaniel,Barnes,24-Feb-45,1845-02-24,OK,John M. Moddrell,John M. Moddrell,
+Frame,John,Elizabeth,Downing,05-Nov-45,1845-11-05,OK,G. Dudley,G. Dudley,
+Fuller,Mary,John,Whitley,28-Jan-45,1845-01-28,SOURCE_DATE_CONFLICT_VERIFIED,John M. Logan,John M. Logan,
+Galbreath,Mariah,Moses,Jarvis,24-Mar-45,1845-03-24,OK,"J, Ashmore",James Ashmore,MG
+Galladay,Mary Ann,Aaron,Reeves,10-Dec-45,1845-12-10,OK,Sam C. Ashmore,Samuel C. Ashmore,JP
+Goben,Abigail,William,Junken,03-Nov-45,1845-11-03,OK,"J, N. Hulen",J N. Hulen,JP
+Goben,Eunice,Adam,Coon Jr.,17-Jan-45,1845-01-17,OK,J. M. Hulin,J. M. Hulin,
+Gobin Jr.,James B.,Adaline,Wells,22-Jan-45,1845-01-22,SOURCE_DATE_CONFLICT_VERIFIED,J. M. Hulin,J. M. Hulin,
+Gordon,Susannah,Wiley,Veach,31-Dec-45,1845-12-31,OK,Martin L. Ashmore,Martin L. Ashmore,JP
+Grant,George K.,Mary C.,Mann,28-Nov-45,1845-11-28,OK,R W. Newport,R W. Newport,ECC
+Gregg,Maria,Joseph,Cannedy,08-Jan-45,1845-01-08,OK,J. W. Woods,John W. Woods,
+Hancock,America,James A.,Watson,15-Jan-45,1845-01-15,OK,"R. M, Newport",Richard M. Newport,MG
+Hannon,Bathsheba,Greenbury,Donica,03-Mar-45,1845-03-03,OK,John M. Moddrell,John M. Modrell,JP
+Hannon,G. Washington,Elvira,Donica,16-Jul-45,1845-07-16,OK,John M. Moddrell,John M. Modrell,
+Hays,Eliza,William,Davis,25-Jan-45,1845-01-25,OK,John M. Logan,John M. Logan,JP
+Heath,Darcas,Daniel,Parker,08-Jan-45,1845-01-08,OK,Wm. Gilman,William Gilman,JP
+Hopkins,William,Sarah,Winkler,07-Mar-45,1845-03-07,OK,Wm. D. Watson,William D. Watson,MG
+Howard,Gemima Jane,Benjamin R.,Dow,13-Mar-45,1845-03-13,OK,T. Jeffris,Thom. Jeffris,JP
+Hustin,John,Susan,Weaver,25-Jan-45,1845-01-25,OK,Wm. Gilman,William Gilman,JP
+Jarvis,Moses,Mariah,Galbreath,24-Mar-45,1845-03-24,OK,J. Ashmore,James Ashmore,MG
+Javins,Ann Elizabeth,Jacob J,Brown,20-Jun-45,1845-06-20,OK,W. D. Gage,W. D. Gage,MG MEC
+Jones,Albert G.,Sarah M,Vanderen,16-Jun-45,1845-06-16,OK,John McDonald,John McDonald,VDM
+Jones,Malden,Luvina Ann,Dugger,29-Nov-45,1845-11-29,OK,J. M. Logan,J. M. Logan,Esq JP
+Jones,Rebecca G.,William,Miller,24-Dec-45,1845-12-24,OK,Wm. G.Gilman,William G. Gilman,JP
+Junken,William,Abigail,Goben,03-Nov-45,1845-11-03,OK,J. N. Hulin,J. N. Hulin,JP
+Kennedy,Eliza Jane,Joseph,Mitchell,06-Nov-45,1845-11-06,OK,J. McDonald,J. McDonald,MG VDM
+Kirkpatrick,William,Mary,Chadd,18-Jan-45,1845-01-18,OK,Thos. H. Greighton,Thomas H. Greighton,JP
+Ballow,Charles,Elizabeth,Mouser (Mrs.),15-Mar-45,1845-03-15,OK,C. J. Scranton,C. J. Scranton,
+Lawrence,Robert,Vienna,Bruster,05-Mar-45,1845-03-05,OK,T. Jeffries,Thomas Jeffries,JP
+Levitt,Ignatius,Elizabeth,Martin,22-Dec-45,1845-12-22,OK,John Goodman,John Goodman,MCC
+Lewis (Mrs.),Margaret,Lewis,Reeves,27-Nov-45,1845-11-27,OK,Joel F. Martin,Joel F. Martin,
+Lewis,Samuel,Catharine,Abbott,03-Mar-45,1845-03-03,OK,W. D. Watson,William D. Watson,MG
+Logan,John J,Martha,Birch,15-Nov-45,1845-11-15,OK,Wm. Tichner,William Tichner,
+Love,William,Elizabeth L,Anson,22-Nov-45,1845-11-22,OK,W. W. Gannaway,W. W. Gannaway,MG
+Low,Sarah Elizabeth,Parmenas,Watson,12-Feb-45,1845-02-12,OK,Nicholas S. Bastion,Nicholas S. Bastion,
+Lowden,Thomas,Sally J,Donaldson,13-Jan-45,1845-01-13,OK,Peter Garrison,Peter Garrison,JP
+Lowry,Mary,William S,Benjamin,27-Apr-45,1845-04-27,OK,T. Threlkeld,T. Threlkeld,MG
+Mann,Mary C,George K,Grant,28-Nov-45,1845-11-28,OK,R. W. Newport,R. W. Newport,MG EEC
+Martin,Elizabeth,Ignatius,Levitt,22-Dec-45,1845-12-22,OK,John Goodman,John Goodman,MG MCC
+Matthews,Deborah,Thomas J,Curry,04-Dec-45,1845-12-04,OK,Larkin T. Gilbert,Larkin T. Gilbert,MG
+Matthews,Mary Ann,Jacob,Price,31-Jul-45,1845-07-31,OK,J. F. Martin,J. F. Martin,
+Mc Gee,William,Levica G,Fleenor,26-Dec-45,1845-12-26,OK,Wm. Gilman,William Gilman,JP
+McCord,Martha,Michael,Cossel Jr.,31-Dec-45,1845-12-31,OK,Wm. Gilman,William Gilman,
+McCord,Susannah,Isaac,Coon,23-Oct-45,1845-10-23,OK,Wm. Gilman,William Gilman,JP
+McIntosh,Melinda L.,James,Moore,10-Nov-45,1845-11-10,OK,"L. T, Gilbert",Larkin T. Gilbert,MG LD
+McUmber,Henry,Esther,Rabe,28-Jan-45,1845-01-28,OK,T. H. Greighton,Thomas H. Greighton,JP
+Michael,Mary,Abraham,Wilson,22-Dec-45,1845-12-22,OK,H. C. Dunbar,Henry C. Dunbar,
+Miller,William,Rebecca G,Jones,24-Dec-45,1845-12-24,OK,Wm. G. Gilman,William G. Gilman,JP
+Minor,Lucy,John,Woodall,30-May-45,1845-05-30,OK,D. R. Williams,D. R. Williams,
+Mitchell,Joseph,Eliza Jane,Kennedy,06-Nov-45,1845-11-06,OK,J. McDonald,J. McDonald,VDM
+Mitchell,Margaret J.,James,Moffett,28-Apr-45,1845-04-28,OK,J. Chamberlin,John Chamberlin,MG
+Mitchell,Mary Elizabeth,Eli,Wiley,30-Jan-45,1845-01-30,OK,J. McDonald,J. McDonald,MG VDM
+Moffett,James,Margaret J,Mitchell,28-Apr-45,1845-04-28,OK,J. Chamberlin,John Chamberlin,MG
+Moody,William,Lucinda,Blair,07-Jan-45,1845-01-07,OK,J. H. Moddrell,John H. Modrell,JP
+Moore,James,Melinda L,McIntosh,10-Nov-45,1845-11-10,OK,L. T. Gilbert,Larkin T. Gilbert,LD
+Morris,Rachel,Dennis,Bell,13-Sep-45,1845-09-13,OK,Wm. Gilman,William Gilman,JP
+Mouser (Mrs.),Elizabeth,Charles,Ballow,15-Mar-45,1845-03-15,OK,C. J. Scranton,C. J. Scranton,
+Nash,Mary,John,Nichols,24-Jun-45,1845-06-24,OK,Larkin T. Gilbert,Larkin T. Gilbert,MG
+Nash,Nancy Jane,William P,Curry,20-May-45,1845-05-20,OK,L. K. Gilbert,L. K. Gilbert,
+Nichols,John,Mary,Nash,24-Jun-45,1845-06-24,OK,L. K. Gilbert,L. K. Gilbert,
+Nolind,George W,Sally,Terry,11-Oct-45,1845-10-11,OK,Isaac Gruwell,Isaac Gruwell,JP
+Orchard,Mary Ann,Samuel,Smith,12-Aug-45,1845-08-12,OK,Sam S. Pepper,Samuel S. Pepper,MG EC
+Parker,Daniel,Darcas,Heath,08-Jan-45,1845-01-08,OK,Wm. Gilman,William Gilman,JP
+Parker,James,Ruth,Clark,19-Jul-45,1845-07-19,SOURCE_DATE_CONFLICT_VERIFIED,John M.   Moddrell,John M. Moddrell,
+Patterson,Margaret,William,Allgood,05-May-45,1845-05-05,SOURCE_DATE_CONFLICT_VERIFIED,J. Chamberlin,John Chamberlin,
+Penn,George,Elizabeth,Crawford,18-Nov-45,1845-11-18,OK,E. Alexander,E. Alexander,JP
+Perkins,Margaret Ann,Josiah O,Black,29-Dec-45,1845-12-29,OK,J. A. Steele,John A. Steele,MG
+Philips,Micajah,Sarah,Cropper,06-May-45,1845-05-06,OK,G. M. Hansen,George M. Hanson,LD
+Plew,James,Nancy,Eaton,30-Oct-45,1845-10-30,OK,Wm. Gilman,William Gilman,JP
+Price,Jacob,Mary Ann,Matthews,31-Jul-45,1845-07-31,OK,J. F. Martin,J. F. Martin,
+Rabe,Esther,Henry,McUmber,28-Jan-45,1845-01-28,OK,T. H. Creighton,Thomas H. Creighton,JP
+Rankin,James M.,Mary,Woods,10-Mar-45,1845-03-10,OK,John M. Woods,John M. Woods,MG
+Rardin,John H.,Malinda,Clark,06-Mar-45,1845-03-06,OK,Wm. Gilmen,William Gilman,JP
+Reeves,Aaron,Mary Ann,Galladay,10-Dec-45,1845-12-10,OK,Sam. C. Ashmore,Samuel C. Ashmore,JP
+Reeves,Lewis,Margaret,Lewis (Mrs.),27-Nov-45,1845-11-27,OK,Joel J. Martin,Joel J. Martin,
+Robinson,Alcy Jane,John,Turner,10-Oct-45,1845-10-10,OK,Joel J. Martin,Joel J. Martin,JP
+Sanders (Mrs.),Margaret,Frederick,Brocket,03-Dec-45,1845-12-03,OK,Ebenezer Alexander,Ebenezer Alexander,
+Shaw,Susan,Joseph,Foster,27-Jan-45,1845-01-27,OK,Wm. Bryan,William Bryan,JP
+Sherwood,Thomas C.,Eliza A,Woods,07-Feb-45,1845-02-07,OK,A. J. Perkins,A. J. Perkins,MG
+Smith,Samuel,Mary Ann,Orchard,12-Aug-45,1845-08-12,OK,S. S. Pepper,Samuel S. Pepper,EC
+Stone,John,Pamelia,White,11-Jan-45,1845-01-11,OK,S. S. Pepper,Samuel S. Pepper,EC
+Sublet,James H.,Letitia,Wiley,07-Oct-45,1845-10-07,OK,Robert Graham,Robert Graham,MG MEC
+Sullivan,Hiram,Mary Jane,Donelson,27-Aug-45,1845-08-27,OK,Wm. Gilman,William Gilman,
+Terry,Sally,George W,Nolind,11-Oct-45,1845-10-11,OK,Isaac Gruwell,Isaac Gruwell,JP
+Turner,John,Alcy Jane,Robinson,10-Oct-45,1845-10-10,OK,Joel F. Martin,Joel F. Martin,JP
+Vanderen,Sarah M.,Albert G,Jones,16-Jun-45,1845-06-16,OK,John McDonald MG,John McDonald MG,VDM
+Vandoren,Hezekiah,Susannah,Evans,30-Oct-45,1845-10-30,OK,Wm Bruner,William Bruner,
+Veach,Wiley,Susannah,Gordon,31-Dec-45,1845-12-31,OK,Martin L. Ashmore,Martin L. Ashmore,JP
+Walker,Elizabeth Eliza,Stephen R,Eckley,24-Jul-45,1845-07-24,OK,Robert Rutherford,Robert Rutherford,MG
+Watson,James A.,America,Hancock,15-Jan-45,1845-01-15,OK,R. M. Newport,Richard M. Newport,MG
+Watson,Parmenas,Sarah Elizabeth,Low,12-Feb-45,1845-02-12,OK,Nicholas S. Bastion,Nicholas S. Bastion,
+Weaver,Susan,John,Hustin,25-Jan-45,1845-01-25,OK,Wm. Gilman,William Gilman,JP
+Wells,Adaline,James B.,Gobin Jr.,22-Jun-45,1845-06-22,SOURCE_DATE_CONFLICT_VERIFIED,J. M. Hulin,J. M. Hulin,
+White,Pamelia,John,Stone,11-Jan-45,1845-01-11,OK,S. S. Pepper,Samuel S. Pepper,MG ECC
+Whitley,John,Mary,Fuller,28-Jun-45,1845-06-28,SOURCE_DATE_CONFLICT_VERIFIED,John M. Logan,John M. Logan,
+Wiggins,Eliza Ellen,John B,Daugherty,31-Oct-45,1845-10-31,OK,Samuel C. Ashmore,Samuel C. Ashmore,JP
+Wiley,Eli,Mary Elizabeth,Mitchell,30-Jan-45,1845-01-30,OK,J. McDonald,J. McDonald,VDM
+Wiley,Letitia,James H,Sublet,07-Oct-45,1845-10-07,OK,Robert Graham,Robert Graham,MG MEC
+Wilson,Abraham,Mary,Michael,22-Dec-45,1845-12-22,OK,H. C. Dunbar,Henry C. Dunbar,
+Winkler,Sarah,William,Hopkins,07-Mar-45,1845-03-07,OK,William D. Watson,William D. Watson,MG
+Woodall,John,Lucy,Minor,30-May-45,1845-05-30,OK,D. R. Williams,D. R. Williams,
+Woods,Eliza A.,Thomas C,Sherwood,07-Feb-45,1845-02-07,OK,A. J. Perkins,A. J. Perkins,MG
+Woods,Mary,James M,Rankin,10-Mar-45,1845-03-10,OK,John N. Woods,John N. Woods,MG

@@ -1,0 +1,18 @@
+﻿priority,record_id_a,entry_a,record_id_b,entry_b,date_a,date_b,difference,why_check
+High,CCM-1846-0003,"Anglin, Willian R. / Catharine Skindmoro",CCM-1846-0079,"Skidmore, Catharine / William R. Anglin",24-NOV-46,24-NOV-46,Willian/William; Skindmoro/Skidmore,Potential given-name and surname transcription errors
+High,CCM-1846-0004,"Askins, Lucy H. / John P. Hall",CCM-1846-0024,"Hall, John P. / Lucy H. Adkins",03-JUN-46,03-JUN-46,Askins/Adkins,Different indexed surname
+Medium,CCM-1846-0010,"Black, Jonathan / Esther Maria Elum",CCM-1846-0169,"Elum, Esther Marie / Jonathan Black",21-MAY-46,21-May-46,Esther Maria/Esther Marie,Different final letter of given name
+High,CCM-1846-0011,"Black, Lettitia / William D. Busby",CCM-1846-0131,"Busby, William D. / Letticia A. Black",03-APR-46,3-Apr-46,Lettitia/Letticia A.,Different given-name spelling and middle initial
+High,CCM-1846-0015,"Bousmarr, Emily / William Bresee",CCM-1846-0018,"Bresee, William / Emily Bousman",11-NOV-46,11-NOV-46,Bousmarr/Bousman,Different indexed surname
+Medium,CCM-1846-0020,"Graham, Amanda / Harvey J. Olmsted",CCM-1846-0068,"Olmstead, Harvey J. / Amanda Graham",01-SEP-46,01-SEP-46,Olmsted/Olmstead,Surname spelling variation
+High,CCM-1846-0036,"Hughbanks, Pamelia Ann / Benjamin F. Cutler",CCM-1846-0153,"Cutler, Benjamin P. / Pamelia Ann Hughbanks",13-APR-46,13-Apr-46,Benjamin F./Benjamin P. Cutler,Different middle initial
+High,CCM-1846-0072,"Rynear, Daniel / Uulia A. Fisher",CCM-1846-0174,"Fisher, Julia A. / Daniel Rynear",19-MAR-46,19-Mar-46,Uulia/Julia Fisher,Potential initial-letter transcription error
+High,CCM-1846-0074,"Scoby, Richard / Elizabeth McGahan",CCM-1846-0056,"McGahan, Elizabeth / Richard Sooby",07-JAN-46,07-JAN-46,Scoby/Sooby,Different indexed surname
+High,CCM-1846-0077,"Shoemaker, Matilda / Daniel F. Woods",CCM-1846-0118,"Woods, Daniel P. / Matilda Shoemaker",15-JAN-46,15-JAN-46,Daniel F./Daniel P. Woods,Different middle initial
+Medium,CCM-1846-0088,"Taylor, Susan Ann / Levi M. Enyeart",CCM-1846-0170,"Enyart, Levi M. / Susan Ann Taylor",07-OCT-46,7-Oct-46,Enyeart/Enyart,Surname spelling variation
+Medium,CCM-1846-0091,"Thomas, Henry / Elizabeth Larue",CCM-1846-0044,"Larue, Elisabeth / Henry Thomas",05-MAR-46,05-MAR-46,Elizabeth/Elisabeth Larue,Given-name spelling variation
+Medium,CCM-1846-0099,"Wallace, Andrew G. / Harriet Ellen Busby",CCM-1846-0130,"Busby, Harriett Ellen / Andrew G. Wallace",19-NOV-46,19-Nov-46,Harriet/Harriett Ellen Busby,Given-name spelling variation
+High,CCM-1846-0103,"Waughn, Sarah Eliz. / Cornelius Devore",CCM-1846-0158,"Devore, Cornelius / Sarah Elizabeth Vaughn",18-MAY-46,18-May-46,Waughn/Vaughn; Sarah Eliz./Sarah Elizabeth,Different surname; given-name abbreviation
+Medium,CCM-1846-0107,"White, Beni / Mary Price",CCM-1846-0124,"Price, Mary / Beni White Jr",20-APR-46,20-APR-46,Beni White/Beni White Jr,Potential suffix in given-name field; check published wording
+Medium,CCM-1846-0113,"Wilds, John / Mazora Gillinwaters",CCM-1846-0181,"Gillenwaters, Mazora / John Wilds",29-MAR-46,29-Mar-46,Gillinwaters/Gillenwaters,Surname spelling variation
+High,CCM-1846-0180,"Gilbert, John / Francis Stone",CCM-1846-0085,"Stone, Franeis / John Gilbert",21-Dec-46,21-DEC-46,Francis/Franeis Stone,Potential letter substitution in given name

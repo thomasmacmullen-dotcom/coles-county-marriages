@@ -1,0 +1,63 @@
+﻿LASTNAME1,FIRSTNAME1,FIRSTNAME2,LASTNAME2,MARRIAGE_DATE_ORIGINAL,MARRIAGE_DATE_NORMALIZED,DATE_REVIEW_FLAG,OFFICIAL_ORIGINAL,OFFICIAL_NORMALIZED,SUFFIX
+Allen,Ethen,Elizabeth,Dukes,13-AUG-32,1832-08-13,OK,N. Ellington,Nathan Ellington,JP
+Arnold,Robert,Hester Ann,Nicholds,22-JUL-32,1832-07-22,OK,Ferdinan Shoot,Ferdinan Shoot,PG
+Barham,Elizabeth,Benjamin,Sumner,27-MAR-32,1832-03-27,OK,Daniel Barham,Daniel Barham,RG
+Barnett,Allison,Martha,Campbell,06-SEP-32,1832-09-06,OK,Rob't Miller,Robert Miller,JP
+Barton,Thomas A.,Jane,Scott,08-MAR-32,1832-03-08,OK,Thomas Threkeld,Thomas Threlkeld,MG
+Bates,John,Amanda,Phipps,05-FEB-32,1832-02-05,OK,Robert Miller,Robert Miller,JP
+Beels,Fanny,Person,Newsum,03-AUG-32,1832-08-03,OK,Thomas Threkeld,Thomas Threlkeld,RM
+Berry,Catherine,Snowden,Sargent,01-JUL-32,1832-07-01,OK,N. Ellington,Nathan Ellington,JP
+Berry,Nancy,Levi,Liffler,13-JAN-32,1832-01-13,OK,James P. Janes,James P. Janes,JP
+Bess,Peggy,James W.,Teel,14-JUN-32,1832-06-14,OK,N. Ellington,Nathan Ellington,JP
+Bright,Joseph,Elizabeth,Brown,12-OCT-32,1832-10-12,OK,Thomas Sconce,Thomas Sconce,JP
+Brown,Elizabeth,Joseph,Bright,12-OCT-32,1832-10-12,OK,Thomas Sconce,Thomas Sconce,JP
+Buitt,Nancy,Joseph,Steers,05-DEC-32,1832-12-05,OK,Geo. West,George West,RM
+Campbell,Martha,Allison,Barnett,06-SEP-32,1832-09-06,OK,Rob't. Miller,Robert Miller,JP
+Cartwright,Fanny,Joseph,Hodge,28-JAN-32,1832-01-28,OK,James Nees,James Nees,JP
+Clark,Isaac,Catherine,Schammahorn,19-JUL-32,1832-07-19,OK,N. Ellington,Nathan Ellington,JP
+Clark,James L.,Rebecca,Modrell,05-APR-32,1832-04-05,OK,Geo. West,George West,RM
+Decker,Caleb,Rebecca,Vaughn,27-DEC-32,1832-12-27,OK,James Nees,James Nees,JP
+Duke,Elizabeth,Ethen,Allen,13-AUG-32,1832-08-13,OK,N.Ellington,Nathan Ellington,JP
+Eastin,Martha,Rufus,Pierce,03-SEP-32,1832-09-03,OK,James P. Jones,James P. Jones,JP
+Ewing,Margaret,William,Jeffries,20-SEP-32,1832-09-20,OK,Thomas Jeffries,Thomas Jeffries,JP
+Ferguson,Aaron,Susan P. ,Morton,21-MAY-32,1832-05-21,OK,Thomas Threkeld,Thomas Threlkeld,RM
+Gray,Mary Jane,James B.,McCord,28-NOV-32,1832-11-28,OK,Thomas Jeffries,Thomas Jeffries,JP
+Halfhill,Abram,Sally,Pinckley,29-MAR-32,1832-03-29,SOURCE_DATE_CONFLICT_VERIFIED,Rob't Miller,Robert Miller,JP
+Hodge,Joseph,Fanny,Cartwright,28-JAN-32,1832-01-28,OK,James Nees,James Nees,JP
+Hunt,Polly,James,Sears,22-MAY-32,1832-05-22,OK,James L. Cunningham,James L. Cunningham,
+Jeffris,William,Margaret,Ewing,20-SEP-32,1832-09-20,OK,Thomas Jeffries,Thomas Jeffries,JP
+Johnson,Amelia,David,Rowlings,04-MAR-32,1832-03-04,OK,Thomas Sconce,Thomas Sconce,JP
+Johnston,Price D.,Elona P.,Morice,25-MAR-32,1832-03-25,OK,N. Ellington,Nathan Ellington,JP
+Larue,John,Elizabeth,Owings,14-FEB-32,1832-02-14,OK,Thomas Threkeld,Thomas Threlkeld,MG
+Liffler,Levi,Nancy,Berry,13-JAN-32,1832-01-13,OK,James P. Janes,James P. Janes,JP
+Logan,Elizabeth,James,Mays,17-JAN-32,1832-01-17,OK,Thomas Jeffries,Thomas Jeffries,JP
+Mays,James,Elizabeth,Logan,17-JAN-32,1832-01-17,OK,Thomas Jeffries,Thomas Jeffries,JP
+McCord,James B.,Mary Jane,Gray,28-NOV-32,1832-11-28,OK,Thomas Jeffries,Thomas Jeffries,JP
+Modrell,Rebecca,James L.,Clark,05-APR-32,1832-04-05,OK,Geo. West,George West,RM
+Morice,Elona P.,Price D.,Johnston,25-MAR-32,1832-03-25,OK,N. Ellington,Nathan Ellington,JP
+Morton,Susan P.,Aaron,Ferguson,21-MAY-32,1832-05-21,OK,Thomas Threkeld,Thomas Threlkeld,RM
+Nast,Elizabeth,Jonathan,Osburn,08-APR-32,1832-04-08,OK,Thomas Sconce,Thomas Sconce,JP
+Newsum,Pearson,Fanny,Beels,03-AUG-32,1832-08-03,OK,Thomas Threkeld,Thomas Threlkeld,RM
+Nicholds,Hester Ann,Robert,Arnold,22-JUL-32,1832-07-22,OK,Ferdinand Shoot,Ferdinand Shoot,PG
+Orsburn,Jonathan,Elizabeth,Nast,08-APR-32,1832-04-08,OK,Thomas Sconce,Thomas Sconce,JP
+Owings,Elizabeth,John,Larue,14-FEB-32,1832-02-14,OK,Thomas Threkeld,Thomas Threlkeld,MG
+Parker,George,Elizabeth,Flint,26-FEB-32,1832-02-26,OK,Stanley B. Walker,Standley B. Walker,
+Parker,Harriett,John,Walker,28-JAN-32,1832-01-28,OK,F. Shoot,F. Shoot,PG
+Phipps,Amanda,John,Bates,05-FEB-32,1832-02-05,OK,Robert Miller,Robert Miller,JP
+Pierce,Rufus,Martha,Eastin,03-SEP-32,1832-09-03,OK,James P. Jones,James P. Jones,JP
+Pinckley,Sally,Abram,Halfhill,29-SEP-32,1832-09-29,SOURCE_DATE_CONFLICT_VERIFIED,Rob't Miller,Robert Miller,JP
+Rawlings,David,Amelia,Johnson,04-MAR-32,1832-03-04,OK,Thomas Sconce,Thomas Sconce,JP
+Reynolds,Richard,Polly,Williams,05-JAN-32,1832-01-05,OK,Thomas Jeffries,Thomas Jeffries,JP
+Sarget,Snowden,Catherine,Berry,01-JUL-32,1832-07-01,OK,N. Ellington,Nathan Ellington,JP
+Schammahorn,Catherine,Isaac,Clark,19-JUL-32,1832-07-19,OK,N. Ellington,Nathan Ellington,JP
+Scott,Jane,Thomas A. ,Barton,08-MAR-32,1832-03-08,OK,Thomas Threkeld,Thomas Threlkeld,MG
+Sears,James,Polly,Hunt,22-MAY-32,1832-05-22,OK,James L. Cunningham,James L. Cunningham,
+Teel,James W. ,Peggy,Bess,14-JUN-32,1832-06-14,OK,N. Ellington,Nathan Ellington,JP
+Threlkeld,Margaret,Hiram,Wood (Ward),05-DEC-32,1832-12-05,OK,Wm. Martin,William Martin,PG
+Vaughn,Rebecca,Caleb,Decker,27-DEC-32,1832-12-27,OK,James Nees,James Nees,JP
+Walker,John,Harriett,Parker,28-JAN-32,1832-01-28,OK,F. Shoot,F. Shoot,PG
+Williams,Polly,Richard,Reynolds,05-JAN-32,1832-01-05,OK,Thomas Jeffries,Thomas Jeffries,JP
+Wood (Ward),Hiram,Margaret,Threlkeld,05-DEC-32,1832-12-05,OK,Wm. Martin,William Martin,PG
+Sumner,Benjamin,Elizabeth,Barham,27-Mar-32,1832-03-27,OK,Daniel Barham,Daniel Barham,RG
+Steers,Joseph,Nancy,Buitt,5-Dec-32,1832-12-05,OK,Geo. West,George West,RM
+Flint,Elizabeth,George,Parker,26-Feb-32,1832-02-26,OK,Stanley B.   Walker,Standley B. Walker,

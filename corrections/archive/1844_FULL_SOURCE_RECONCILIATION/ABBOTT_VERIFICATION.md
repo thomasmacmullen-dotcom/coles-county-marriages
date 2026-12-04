@@ -1,0 +1,1 @@
+Abbott (Mrs.), Lucinda / Alexander Montgomery, 4-Mar-44, John M. Wood, MG. Verified against supplementary source transcription on November 3, 2026. Record CCM-1844-0001 preserved, with printed (Mrs.) designation.

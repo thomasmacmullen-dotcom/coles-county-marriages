@@ -1,0 +1,24 @@
+﻿RECORD_ID,YEAR,FIELD,OLD_VALUE,NEW_VALUE,EVIDENCE,STATUS
+CCM-1846-0001,1846,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,User transcription of 1976 Allison-first and Sawyer-first index entries 2026-10-29,Verified source disagreement
+CCM-1846-0073,1846,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,User transcription of 1976 Allison-first and Sawyer-first index entries 2026-10-29,Verified source disagreement
+CCM-1846-0009,1846,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,"User transcription of Bevel-first and Farmer-first 1976 index entries, 2026-10-29",Verified source disagreement
+CCM-1846-0172,1846,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,"User transcription of Bevel-first and Farmer-first 1976 index entries, 2026-10-29",Verified source disagreement
+CCM-1846-0012,1846,MARRIAGE_DATE_ORIGINAL,03-SEP-46,03-Sep-46,"User transcription of Black-first and Keran-first 1976 index entries, 2026-10-29",Corrected electronic transcription against publication
+CCM-1846-0012,1846,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,"User transcription of Black-first and Keran-first 1976 index entries, 2026-10-29",Source date conflict verified
+CCM-1846-0012,1846,OFFICIAL_ORIGINAL,John H. Modrell,John M. Moddrell,"User transcription of Black-first and Keran-first 1976 index entries, 2026-10-29",Corrected electronic transcription against publication
+CCM-1846-0012,1846,OFFICIAL_NORMALIZED,John H. Modrell,John M. Moddrell,"User transcription of Black-first and Keran-first 1976 index entries, 2026-10-29",Corrected electronic transcription against publication
+CCM-1846-0041,1846,MARRIAGE_DATE_ORIGINAL,06-SEP-46,06-Sep-46,"User transcription of Black-first and Keran-first 1976 index entries, 2026-10-29",Corrected electronic transcription against publication
+CCM-1846-0041,1846,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,"User transcription of Black-first and Keran-first 1976 index entries, 2026-10-29",Source date conflict verified
+CCM-1846-0041,1846,OFFICIAL_ORIGINAL,John H. Modrell,John M. Moddrell,"User transcription of Black-first and Keran-first 1976 index entries, 2026-10-29",Corrected electronic transcription against publication
+CCM-1846-0041,1846,OFFICIAL_NORMALIZED,John H. Modrell,John M. Moddrell,"User transcription of Black-first and Keran-first 1976 index entries, 2026-10-29",Corrected electronic transcription against publication
+CCM-1846-0062,1846,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,"User transcription of 1976 Moore-first and Muns-first index entries, 2026-10-29",Verified source disagreement
+CCM-1846-0065,1846,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,"User transcription of 1976 Moore-first and Muns-first index entries, 2026-10-29",Verified source disagreement
+CCM-1846-0022,1846,MARRIAGE_DATE_ORIGINAL,14-AUG-46,14-Aug-46,"User-provided transcription of both 1976 Hagland/Shiplett index entries, 2026-10-29",Verified
+CCM-1846-0022,1846,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,"User-provided transcription of both 1976 Hagland/Shiplett index entries, 2026-10-29",Verified
+CCM-1846-0076,1846,MARRIAGE_DATE_ORIGINAL,11-AUG-46,11-Aug-46,"User-provided transcription of both 1976 Hagland/Shiplett index entries, 2026-10-29",Verified
+CCM-1846-0076,1846,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,"User-provided transcription of both 1976 Hagland/Shiplett index entries, 2026-10-29",Verified
+CCM-1846-0063,1846,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,"User transcription of 1976 Thornburg-first and Moore-first index entries, 2026-10-29",Verified source disagreement
+CCM-1846-0092,1846,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,"User transcription of 1976 Thornburg-first and Moore-first index entries, 2026-10-29",Verified source disagreement
+CCM-1846-0007,1846,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,"User transcription of Bass-first and Devore-first 1976 index entries, 2026-10-29",Verified printed June 15 versus January 15 conflict; retained suffix blank/LD as printed
+CCM-1846-0160,1846,DATE_REVIEW_FLAG,OK,SOURCE_DATE_CONFLICT_VERIFIED,"User transcription of Bass-first and Devore-first 1976 index entries, 2026-10-29",Verified printed June 15 versus January 15 conflict; retained suffix blank/LD as printed
+CCM-1846-0007,1846,MARRIAGE_DATE_ORIGINAL,15-JUN-46,15-Jun-46,"User transcription of 1976 Bass-first index entry, 2026-10-29",Adjusted electronic capitalization to match supplied publication transcription; underlying date unchanged

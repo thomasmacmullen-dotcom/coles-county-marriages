@@ -1,0 +1,1 @@
+Publication-verified source check: Henry | William | Nancy | Kelly | 17-Jan-49 | William Collom | JP; Kelly | Nancy | William | Henry | 17-Jan-49 | William Collom | JP. Both original officiant fields aligned to publication; Kelly-first normalized officiant corrected. No dates or suffixes changed.

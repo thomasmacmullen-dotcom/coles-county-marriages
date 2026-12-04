@@ -1,0 +1,13 @@
+﻿YEAR,RECORD_ID_A,RECORD_ID_B,ENTRY_A,ENTRY_B,MATCH_SCORE,NAME_STRICT_MATCH,SURNAME_DIFFERENCE,GIVEN_NAME_DIFFERENCE,DATE_A,DATE_B,ISO_A,ISO_B,DATE_EQUAL,DATE_FLAGS,DATE_BOTH_SOURCE_VERIFIED
+1839,CCM-1839-0003,CCM-1839-0022,"Ansley, Andrew / Elizabeth Bell","Bell, Elizabeth / Andrew AnsLey",100,True,False,False,08-APR-39,03-APR-39,1839-04-08,1839-04-03,False,OK | OK,False
+1839,CCM-1839-0013,CCM-1839-0095,"Barham, Prudence / Heremiah Haxton","Haxton, Jeremiah / Prodence Barham",96.25,False,False,True,21-APR-39,24-MAR-39,1839-04-21,1839-03-24,False,OK | OK,False
+1839,CCM-1839-0021,CCM-1839-0025,"Belcher, Elisabeth / John Bolen","Bolen, John / Elisabeth Colcher",90.0,False,True,False,27-JAN-39,17-JAN-39,1839-01-27,1839-01-17,False,OK | OK,False
+1839,CCM-1839-0042,CCM-1839-0173,"Chadd, Easter / Henry Rabe","Rabe, Henry / Easter Chadd",100,True,False,False,27-JUL-39,27-JUN-39,1839-07-27,1839-06-27,False,OK | OK,False
+1839,CCM-1839-0052,CCM-1839-0189,"Cox, Betsy / Walker Stewart","Stewart, Walker / Betsy Cox",100,True,False,False,21-JUL-39,21-JUN-39,1839-07-21,1839-06-21,False,OK | OK,False
+1839,CCM-1839-0055,CCM-1839-0144,"Crane, Mary Ann / Andrew C. Mitchel","Mitchell, Andrew C. / Mary Ann Crane",97.67,False,True,False,21-MAR-39,21-MAY-39,1839-03-21,1839-05-21,False,OK | OK,False
+1839,CCM-1839-0074,CCM-1839-0075,"Evans, Robert K. / Margaret Evinger","Evinger, Matilda / Robert K. Evans",91.0,False,False,True,10-MAY-39,24-OCT-39,1839-05-10,1839-10-24,False,OK | OK,False
+1839,CCM-1839-0083,CCM-1839-0146,"Galbreath, James / Martha H. Mitchell","Mitchell, Martha H. / James Galbreath",100,True,False,False,24-OCT-39,02-MAY-39,1839-10-24,1839-05-02,False,OK | OK,False
+1839,CCM-1839-0110,CCM-1839-0205,"Hodge, George / Rachel Vestil","Vestii, Rachel / George Hodge",94.17,False,True,False,18-JUL-39,18-JUN-39,1839-07-18,1839-06-18,False,OK | OK,False
+1839,CCM-1839-0141,CCM-1839-0150,"Miller, James W. / Sally Morgan","Morgan, Sally / James W. Miller",100,True,False,False,07-JUL-39,07-JUN-39,1839-07-07,1839-06-07,False,OK | OK,False
+1839,CCM-1839-0174,CCM-1839-0221,"Radley, Samuel / Malinda Williams","Williams, Malinda / Samuel Radley",100,True,False,False,03-MAY-39,02-MAY-39,1839-05-03,1839-05-02,False,OK | OK,False
+1839,CCM-1839-0130,CCM-1839-0220,"Leland, Sarah M. / Wiley Amos","Wiley, Amos / Sarah M. Leland",,,,,02-JUL-39,02-JUN-39,1839-07-02,1839-06-02,,OK | OK,False

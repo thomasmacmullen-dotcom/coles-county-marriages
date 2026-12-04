@@ -1,0 +1,181 @@
+﻿YEAR,RECORD_ID,LASTNAME1,FIRSTNAME1,FIRSTNAME2,LASTNAME2,MARRIAGE_DATE_ORIGINAL,MARRIAGE_DATE_NORMALIZED,DATE_REVIEW_FLAG,OFFICIAL_ORIGINAL,OFFICIAL_NORMALIZED,SUFFIX
+1847,CCM-1847-0001,Adkins,Charles,Sally,Brinegar,26-AUG-47,1847-08-26,OK,J. M. Eastin,John M. Eastin,JP
+1847,CCM-1847-0002,Adkins,Leathy James,Redmond,Waltrip,22-DEC-47,1847-12-22,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+1847,CCM-1847-0003,Anderson,Martha,Benjamin F.,Bulla,30-NOV-47,1847-11-30,OK,J. N. Hulen,J. N. Hulen,JP
+1847,CCM-1847-0004,Anderson,Merryum,Hugh,Gobin,14-DEC-47,1847-12-14,OK,John Adams,John Adams,MG
+1847,CCM-1847-0005,Austin,William D.,Hester Ann,Sousley,04-MAR-47,1847-03-04,OK,Robert Graham,Robert Graham,LD MG
+1847,CCM-1847-0006,Bacon,Abigail,Daniel,Foster,12-APR-47,1847-04-12,OK,William Brian,William Brian,JP
+1847,CCM-1847-0007,Beals,Levi,Mary,Reamer,28-DEC-47,1847-12-28,OK,J. M. Eastin,J. M. Eastin,Esq. JP
+1847,CCM-1847-0008,Becker,Barua,Katharine,Hurst,18-JUL-47,1847-07-18,OK,J. M. Eastin,J. M. Eastin,Esq. JP
+1847,CCM-1847-0009,Beckum,Harriet,William,Kelly,18-SEP-47,1847-09-18,OK,J. M. Eastin,J. M. Eastin,Esq. JP
+1847,CCM-1847-0010,Bishop,William W.,Nancy,Veach,08-AUG-47,1847-08-08,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0011,Bixler,Noah,Nancy (Mrs.),Cheesman,08-JUN-47,1847-06-08,OK,J. C. Rucker,J. C. Rucker,MG
+1847,CCM-1847-0012,Bowls,Sally,John,Darling,16-SEP-47,1847-09-16,OK,Mathew Baker,Matthew Baker,MG VDM
+1847,CCM-1847-0013,Brandenburge,Louisiana,Robert A.,Crites,27-DEC-47,1847-12-27,OK,Peter Garrison,Peter Garrison,JP
+1847,CCM-1847-0014,Brinegar,Michael,Anna,Champion,16-FEB-47,1847-02-16,OK,William Allison,William Allison,LEMEC
+1847,CCM-1847-0015,Brinegar,Sally,Charles,Adkins,26-AUG-47,1847-08-26,OK,J. M. Eastin,John M. Eastin,JP
+1847,CCM-1847-0016,Bulla,Benjamin F.,Martha,Anderson,30-NOV-47,1847-11-30,OK,J. N. Hulen,J. N. Hulen,JP
+1847,CCM-1847-0017,Burson,Silas,Mary (Mrs.),Hicks,17-JUL-47,1847-07-17,OK,John M. Eastin,John M. Eastin,JP
+1847,CCM-1847-0018,Carpenter,Daniel J.,Nancy,Vestal,15-APR-47,1847-04-15,OK,J. N. Hulen,J. N. Hulen,JP
+1847,CCM-1847-0019,Carter,Elizabeth,James,Cox,14-JUL-47,1847-07-14,OK,H. C. Dunbar,Henry C. Dunbar,JP
+1847,CCM-1847-0020,Cartwright,Polly Angeline,Thomas,Edman,11-DEC-47,1847-12-11,OK,Mathew Baker,Mathew Baker,MG VDM
+1847,CCM-1847-0021,Champion,Anna,Michael,Brinegar,16-FEB-47,1847-02-16,OK,William Allison,William Allison,MG LEMEC
+1847,CCM-1847-0022,Chandler,Mary,William,Davis,09-JAN-47,1847-01-09,OK,Thomas Threlkeld,Thomas Throlkeld,MG
+1847,CCM-1847-0023,Chapman,Augustus H.,Harriet A.,Hanks,08-SEP-47,1847-09-08,OK,George M. Hanson,George M. Hanson,LD
+1847,CCM-1847-0024,Cheesman,Nancy (Mrs.),Noah,Bixler,08-JUN-47,1847-06-08,OK,J. C. Rucker,J. C. Rucker,MG
+1847,CCM-1847-0025,Clark,James H.,Eliza,Dejarnett,20-DEC-47,1847-12-20,OK,William Moffett,William Moffett,JP
+1847,CCM-1847-0026,Clark,William H.,Julia Ann,Rariden,04-NOV-47,1847-11-04,OK,J. B. Harris,James B. Harris,JP
+1847,CCM-1847-0027,Combs,Orlena C.,William W.,Snyder,27-NOV-47,1847-11-27,OK,Samuel Hoge,Samuel Hoge,JP
+1847,CCM-1847-0028,Combs,Susannah A. (Mrs.),Rice T.,Hackett,11-FEB-47,1847-02-11,OK,John A. Steele,John A. Steele,MG
+1847,CCM-1847-0029,Cooper,Jeremiah,Talitha,Whipple,15-FEB-47,1847-02-15,OK,Peter Garrison,Peter Garrison,JP
+1847,CCM-1847-0030,Cordwell,Alice,Samuel,Miller,03-SEP-47,1847-09-03,SOURCE_DATE_CONFLICT_VERIFIED,Robert Graham,Robert Graham,MG
+1847,CCM-1847-0031,Cox,James,Elizabeth,Carter,14-JUL-47,1847-07-14,OK,H. C. Dunbar,Henry C. Dunbar,JP
+1847,CCM-1847-0032,Crites,Robert A.,Louisiana,Brandenburge,27-DEC-47,1847-12-27,OK,Peter Garrison,Peter Garrison,JP
+1847,CCM-1847-0033,Cross,Anderson,Louisa (Mrs.),Welch,16-MAR-47,1847-03-16,OK,Samuel S. Pepper,Samuel S. Pepper,ECC
+1847,CCM-1847-0034,Curry,Jane,George W.,Templeton,29-NOV-47,1847-11-29,OK,John Webb,John Webb,MG
+1847,CCM-1847-0035,Curtis,Sarah,John,Dollar,03-APR-47,1847-04-03,OK,John H. Modrell,John H. Modrell,JP
+1847,CCM-1847-0036,Cutler,John,Mary (Mrs.),Daniels,01-FEB-47,1847-02-01,OK,S. C. Ashmore,S. C. Ashmore,JP
+1847,CCM-1847-0037,Dallas,Silsby,Elizabeth,Fox,03-FEB-47,1847-02-03,OK,John Burtner,John Burtner,MG
+1847,CCM-1847-0038,Daniels,Mary (Mrs.),John,Cutler,01-FEB-47,1847-02-01,OK,S. C. Ashmore,S. C. Ashmore,JP
+1847,CCM-1847-0039,Darling,John,Sally,Bowls,16-SEP-47,1847-09-16,OK,Mathew Baker,Matthew Baker,VDM
+1847,CCM-1847-0040,Daugharty,Talitha,William,Williams,25-MAR-47,1847-03-25,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0041,Davis,William,Mary,Chandler,09-JAN-47,1847-01-09,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+1847,CCM-1847-0042,Decker,Levi,Margaret,Eaton,13-JUL-47,1847-07-13,OK,Mathew Baker,Matthew Baker,VDM
+1847,CCM-1847-0043,Dejarnett,Eliza,James H.,Clark,20-DEC-47,1847-12-20,OK,William Moffett,William Moffett,JP
+1847,CCM-1847-0044,Denning,Margaret Ann,James N.,Minor,04-JAN-47,1847-01-04,OK,S. C. Ashmore,S. C. Ashmore,JP
+1847,CCM-1847-0045,Dollar,John,Sarah,Curtis,03-APR-47,1847-04-03,OK,John H. Modrell,John H. Modrell,JP
+1847,CCM-1847-0046,Doughty,Harriet Ann,Adam R.,Faris,24-FEB-47,1847-02-24,OK,James Adams,James Adams,MG
+1847,CCM-1847-0047,Drake,John,Amy,Wells,08-SEP-47,1847-09-08,OK,W. D. Watson,William D. Watson,LE
+1847,CCM-1847-0048,Dukes,Benjamin F.,Elizabeth,Hiser,27-AUG-47,1847-08-27,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0049,Dungar,William,Sarah,Romine,08-SEP-47,1847-09-08,OK,William Chandler,William Chandler,JP
+1847,CCM-1847-0050,Eastin,Christiana,Rufus H.,Simpson,06-SEP-47,1847-09-06,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0051,Eaton,Margaret,Levi,Decker,13-JUL-47,1847-07-13,OK,Mathew Baker,Matthew Baker,MG VDM
+1847,CCM-1847-0052,Edman,Thomas,Polly Angeline,Cartwright,11-DEC-47,1847-12-11,OK,Mathew Baker,Matthew Baker,MG
+1847,CCM-1847-0053,Ensley,Martha,John,Law,18-MAR-47,1847-03-18,OK,John Burtner,John Burtner,MG
+1847,CCM-1847-0054,Evinger,David Jr.,Elizabeth,Veasy,15-FEB-47,1847-02-15,OK,Wm. H. Brown,William H. Brown,MG
+1847,CCM-1847-0055,Ewing,Mary Ann,Peter P.,Miller,19-OCT-47,1847-10-19,OK,Thomas Jeffris,Thomas Jeffries,JP
+1847,CCM-1847-0056,Faris,Adam R.,Harriet Ann,Doughty,24-FEB-47,1847-02-24,OK,James Adams,James Adams,MPG
+1847,CCM-1847-0057,Fewell,Henry,Sarah Bell,Strickland,05-FEB-47,1847-02-05,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0058,Fisher,William W.,Sarah Jane,Olmsted,05-AUG-47,1847-08-05,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0059,Fitty (Fetty),Jesse,Mary Ann,Kingsolver,19-JUN-47,1847-06-19,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+1847,CCM-1847-0060,Foster,Daniel,Abigail,Bacon,12-APR-47,1847-04-12,OK,William Brian,William Brian,JP
+1847,CCM-1847-0061,Fowler,Eleanor,Benjamin,McNeel,27-DEC-47,1847-12-27,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0062,Fox,Elizabeth,Silsby,Dallas,03-FEB-47,1847-02-03,OK,John Burtner,John Burtner,MG
+1847,CCM-1847-0063,Fox,Hettibel,Abraham,Icenogle,04-JAN-47,1847-01-04,OK,John Burtner,John Burtner,MG
+1847,CCM-1847-0064,Gammell,Elizabeth C.,John B.,Shoemaker,21-JUL-47,1847-07-21,OK,J. W. Wood,J. W. Wood,MG
+1847,CCM-1847-0065,Gardner,Daniel,Mary (Mrs.),Pettee,02-NOV-47,1847-11-02,OK,Thomas Jeffris,Thomas Jeffries,JP
+1847,CCM-1847-0066,Gibbs,Rhoda Ann,Andrew J.,James,23-MAR-47,1847-03-23,OK,R. W. Newport,R. W. Newport,
+1847,CCM-1847-0067,Giddens,Darcus,William,Woods,21-OCT-47,1847-10-21,OK,Wm. H. Brown,William H. Brown,
+1847,CCM-1847-0068,Gilbert,Ezekial,Harriet,Stone,26-OCT-47,1847-10-26,OK,John Goodman,John Goodman,ECC
+1847,CCM-1847-0069,Gilbert,Nancy,William H.,Smith,28-APR-47,1847-04-28,OK,John Goodman,John Goodman,ECC
+1847,CCM-1847-0070,Gobin,Hugh,Merryum,Anderson,14-DEC-47,1847-12-14,OK,John Adams,John Adams,MG
+1847,CCM-1847-0071,Gollady,Henry,Margaret Jane,Kigley,08-MAY-47,1847-05-08,OK,John H. Modrell,John H. Modrell,JP
+1847,CCM-1847-0072,Goode,Joseph,Margaret,Moore,29-SEP-47,1847-09-29,OK,John Webb,John Webb,VDM
+1847,CCM-1847-0073,Goodwin,George D.,Demilda Ann,Whetstone,04-MAR-47,1847-03-04,OK,Thomas Jeffris,Thomas Jeffries,JP
+1847,CCM-1847-0074,Gordon,Lourana Ann Mariah,Elijah W.,Long,22-MAR-47,1847-03-22,OK,Daniel Barham,Daniel Barham,MG
+1847,CCM-1847-0075,Hacket,Mary Jane,James P.,Owings,15-JUL-47,1847-07-15,OK,Robert Graham,Robert Graham,MG EMEC
+1847,CCM-1847-0076,Hackett,Rice T.,Susannah A. (Mrs.),Combs,11-FEB-47,1847-02-11,OK,John A. Steele,John A. Steele,MG
+1847,CCM-1847-0077,Hall,Amanda M.,Daniel M.,McKinsey,16-OCT-47,1847-10-16,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+1847,CCM-1847-0078,Handley,William,Jane Ann,Welch,19-OCT-47,1847-10-19,OK,Samuel S. Pepper,Samuel S. Pepper,MG
+1847,CCM-1847-0079,Hankins,John W.,Sarah Jane,Hopping,07-JUN-47,1847-06-07,OK,John Reynolds,John Reynolds,MG
+1847,CCM-1847-0080,Hanks,Harriet A.,Augustus H.,Chapman,08-SEP-47,1847-09-08,OK,George M. Hanson,George M. Hanson,MG
+1847,CCM-1847-0081,Hayden,William L.,Maria Louisa,Turney,21-JUN-47,1847-06-21,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+1847,CCM-1847-0082,Henry,Martha Jane,Washington W.,Hoge,31-AUG-47,1847-08-31,OK,J. J. Pemberton,J. J. Pemberton,JP
+1847,CCM-1847-0083,Hibbs,Martha,Jonathan H.,Stovall,18-FEB-47,1847-02-18,RECIPROCAL_SOURCE_YEAR_TYPO_VERIFIED,John Collins,John Collins,MG
+1847,CCM-1847-0084,Hicks,Mary (Mrs.),Silas,Burson,17-JUL-47,1847-07-17,OK,John M. Eastin,John M. Eastin,MG
+1847,CCM-1847-0085,Hiser,Elizabeth,Benjamin F.,Dukes,27-AUG-47,1847-08-27,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0086,Hite,Katharine A.,Oliver S.,Munsell,08-SEP-47,1847-09-08,OK,J. A. Steele,John A. Steele,MG
+1847,CCM-1847-0087,Hoge,Washington W.,Martha Jane,Henry,31-AUG-47,1847-08-31,OK,J. J. Pemberton,J. J. Pemberton,JP
+1847,CCM-1847-0088,Hopping,Sarah Jane,John W.,Hankins,07-JUN-47,1847-06-07,OK,John Reynolds,John Reynolds,MG
+1847,CCM-1847-0089,Housel,Francis S.,Mary,Moody,20-NOV-47,1847-11-20,OK,John Shields,John Shields,MG
+1847,CCM-1847-0090,Houts,Sequinda Elizabeth,Charles,Powers,17-NOV-47,1847-11-17,OK,Levi Beals,Levi Beals,MG CPC
+1847,CCM-1847-0091,Huffman,Mary Ann,George,Hunt,03-JUL-47,1847-07-03,OK,James H. Bagley,James H. Bagley,JP
+1847,CCM-1847-0092,Hunt,George,Mary Ann,Huffman,03-JUL-47,1847-07-03,OK,James H. Bagley,James H. Bagley,JP
+1847,CCM-1847-0093,Hurst,Katharine,Barua,Becker,18-JUL-47,1847-07-18,OK,J. M. Eastin,John M. Eastin,JP
+1847,CCM-1847-0094,Icenogle,Abraham,Hettibel,Fox,04-JAN-47,1847-01-04,OK,John Burtner,John Burtner,MG
+1847,CCM-1847-0095,Icenogle,Joseph,Elizabeth Ann,Mann,14-JUL-47,1847-07-14,OK,John Burtner,John Burtner,MG
+1847,CCM-1847-0096,Jack,Jeremiah,Emeline,Thompson,24-FEB-47,1847-02-24,OK,Peter Garrison,Peter Garrison,JP
+1847,CCM-1847-0097,Jackson,Minervy,Amariah,Keran,06-NOV-47,1847-11-06,OK,Samuel Rush,Samuel Rush,
+1847,CCM-1847-0098,James,Andrew J.,Rhoda Ann,Gibbs,23-MAR-47,1847-03-23,OK,R. W. Newport,R. W. Newport,
+1847,CCM-1847-0099,Jones,Alford,Mary Jane,Junkin,23-MAR-47,1847-03-23,SOURCE_DATE_CONFLICT_VERIFIED,Gerorge W. Hanson,Gerorge W. Hanson,LD
+1847,CCM-1847-0100,Jones,Hamilton,Mary E.,Shiplet,27-MAY-47,1847-05-27,OK,Amos Wright,Amos Wright,JP
+1847,CCM-1847-0101,Junkin,Mary Jane,Alford,Jones,22-MAR-47,1847-03-22,SOURCE_DATE_CONFLICT_VERIFIED,Gerorge W. Hanson,Gerorge W. Hanson,LD
+1847,CCM-1847-0102,Kelly,William,Harriet,Beckum,18-SEP-47,1847-09-18,OK,J. M. Eastin,John M. Eastin,JP
+1847,CCM-1847-0103,Keran,Amariah,Minervy,Jackson,06-NOV-47,1847-11-06,OK,Samuel Rush,Samuel Rush,
+1847,CCM-1847-0104,Kigley,Margaret Jane,Henry,Gollady,08-MAY-47,1847-05-08,OK,John H. Modrell,John H. Modrell,JP
+1847,CCM-1847-0105,Kingsolver,Mary Ann,Jesse,Fitty (Fetty),19-JUN-47,1847-06-19,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+1847,CCM-1847-0106,Law,John,Martha,Ensley,18-MAR-47,1847-03-18,OK,John Burtner,John Burtner,MG
+1847,CCM-1847-0107,Lemons,Sarah,Jacob,Weaver,22-JUN-47,1847-06-22,OK,William Gilman,William Gilman,JP
+1847,CCM-1847-0108,Letner,Lewis,Minervy Jane,Taylor,23-OCT-47,1847-10-23,SOURCE_DATE_CONFLICT_VERIFIED,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0109,Long,Elijah W.,Lourana Ann Mariah,Gordon,22-MAR-47,1847-03-22,OK,Daniel Barham,Daniel Barham,
+1847,CCM-1847-0110,McKinsey,Daniel M.,Amanda M.,Hall,16-OCT-47,1847-10-16,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+1847,CCM-1847-0111,Mahue (Mahew),Virginia,Nelson,Webb,29-NOV-47,1847-11-29,OK,Robert S. Mills,Robert S Mills,JP
+1847,CCM-1847-0112,Mann,Elizabeth Ann,Joseph,Icenogle,14-JUL-47,1847-07-14,OK,John Burtner,John Burtner,MG
+1847,CCM-1847-0113,Martin,David,Sally Ann,Orchard,11-AUG-47,1847-08-11,OK,J. N. Hulin,J. N. Hulin,JP
+1847,CCM-1847-0114,Martin,Lucinda,Moses,Vanness,31-MAR-47,1847-03-31,OK,W. D. Watson,William D. Watson,MG MEC
+1847,CCM-1847-0115,McUmber,Lucy,Michael,Statler,14-NOV-47,1847-11-14,SOURCE_DATE_CONFLICT_VERIFIED,J. J. Pemberton,J. J. Pemberton,JP
+1847,CCM-1847-0116,Miller,Peter P.,Mary Ann,Ewing,19-OCT-47,1847-10-19,OK,Thomas Jeffris,Thomas Jeffries,JP
+1847,CCM-1847-0117,Miller,Samuel,Alice,Cordwell,07-SEP-47,1847-09-07,SOURCE_DATE_CONFLICT_VERIFIED,Robert Graham,Robert Graham,LE
+1847,CCM-1847-0118,Miller,Sarah Jane,John,Wells,14-JAN-47,1847-01-14,OK,E. J. Howell,E. J. Howell,JP
+1847,CCM-1847-0119,Minor,Gideon,Nancy,Powers,22-NOV-47,1847-11-22,OK,John Shields,John Shields,MG
+1847,CCM-1847-0120,Minor,James N.,Margaret Ann,Denning,04-JAN-47,1847-01-04,OK,S. C. Ashmore,S. C. Ashmore,JP
+1847,CCM-1847-0121,Moody,Mary,Francis S.,Housel,20-NOV-47,1847-11-20,OK,John Shields,John Shields,MG
+1847,CCM-1847-0122,Moore,John J.,Eliza Jane,Thornsbrough,16-DEC-47,1847-12-16,OK,W. D. Watson,William D. Watson,MG
+1847,CCM-1847-0123,Moore,Margaret,Joseph,Goode,29-SEP-47,1847-09-29,OK,John Webb,John Webb,MG VDM
+1847,CCM-1847-0124,Moore,Sarah,Solomon D.,Shaw,01-APR-47,1847-04-01,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+1847,CCM-1847-0125,Munsell,Oliver S.,Katharine A.,Hite,08-SEP-47,1847-09-08,OK,J. A. Steele,John A. Steele,MG
+1847,CCM-1847-0126,Munsen,Clarissa H.,Daniel M.,Turney,29-MAY-47,1847-05-29,SOURCE_DATE_CONFLICT_VERIFIED,Thomas Threlkeld,Thomas Threlkeld,MG
+1847,CCM-1847-0127,Olmsted,Sarah Jane,William W.,Fisher,05-AUG-47,1847-08-05,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0128,Orchard,Sally Ann,David,Martin,11-AUG-47,1847-08-11,OK,J. N. Hulin,J. N. Hulin,JP
+1847,CCM-1847-0129,Owings,James P.,Mary Jane,Hacket,15-JUL-47,1847-07-15,OK,Robert Graham,Robert Graham,E MEC
+1847,CCM-1847-0130,Pettee,Mary (Mrs.),Daniel,Gardner,02-NOV-47,1847-11-02,OK,Thomas Jeffris,Thomas Jeffries,JP
+1847,CCM-1847-0131,Phipps,Eli,Sarah,Phipps,14-FEB-47,1847-02-14,OK,Thomas Jeffris,Thomas Jeffis,JP
+1847,CCM-1847-0132,Phipps,Sarah,Eli,Phipps,14-FEB-47,1847-02-14,OK,Thomas Jeffris,Thomas Jeffis,JP
+1847,CCM-1847-0133,Powers,Charles,Sequinda Elizabeth,Houts,17-NOV-47,1847-11-17,OK,Levi Beals,Levi Beals,Jr
+1847,CCM-1847-0134,Powers,Nancy,Gideon,Minor,22-NOV-47,1847-11-22,OK,John Shields,John Shields,MG
+1847,CCM-1847-0135,Rariden,Julia Ann,William H.,Clark,04-NOV-47,1847-11-04,OK,J. B. Harris,James B. Harris,JP
+1847,CCM-1847-0136,Reamer,Mary,Levi,Beals,28-DEC-47,1847-12-28,OK,J. M. Eastin,J. M. Eastin,JP
+1847,CCM-1847-0137,Romine,Sarah,William,Dungar,08-SEP-47,1847-09-08,OK,William Chandler,William Chandler,JP
+1847,CCM-1847-0138,Rout,Lucy (Mrs.),John,Wiley,28-OCT-47,1847-10-28,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0139,Shaw,Solomon D.,Sarah,Moore,01-APR-47,1847-04-01,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+1847,CCM-1847-0140,Shiplet,Mary E.,Hamilton,Jones,27-MAY-47,1847-05-27,OK,Amos Wright,Amos Wright,MG
+1847,CCM-1847-0141,Shoemaker,John B.,Elizabeth C.,Gammell,21-JUL-47,1847-07-21,OK,J. W. Wood,J. W. Wood,MG
+1847,CCM-1847-0142,Shoots,Tilford,Mary,Tutwiler,13-NOV-47,1847-11-13,OK,I. M. Hess,I. M. Hess,MG
+1847,CCM-1847-0143,Simpson,Rufus H.,Christiana,Eastin,06-SEP-47,1847-09-06,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0144,Smith,David C.,Lydia Ann,Stephens,18-MAR-47,1847-03-18,OK,Joel F. Martin,Joel F. Martin,JP
+1847,CCM-1847-0145,Smith,William H.,Nancy,Gilbert,28-APR-47,1847-04-28,OK,John Goodman,John Goodman,ECC
+1847,CCM-1847-0146,Snyder,William W.,Orlena C.,Combs,27-NOV-47,1847-11-27,OK,Samuel Hoge,Samuel Hoge,JP
+1847,CCM-1847-0147,Sousley,Hester Ann,William D.,Austin,04-MAR-47,1847-03-04,OK,Robert Graham,Robert Graham,MG JP
+1847,CCM-1847-0148,Statler,Michael,Lucy,McUmber,09-NOV-47,1847-11-09,SOURCE_DATE_CONFLICT_VERIFIED,J. J. Pemberton,J. J. Pemberton,JP
+1847,CCM-1847-0149,Stephens,Lydia Ann,David C.,Smith,18-MAR-47,1847-03-18,OK,Joel F. Martin,Joel F. Martin,JP
+1847,CCM-1847-0150,Stewart,Ruhamia,Eden,Stovall,06-FEB-47,1847-02-06,OK,John Collins,John Collins,MG
+1847,CCM-1847-0151,Stone,Harriet,Ezekial,Gilbert,26-OCT-47,1847-10-26,OK,John Goodman,John Goodman,MG ECC
+1847,CCM-1847-0152,Stovall,Eden,Ruhamia,Stewart,06-FEB-47,1847-02-06,OK,John Collins,John Collins,MGEC
+1847,CCM-1847-0153,Stovall,Jonathan H.,Martha,Hibbs,18-FEB-57,1847-02-18,SOURCE_YEAR_TYPO_VERIFIED,John Collins,John Collins,MGEC
+1847,CCM-1847-0154,Strickland,Sarah Bell,Henry,Fewell,05-FEB-47,1847-02-05,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0155,Taylor,Minervy Jane,Lewis,Letner,24-OCT-47,1847-10-24,SOURCE_DATE_CONFLICT_VERIFIED,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0156,Templeton,George W.,Jane,Curry,29-NOV-47,1847-11-29,OK,John Webb,John Webb,MG
+1847,CCM-1847-0157,Thompson,Emeline,Jeremiah,Jack,24-FEB-47,1847-02-24,OK,Peter Garrison,Peter Garrison,JP
+1847,CCM-1847-0158,Thornsbrough,Eliza Jane,John J.,Moore,16-DEC-47,1847-12-16,OK,W. D. Watson,William D. Watson,MG
+1847,CCM-1847-0159,Turney,Daniel M.,Clarissa H.,Munsen,01-JUN-47,1847-06-01,SOURCE_DATE_CONFLICT_VERIFIED,Thomas Threlkeld,Thomas Threlkeld,MG
+1847,CCM-1847-0160,Turney,Maria Louisa,William L.,Hayden,21-JUN-47,1847-06-21,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+1847,CCM-1847-0161,Tutwiler,Mary,Tilford,Shoots,13-NOV-47,1847-11-13,OK,I. M. Hess,I. M. Hess,MG
+1847,CCM-1847-0162,Vanness,Moses,Lucinda,Martin,31-MAR-47,1847-03-31,OK,W. D. Watson,William D. Watson,MEC
+1847,CCM-1847-0163,Vanwinkle,Harrison,Mary J.,Woodson,03-APR-47,1847-04-03,OK,Chas. C. Erwin,Charles C. Erwin,JP
+1847,CCM-1847-0164,Veach,Nancy,William W.,Bishop,08-AUG-47,1847-08-08,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0165,Veasy,Elizabeth,David Jr.,Evinger,15-FEB-47,1847-02-15,OK,Wm. H. Brown,William H. Brown,MG
+1847,CCM-1847-0166,Vestal,Nancy,Daniel J.,Carpenter,15-APR-47,1847-04-15,OK,J. N. Hulen,J. N. Hulen,JP
+1847,CCM-1847-0167,Waltrip,Redmond,Leathy James,Adkins,22-DEC-47,1847-12-22,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+1847,CCM-1847-0168,Weaver,Jacob,Sarah,Lemons,22-JUN-47,1847-06-22,OK,William Gilman,William Gilman,JP
+1847,CCM-1847-0169,Webb,Nelson,Virginia,Mahue (Mahew),29-NOV-47,1847-11-29,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0170,Welch,Jane Ann,William,Handley,19-OCT-47,1847-10-19,OK,Samuel S. Pepper,Samuel S. Pepper,MG ECC
+1847,CCM-1847-0171,Welch,Louisa (Mrs.),Anderson,Cross,16-MAR-47,1847-03-16,OK,Samuel S. Pepper,Samuel S. Pepper,MG ECC
+1847,CCM-1847-0172,Wells,Amy,John,Drake,08-SEP-47,1847-09-08,OK,W. D. Watson,William D. Watson,MG LD
+1847,CCM-1847-0173,Wells,John,Sarah Jane,Miller,14-JAN-47,1847-01-14,OK,E. J. Howell,E. J. Howell,JP
+1847,CCM-1847-0174,Whetstone,Demilda Ann,George D.,Goodwin,04-MAR-47,1847-03-04,OK,Thomas Jeffris,Thomas Jeffries,JP
+1847,CCM-1847-0175,Whipple,Talitha,Jeremiah,Cooper,15-FEB-47,1847-02-15,OK,Peter Garrison,Peter Garrison,JP
+1847,CCM-1847-0176,Wiley,John,Lucy (Mrs.),Rout,28-OCT-47,1847-10-28,OK,Robert S. Mills,Robert S. Mills,Esq. JP
+1847,CCM-1847-0177,Williams,William,Talitha,Daugharty,25-MAR-47,1847-03-25,OK,Robert S. Mills,Robert S. Mills,JP
+1847,CCM-1847-0178,Woods,William,Darcus,Giddens,21-OCT-47,1847-10-21,OK,Wm. H. Brown,William H. Brown,
+1847,CCM-1847-0179,Woodson,Mary J.,Harrison,Vanwinkle,03-APR-47,1847-04-03,OK,Chas. C. Erwin,Charles C. Erwin,JP
+1847,CCM-1847-0180,McNeel,Benjamin,Eleanor,Fowler,27-DEC-47,1847-12-27,OK,Robert S. Mills,Robert S. Mills,JP

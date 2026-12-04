@@ -2,34 +2,31 @@
 
 A digital historical index of marriages in Coles County, Illinois, developed as a digital humanities, genealogy, and data-quality research project.
 
-## About the project
+## About
 
-The project began with the digitization of *1831–1850 Coles County Early Marriages* (Coles County Genealogical Society, 1976). Students at Eastern Illinois University contributed to transcription and digitization during 2023–2025, followed by data cleanup and validation.
+The project began with the digitization of *1831–1850 Coles County Early Marriages* (Coles County Genealogical Society, 1976). Eastern Illinois University students contributed transcription and digitization during 2023–2025, followed by data cleanup and validation.
 
-The source indexes marriages twice, once by each spouse. Reciprocal entries provide a valuable means of comparing spellings, dates, and officiants. The Phase I working dataset contained 3,172 index entries; this is an index-entry count, not a count of distinct marriages.
+The source indexes marriages twice, once by each spouse. Reciprocal entries provide a means of comparing spellings, dates, and officiants. The original Phase I working dataset contained 3,172 index entries. The November 3, 2026 Phase II snapshot contains **3,316 index entries**, not 3,316 distinct marriages.
 
-## Repository layout
+## Explore the project
 
-| Directory | Purpose |
-| --- | --- |
-| `docs/` | Public-facing project website |
-| `data/` | Versioned historical datasets |
-| `research/` | Methodology and historical context |
-| `validation/` | Data-quality checks and validation tools |
-| `corrections/` | Documented corrections and audit history |
+- [Search website source](docs/index.html) (GitHub Pages publication pending configuration)
+- [Master CSV](data/coles_county_marriages_1831_1850_master.csv)
+- [Annual CSV files](data/annual/)
+- [Research methodology](research/)
+- [Correction and audit history](corrections/)
+- [Validation](validation/)
 
-## Status
+## Data status
 
-Repository initialization is underway. Historical data and the existing website will be migrated after the authoritative working dataset and source materials have been identified.
+This working snapshot incorporates the formal closure of the 1847 Phase II audit and accumulated earlier audit work. All 3,316 stable record IDs are unique, all normalized dates are valid, and normalized years match the year field. The annual files have been reconciled with the master dataset; five erroneous 2043 dates in the archived 1843 annual file were aligned with the corresponding 1843 master values. Original printed dates remain unchanged.
 
-## Source
+The dataset is ongoing research. Source-verified conflicts remain flagged rather than silently resolved. Consult the underlying publication when precision matters.
+
+## Citation
 
 Coles County Genealogical Society. (1976). *1831–1850 Coles County Early Marriages*.
 
-## Citation and corrections
+When citing the digital data, include the project lead, Thomas MacMullen, the snapshot date (November 3, 2026), and the relevant stable record ID. For reuse and redistribution, contact the project lead; no general license has yet been established.
 
-Please cite the original source and specify the dataset version used when referencing this project. Report suspected errors through GitHub Issues with supporting source information.
-
-Project lead: Thomas MacMullen.
-
-Licensing and redistribution terms will be documented before the dataset is released.
+Report suspected errors through GitHub Issues with the supporting evidence.

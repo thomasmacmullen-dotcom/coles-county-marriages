@@ -1,0 +1,26 @@
+﻿SOURCE_ROW,YEAR,RECORD_ID,LASTNAME1,FIRSTNAME1,FIRSTNAME2,LASTNAME2,MARRIAGE_DATE_ORIGINAL,MARRIAGE_DATE_NORMALIZED,DATE_REVIEW_FLAG,OFFICIAL_ORIGINAL,OFFICIAL_NORMALIZED,SUFFIX
+1,1849,CCM-1849-0245,Lester,Gelina,Benjamin,Beavers,24-Apr-49,1849-04-24,OK,William Chandler,William Chandler,JP
+2,1849,CCM-1849-0246,Lester,John F.,Elizabeth Jane,Golladay,11-Oct-49,1849-10-11,OK,Samuel Hoge,Samuel Hoge,JP
+3,1849,CCM-1849-0247,Letner,Henry,Sarah Ann,Hays,25-Aug-49,1849-08-25,OK,Thomas Jeffris,Thomas Jeffries,JP
+4,1849,CCM-1849-0248,Letner,Sarah E.,Martin,Rennels,28-Feb-49,1849-02-28,OK,John Goodman,John Goodman,MG ECC
+5,1849,CCM-1849-0249,Linder,Rosa Ann,John C.,Hart,11-Dec-49,1849-12-11,OK,W. W. Bishop,W. W. Bishop,CC
+6,1849,CCM-1849-0250,Louthan,John K.,Amanda Jane,Moore,26-Nov-49,1849-11-26,OK,Jas. Adams,Jas. Adams,MG VDM
+7,1849,CCM-1849-0251,Malox,Margaret L.,Asa James,Reddin,12-Nov-49,1849-11-12,OK,Thomas Jeffris,Thomas Jeffries,JP
+8,1849,CCM-1849-0252,Marshall,William T.,Mary D.,Thomas,11-Jun-49,1849-06-11,OK,J. M. Eastin,John M. Eastin,JP
+9,1849,CCM-1849-0253,Martin,William,Jane (Mrs.),Elder,23-Feb-49,1849-02-23,OK,Elias T. Romine,Elias T. Romine,JP
+10,1849,CCM-1849-0254,Mathews,Mary Ann,William,Dixon,6-Aug-49,1849-08-06,OK,J. M. Logan,J. M. Logan,JP
+11,1849,CCM-1849-0255,McAllister,Mary Ann (Mrs.),James,Cox,19-Feb-49,1849-02-19,OK,J. M. Eastin,John M. Eastin,JP
+12,1849,CCM-1849-0256,McCall,Christley,Maryum,House,5-Nov-49,1849-11-05,OK,W. D. Morgan,W. D. Morgan,JP
+13,1849,CCM-1849-0257,McConkey,George W.,Louisa R.,Ashmore,12-Oct-49,1849-10-12,OK,not given,not given,
+14,1849,CCM-1849-0258,McCord,Narcissa Jane,Monroe Y.,Balch,9-Oct-49,1849-10-09,OK,J. McDonald,J. McDonald,MG VDM
+15,1849,CCM-1849-0259,McIntosh,William,Nancy,Hardin,14-Jul-49,1849-07-14,OK,William Allison,William Allison,MG
+16,1849,CCM-1849-0260,McKinzy,Susan,John,Skidmore,7-Mar-49,1849-03-07,OK,Robert S. Mills,Robert S. Mills,
+17,1849,CCM-1849-0261,McNees,Joseph,Hannah,Bales,2-Nov-49,1849-11-02,OK,William Allison,William Allison,MG
+18,1849,CCM-1849-0262,Minis,Lucy Ann,Iram,Bryant,7-Aug-49,1849-08-07,OK,G. W. Riley,G. W. Riley,MG
+19,1849,CCM-1849-0263,Mitchell,Robert A.,Ann E.,Roberts,19-Mar-49,1849-03-19,OK,John McDonald,John McDonald,MG VDM
+20,1849,CCM-1849-0264,Modrell,John M.,Rositta,Jack,21-Jun-49,1849-06-21,OK,Nathan Austin,Nathan Austin,JP
+21,1849,CCM-1849-0265,Moffett,James,Sarah,Woods,6-Dec-49,1849-12-06,OK,Joseph Adams,Joseph Adams,MG VDM
+22,1849,CCM-1849-0266,Moffett,Lemuel R.,Joisey Ann,Tipton,29-Oct-49,1849-10-29,OK,Thomas Threlkeld,Thomas Threlkeld,MG
+23,1849,CCM-1849-0267,Moffett,Sarah M.,Isaac,Cossel,5-Dec-49,1849-12-05,OK,H. J. Ashmore,H. J. Ashmore,JP
+24,1849,CCM-1849-0268,Monson,Samuel,Mary,Lampy,1-Dec-49,1849-12-01,OK,R. C. Hill,R. C. Hill,JP
+25,1849,CCM-1849-0269,Moody,Bryant,Fanny,Popham,4-Oct-49,1849-10-04,OK,William Collom,William Collom,JP

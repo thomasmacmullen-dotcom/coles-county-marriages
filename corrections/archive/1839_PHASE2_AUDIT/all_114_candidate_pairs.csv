@@ -1,0 +1,115 @@
+﻿YEAR,RECORD_ID_A,RECORD_ID_B,ENTRY_A,ENTRY_B,MATCH_SCORE,NAME_STRICT_MATCH,SURNAME_DIFFERENCE,GIVEN_NAME_DIFFERENCE,DATE_A,DATE_B,ISO_A,ISO_B,DATE_EQUAL,DATE_FLAGS,DATE_BOTH_SOURCE_VERIFIED
+1839,CCM-1839-0001,CCM-1839-0171,"Ames, Clarissa M. / Edward Treston","Preston, Edward / Clarissa A. Ames",93.5,False,True,True,04-JUL-39,04-JUL-39,1839-07-04,1839-07-04,True,OK | OK,False
+1839,CCM-1839-0002,CCM-1839-0168,"Anderson, Mary / Robert M Petty","Petty, Robert M. / Mary Anderson",100,True,False,False,26-NOV-39,26-NOV-39,1839-11-26,1839-11-26,True,OK | OK,False
+1839,CCM-1839-0003,CCM-1839-0022,"Ansley, Andrew / Elizabeth Bell","Bell, Elizabeth / Andrew AnsLey",100,True,False,False,08-APR-39,03-APR-39,1839-04-08,1839-04-03,False,OK | OK,False
+1839,CCM-1839-0004,CCM-1839-0159,"Arnold, Memima / John Nichols","Nichols, John / Jemima Arnold",97.5,False,False,True,20-MAR-39,20-MAR-39,1839-03-20,1839-03-20,True,OK | OK,False
+1839,CCM-1839-0005,CCM-1839-0036,"Ashmore, Julian W. / Hillary Lee Burson","Burson, Hillary Lee / Julian W. Ashmore",100,True,False,False,24-DEC-39,24-DEC-39,1839-12-24,1839-12-24,True,OK | OK,False
+1839,CCM-1839-0006,CCM-1839-0133,"Ashmore, Mary Ann / Daniel M McAlister","McAlister, Daniel / Mary Ann Ashmore",88.38,False,True,True,21-FEB-39,21-FEB-39,1839-02-21,1839-02-21,True,OK | OK,False
+1839,CCM-1839-0007,CCM-1839-0227,"Austin, William / Rebecca Woodall (Mrs.)","Woodall, Rebecca / Willian (Mrs)Austin",84.68,False,True,True,26-MAR-39,26-MAR-39,1839-03-26,1839-03-26,True,OK | OK,False
+1839,CCM-1839-0008,CCM-1839-0098,"Bagley, Eason / Candes Head","Head, Candes / Bason Bagley",97.0,False,False,True,14-FEB-39,14-FEB-39,1839-02-14,1839-02-14,True,OK | OK,False
+1839,CCM-1839-0009,CCM-1839-0038,"Balch, John M. / Elizabeth A Campbell","Campbell, Elizabeth A. / John M Balch",100,True,False,False,05-DEC-39,05-DEC-39,1839-12-05,1839-12-05,True,OK | OK,False
+1839,CCM-1839-0010,CCM-1839-0182,"Baldwin, Sarah / William Shoot","Shoot, William / Sarah Baldwin",100,True,False,False,13-JUN-39,13-JUN-39,1839-06-13,1839-06-13,True,OK | OK,False
+1839,CCM-1839-0011,CCM-1839-0180,"Ballenger, James W. / Eleanor Sease","Sease, Elenor / James W. Ballenger",98.85,False,False,True,14-MAR-39,14-MAR-39,1839-03-14,1839-03-14,True,OK | OK,False
+1839,CCM-1839-0012,CCM-1839-0069,"Barham, Judith Ann M. / William B. Dunn","Dunn, William B. / Judith Ann Barham",98.64,False,False,True,17-JUN-39,17-JUN-39,1839-06-17,1839-06-17,True,OK | OK,False
+1839,CCM-1839-0013,CCM-1839-0095,"Barham, Prudence / Heremiah Haxton","Haxton, Jeremiah / Prodence Barham",96.25,False,False,True,21-APR-39,24-MAR-39,1839-04-21,1839-03-24,False,OK | OK,False
+1839,CCM-1839-0014,CCM-1839-0156,"Barnett, Julia M. / Granville D. Neal","Neal (Neel), Granyvile D. / Julia M. Barnett",86.97,False,True,True,19-NOV-39,19-NOV-39,1839-11-19,1839-11-19,True,OK | OK,False
+1839,CCM-1839-0015,CCM-1839-0142,"Barrackman, Rebecca C. / Robert Miller","Miller, Robert / Rebecca C. Barrackman",100,True,False,False,14-FEB-39,14-FEB-39,1839-02-14,1839-02-14,True,OK | OK,False
+1839,CCM-1839-0016,CCM-1839-0112,"Barrows, Amos / Rebecca Hollenbeck","Hollenbeck, Rebecca / Amos Barrows",100,True,False,False,21-FEB-39,21-FEB-39,1839-02-21,1839-02-21,True,OK | OK,False
+1839,CCM-1839-0017,CCM-1839-0077,"Baugher, Polly / Hillary Forgy","Forgy, Hillary / Polly Baugher",100,True,False,False,24-DEC-39,24-DEC-39,1839-12-24,1839-12-24,True,OK | OK,False
+1839,CCM-1839-0018,CCM-1839-0105,"Baugher, Zaulda / George Hibbenbotham","Higgenbotham, George / Zaulda Baugher",94.17,False,True,False,06-NOV-39,06-NOV-39,1839-11-06,1839-11-06,True,OK | OK,False
+1839,CCM-1839-0019,CCM-1839-0076,"Beals, Mary Ann / Jacob Ficks","Ficks, Jacob / Mary Ann Beals",100,True,False,False,21-NOV-39,21-NOV-39,1839-11-21,1839-11-21,True,OK | OK,False
+1839,CCM-1839-0020,CCM-1839-0109,"Beard, John / Clarissa Hodge","Hodge, Clarissa / John Beard",100,True,False,False,21-FEB-39,21-FEB-39,1839-02-21,1839-02-21,True,OK | OK,False
+1839,CCM-1839-0021,CCM-1839-0025,"Belcher, Elisabeth / John Bolen","Bolen, John / Elisabeth Colcher",90.0,False,True,False,27-JAN-39,17-JAN-39,1839-01-27,1839-01-17,False,OK | OK,False
+1839,CCM-1839-0023,CCM-1839-0206,"Biggs, Elijah / Elizabeth Walkins","Wadkins, Elizabeth / Elijah Biggs",95.0,False,True,False,23-FEB-39,23-FEB-39,1839-02-23,1839-02-23,True,OK | OK,False
+1839,CCM-1839-0024,CCM-1839-0132,"Blakeny, Hugh A. / Cathant Martin","Martin, Cathann / Hugh A. Blankeny",95.52,False,True,True,03-DEC-39,03-DEC-39,1839-12-03,1839-12-03,True,OK | OK,False
+1839,CCM-1839-0026,CCM-1839-0226,"Bowlin, Elizabeth / Eli Wood","Wood, Eli / Elizabet hBowlin",96.43,False,True,True,11-APR-39,11-APR-39,1839-04-11,1839-04-11,True,OK | OK,False
+1839,CCM-1839-0027,CCM-1839-0137,"Boyd, Hiram / Clarissa McIntosh","McIntosh, Clarissa / Hiram Boyd",100,True,False,False,10-NOV-39,10-NOV-39,1839-11-10,1839-11-10,True,OK | OK,False
+1839,CCM-1839-0028,CCM-1839-0139,"Brewer, Charity / John Meadows","Meadows, John / Charity Brewer",100,True,False,False,11-APR-39,11-APR-39,1839-04-11,1839-04-11,True,OK | OK,False
+1839,CCM-1839-0029,CCM-1839-0128,"Brewer, Nancy / William Kirkling","Kirkling, William / Nancy Brewer",100,True,False,False,26-SEP-39,26-SEP-39,1839-09-26,1839-09-26,True,OK | OK,False
+1839,CCM-1839-0030,CCM-1839-0225,"Brewer, Sarah / William Williams","Williams, Willian / Serah Brewer",94.86,False,False,True,14-FEB-39,14-FEB-39,1839-02-14,1839-02-14,True,OK | OK,False
+1839,CCM-1839-0031,CCM-1839-0124,"Brown, Jane (Mrs. ) / William July (Suly)","July (Sully), William / Jane Brown (Mrs.)",86.56,False,True,True,08-AUG-39,08-AUG-39,1839-08-08,1839-08-08,True,OK | OK,False
+1839,CCM-1839-0032,CCM-1839-0034,"Brown, William H. / Emely Buck","Buck, Emely / William H Brown",100,True,False,False,13-JUN-39,13-JUN-39,1839-06-13,1839-06-13,True,OK | OK,False
+1839,CCM-1839-0033,CCM-1839-0222,"Bryant, Charles H. P. / Matilda Williams","Williams, Matilda / Charles H.P.Bryant",91.7,False,True,True,23-JUN-39,23-JUN-39,1839-06-23,1839-06-23,True,OK | OK,False
+1839,CCM-1839-0035,CCM-1839-0050,"Burk (Buck), Cintha / Hugh Cowan","Cowan, Hugh / Cintha Burk (Buck)",100,True,False,False,05-DEC-39,05-DEC-39,1839-12-05,1839-12-05,True,OK | OK,False
+1839,CCM-1839-0037,CCM-1839-0114,"Campbell, Allen / Mary Ann Hoots","Hoots, Mary Ann / Allen Campbell",100,True,False,False,26-DEC-39,26-DEC-39,1839-12-26,1839-12-26,True,OK | OK,False
+1839,CCM-1839-0039,CCM-1839-0125,"Campbell, John / Elizabeth Kannedy","Kennedy, Elizabeth (Mrs.) / John Campbell",92.27,False,True,True,05-AUG-39,05-AUG-39,1839-08-05,1839-08-05,True,OK | OK,False
+1839,CCM-1839-0040,CCM-1839-0155,"Carter, William / Matilda Ann Nash","Nash, Matilda Ann / William Carter",100,True,False,False,24-JAN-39,24-JAN-39,1839-01-24,1839-01-24,True,OK | OK,False
+1839,CCM-1839-0041,CCM-1839-0154,"Cartwright, Leaven E. / Susannah Myres","Myres, Susannah / Leaven E. Cartwright",100,True,False,False,29-MAR-39,29-MAR-39,1839-03-29,1839-03-29,True,OK | OK,False
+1839,CCM-1839-0042,CCM-1839-0173,"Chadd, Easter / Henry Rabe","Rabe, Henry / Easter Chadd",100,True,False,False,27-JUL-39,27-JUN-39,1839-07-27,1839-06-27,False,OK | OK,False
+1839,CCM-1839-0043,CCM-1839-0172,"Champion, Faithy / John Prier","Prier, John / Faithy Champion",100,True,False,False,25-OCT-39,25-OCT-39,1839-10-25,1839-10-25,True,OK | OK,False
+1839,CCM-1839-0044,CCM-1839-0214,"Chaney, Betsy (Mrs. ) / Artenias Whipple","Whipple, Arterias / Betsy Chaney",94.83,False,False,True,30-JUN-39,30-JUN-39,1839-06-30,1839-06-30,True,OK | OK,False
+1839,CCM-1839-0045,CCM-1839-0063,"Chaney, Lucretia / James M. Doke","Doke, James N. / Lucretia Chaney",97.86,False,False,True,21-OCT-39,21-OCT-39,1839-10-21,1839-10-21,True,OK | OK,False
+1839,CCM-1839-0046,CCM-1839-0057,"Chaney, Sarah / Issachar Davis","Davis, Issachar / Sarah Chaney",100,True,False,False,05-MAR-39,05-MAR-39,1839-03-05,1839-03-05,True,OK | OK,False
+1839,CCM-1839-0047,CCM-1839-0195,"Clark, Mahala / William Taylor","Taylor, William / Mahala Clark",100,True,False,False,01-AUG-39,01-AUG-39,1839-08-01,1839-08-01,True,OK | OK,False
+1839,CCM-1839-0048,CCM-1839-0165,"Comer, Rebecca / Moses Olmsted","Olmsted, Moses / Rebecca Comer",100,True,False,False,02-MAY-39,02-MAY-39,1839-05-02,1839-05-02,True,OK | OK,False
+1839,CCM-1839-0049,CCM-1839-0131,"Cottenham, Jacob / Frances Mann","Mann, Frances / John Cottenham",91.67,False,False,True,03-JAN-39,03-JAN-39,1839-01-03,1839-01-03,True,OK | OK,False
+1839,CCM-1839-0051,CCM-1839-0081,"Cox, Anthony / Eliza Fuquay","Fuquay, Eliza / Anthony Cox",100,True,False,False,06-MAY-39,06-MAY-39,1839-05-06,1839-05-06,True,OK | OK,False
+1839,CCM-1839-0052,CCM-1839-0189,"Cox, Betsy / Walker Stewart","Stewart, Walker / Betsy Cox",100,True,False,False,21-JUL-39,21-JUN-39,1839-07-21,1839-06-21,False,OK | OK,False
+1839,CCM-1839-0053,CCM-1839-0056,"Cox, Charles / Mahala Daugherty","Daugherty, Mahala / Charles Cox",100,True,False,False,22-MAR-39,22-MAR-39,1839-03-22,1839-03-22,True,OK | OK,False
+1839,CCM-1839-0054,CCM-1839-0153,"Craig, Sarah Ann / Robert Mount","Mount, Robert / Sarah Ann Craig",100,True,False,False,26-FEB-39,26-FEB-39,1839-02-26,1839-02-26,True,OK | OK,False
+1839,CCM-1839-0055,CCM-1839-0144,"Crane, Mary Ann / Andrew C. Mitchel","Mitchell, Andrew C. / Mary Ann Crane",97.67,False,True,False,21-MAR-39,21-MAY-39,1839-03-21,1839-05-21,False,OK | OK,False
+1839,CCM-1839-0058,CCM-1839-0179,"Davison, Belinda / Joel (Juah) Scott","Scott, Joel (Juah) / Belinda Davison",100,True,False,False,26-SEP-39,26-SEP-39,1839-09-26,1839-09-26,True,OK | OK,False
+1839,CCM-1839-0059,CCM-1839-0152,"Decker, Jacob K. / Mary A. Morton","Morton, Mary A. / Jacob K. Decker",100,True,False,False,23-SEP-39,23-SEP-39,1839-09-23,1839-09-23,True,OK | OK,False
+1839,CCM-1839-0060,CCM-1839-0084,"Disney, Patrick / Mahala Garland","Garland, Mahala / Patrick Disney",100,True,False,False,07-MAR-39,07-MAR-39,1839-03-07,1839-03-07,True,OK | OK,False
+1839,CCM-1839-0061,CCM-1839-0160,"Dixon, Rachel (Mrs.) / Hiram Holand","Noland, Hiram / Rachel Dixon(Mrs.)",82.79,False,True,True,21-APR-39,21-APR-39,1839-04-21,1839-04-21,True,OK | OK,False
+1839,CCM-1839-0062,CCM-1839-0212,"Dixon, William J. / Eliza Ann West","West, ElizaAnn / William J. Dixon",99.12,True,False,True,25-APR-39,25-APR-39,1839-04-25,1839-04-25,True,OK | OK,False
+1839,CCM-1839-0064,CCM-1839-0091,"Dowling, Thomas / Sarah Jane Hanks","Hanks, Sarah Jane / Thomas Dowling",100,True,False,False,26-MAR-39,26-MAR-39,1839-03-26,1839-03-26,True,OK | OK,False
+1839,CCM-1839-0065,CCM-1839-0138,"Dryden, Morgan / Sarah McNight","McNight, Sarah / Morgan Dryden",100,True,False,False,15-JAN-39,15-JAN-39,1839-01-15,1839-01-15,True,OK | OK,False
+1839,CCM-1839-0066,CCM-1839-0178,"Dukes, Jane E. / Nathan H. Roberts","Robarts, NathanH. / Jane E. Dukes",94.0,False,True,True,24-OCT-39,24-OCT-39,1839-10-24,1839-10-24,True,OK | OK,False
+1839,CCM-1839-0067,CCM-1839-0088,"Dukes, Mary Ann / Peyton J. Goss","Goss, Peython J. / Mary Ann Dukes",99.12,False,False,True,24-OCT-39,24-OCT-39,1839-10-24,1839-10-24,True,OK | OK,False
+1839,CCM-1839-0068,CCM-1839-0140,"Duncan, Mary Jane / John L. Michaels","Michaels, John L. / Mary Jane Duncan",87.95,False,True,True,30-OCT-39,30-OCT-39,1839-10-30,1839-10-30,True,OK | OK,False
+1839,CCM-1839-0070,CCM-1839-0071,"Duty, William / Belinda Earl","Earl, Belinda / William Duty",100,True,False,False,03-OCT-39,03-OCT-39,1839-10-03,1839-10-03,True,OK | OK,False
+1839,CCM-1839-0072,CCM-1839-0079,"Ellis, Thomas H. / Rebecca Fuller","Fuller, Rebecca / Thomas H. Ellis",100,True,False,False,24-JAN-39,24-JAN-39,1839-01-24,1839-01-24,True,OK | OK,False
+1839,CCM-1839-0073,CCM-1839-0148,"Elmore, Anderson / Margaret G. Modrell","Modrell, Margaret G. / Anderson Elmore",100,True,False,False,30-JUL-39,30-JUL-39,1839-07-30,1839-07-30,True,OK | OK,False
+1839,CCM-1839-0074,CCM-1839-0075,"Evans, Robert K. / Margaret Evinger","Evinger, Matilda / Robert K. Evans",91.0,False,False,True,10-MAY-39,24-OCT-39,1839-05-10,1839-10-24,False,OK | OK,False
+1839,CCM-1839-0078,CCM-1839-0162,"Frost, Frances / Moses F. Nordyke","Nordyke, Moses F. / Frances Frost",100,True,False,False,17-APR-39,17-APR-39,1839-04-17,1839-04-17,True,OK | OK,False
+1839,CCM-1839-0080,CCM-1839-0194,"Fuqua, Rutha / Alfred Sumner","Sumner, Alfred / Rutha Fuqua",100,True,False,False,01-DEC-39,01-DEC-39,1839-12-01,1839-12-01,True,OK | OK,False
+1839,CCM-1839-0082,CCM-1839-0207,"Fuquay, Sophia / Richard Walker","Walker, Richard / Sophia Fuquay",100,True,False,False,31-JAN-39,31-JAN-39,1839-01-31,1839-01-31,True,OK | OK,False
+1839,CCM-1839-0083,CCM-1839-0146,"Galbreath, James / Martha H. Mitchell","Mitchell, Martha H. / James Galbreath",100,True,False,False,24-OCT-39,02-MAY-39,1839-10-24,1839-05-02,False,OK | OK,False
+1839,CCM-1839-0085,CCM-1839-0151,"Gilbert, George W. / Narcissa Morris","Morris, Nurcissa / George W. Gilbert",98.12,False,False,True,02-JUN-39,02-JUN-39,1839-06-02,1839-06-02,True,OK | OK,False
+1839,CCM-1839-0086,CCM-1839-0185,"Gilbert, Martin / Catharine Smith","Smith, Catharine / Martin Gilbert",100,True,False,False,14-APR-39,14-APR-39,1839-04-14,1839-04-14,True,OK | OK,False
+1839,CCM-1839-0087,CCM-1839-0107,"Goodwin, Sarah / Frederick Hillburn","Hillbun, Frederick / Sarah Goodwin",97.67,False,True,False,31-JAN-39,31-JAN-39,1839-01-31,1839-01-31,True,OK | OK,False
+1839,CCM-1839-0089,CCM-1839-0094,"Green, Elisabeth / Meredith Hatwood","Hatwood, Meredith / Elisabeth Green",100,True,False,False,28-NOV-39,28-NOV-39,1839-11-28,1839-11-28,True,OK | OK,False
+1839,CCM-1839-0090,CCM-1839-0209,"Greer, Nancy Mrs. / Nathaniel Warren","Warren, Nathaniel / Nancy Greer",96.7,False,False,True,10-SEP-39,10-SEP-39,1839-09-10,1839-09-10,True,OK | OK,False
+1839,CCM-1839-0092,CCM-1839-0147,"Harris, Martha Ann / Benjamin Mitterdam","Mitterdam, Benjamin / Martha Ann Harris",100,True,False,False,31-JAN-39,31-JAN-39,1839-01-31,1839-01-31,True,OK | OK,False
+1839,CCM-1839-0093,CCM-1839-0119,"Hart, Leana (Mrs.) / Jonathan Humbert","Humbert, Jonathan / Leana Hart (Mrs.)",87.15,False,True,True,07-AUG-39,07-AUG-39,1839-08-07,1839-08-07,True,OK | OK,False
+1839,CCM-1839-0096,CCM-1839-0157,"Hays, Elijah / Juliana Newell","Newell, Juliana / Elijah Hays",100,True,False,False,24-JAN-39,24-JAN-39,1839-01-24,1839-01-24,True,OK | OK,False
+1839,CCM-1839-0097,CCM-1839-0099,"Hays, Seelye / Candea C. Head","Head, Candes C. / Seelye Hays",98.12,False,False,True,07-APR-39,07-APR-39,1839-04-07,1839-04-07,True,OK | OK,False
+1839,CCM-1839-0100,CCM-1839-0167,"Heath, Polly / John Parker","Parker, John / Polly Heath",100,True,False,False,24-MAR-39,24-MAR-39,1839-03-24,1839-03-24,True,OK | OK,False
+1839,CCM-1839-0101,CCM-1839-0197,"Hendricks, John T. / Sarah Threlkeld","Threbeld, Sarah / John T. Hendricks",93.82,False,True,False,20-AUG-39,20-AUG-39,1839-08-20,1839-08-20,True,OK | OK,False
+1839,CCM-1839-0102,CCM-1839-0191,"Henry, Archibald M. / Elizabeth Stoddert","Stoddart, Elizabeth / Archibald M. Henry",95.62,False,True,False,19-DEC-39,19-DEC-39,1839-12-19,1839-12-19,True,OK | OK,False
+1839,CCM-1839-0103,CCM-1839-0175,"Henry, Encoh / Amelia Rawlings","Rawlings (Rawlins), Amelia / Enoch Henry",86.35,False,True,True,24-JAN-39,24-JAN-39,1839-01-24,1839-01-24,True,OK | OK,False
+1839,CCM-1839-0104,CCM-1839-0129,"Henson, Gideon / Emma Leffler","Laffler, Emma / Gideon Henson",95.0,False,True,False,27-JUN-39,27-JUN-39,1839-06-27,1839-06-27,True,OK | OK,False
+1839,CCM-1839-0106,CCM-1839-0149,"Higgenbotham, Hannah / Grisham Monson","Monson, Grisham / Hannah Higginbotham",97.08,False,True,False,17-FEB-39,17-FEB-39,1839-02-17,1839-02-17,True,OK | OK,False
+1839,CCM-1839-0108,CCM-1839-0143,"Hite, Eleanor E. / William Miller","Miller, William / Eleanor E. Hite",100,True,False,False,28-MAY-39,28-MAY-39,1839-05-28,1839-05-28,True,OK | OK,False
+1839,CCM-1839-0110,CCM-1839-0205,"Hodge, George / Rachel Vestil","Vestii, Rachel / George Hodge",94.17,False,True,False,18-JUL-39,18-JUN-39,1839-07-18,1839-06-18,False,OK | OK,False
+1839,CCM-1839-0111,CCM-1839-0186,"Hodge, John / Clarinda Smith","Smith, Clarinda / John Hodge",100,True,False,False,31-JAN-39,31-JAN-39,1839-01-31,1839-01-31,True,OK | OK,False
+1839,CCM-1839-0113,CCM-1839-0219,"Hoots, David / Bashaby Whitly","Whitly, Bashaby / David Hoots",100,True,False,False,23-MAY-39,23-MAY-39,1839-05-23,1839-05-23,True,OK | OK,False
+1839,CCM-1839-0115,CCM-1839-0216,"Hord, Elizabeth / Henry Whipple","Whipple, Henry / Elizabeth Hord",100,True,False,False,19-MAY-39,19-MAY-39,1839-05-19,1839-05-19,True,OK | OK,False
+1839,CCM-1839-0116,CCM-1839-0169,"Houts, Jacob / Saquinda Porter","Porter, Saquinda / Jacob Houts",100,True,False,False,03-MAR-39,03-MAR-39,1839-03-03,1839-03-03,True,OK | OK,False
+1839,CCM-1839-0117,CCM-1839-0190,"Hulen, Jane / James Stinson","Stinson, James / Jane Hulen",100,True,False,False,16-JUN-39,16-JUN-39,1839-06-16,1839-06-16,True,OK | OK,False
+1839,CCM-1839-0118,CCM-1839-0215,"Hulin, Telitha C. / Derias Whipple","Whipple, Derias / Telitha C. Hulin",100,True,False,False,25-DEC-39,25-DEC-39,1839-12-25,1839-12-25,True,OK | OK,False
+1839,CCM-1839-0120,CCM-1839-0121,"Ingram, Delila / Harrison Ingrum","Ingrum, Harrison / Delila Ingram",100,True,False,False,08-AUG-39,08-AUG-39,1839-08-08,1839-08-08,True,OK | OK,False
+1839,CCM-1839-0122,CCM-1839-0204,"Jones, Eliza W. / Abraham Veach","Veach, Abraham / Eliza W. Jones",100,True,False,False,06-JUN-39,06-JUN-39,1839-06-06,1839-06-06,True,OK | OK,False
+1839,CCM-1839-0123,CCM-1839-0199,"Jones, Mary B. / Edmund True","Trre, EdmundW. / Mary B. Jones",90.1,False,True,True,14-APR-39,14-APR-39,1839-04-14,1839-04-14,True,OK | OK,False
+1839,CCM-1839-0126,CCM-1839-0228,"Kirkling, Frances / James B. Wall","Wall, James B. / Frances Kirkling",100,True,False,False,06-SEP-39,06-SEP-39,1839-09-06,1839-09-06,True,OK | OK,False
+1839,CCM-1839-0127,CCM-1839-0177,"Kirkling, Mary / Smith Riley","Riley, Smith / Mary Kirkling",100,True,False,False,28-MAR-39,28-MAR-39,1839-03-28,1839-03-28,True,OK | OK,False
+1839,CCM-1839-0134,CCM-1839-0176,"McDowell, Nancy Jane / John Richman","Richman, John / NancyJane McDowell",99.21,True,False,True,10-SEP-39,10-SEP-39,1839-09-10,1839-09-10,True,OK | OK,False
+1839,CCM-1839-0135,CCM-1839-0201,"McGrew, David M. / Acenith Tully","Tully, Acenith / David M. McGrew",100,True,False,False,20-MAY-39,20-MAY-39,1839-05-20,1839-05-20,True,OK | OK,False
+1839,CCM-1839-0136,CCM-1839-0200,"McGrew, Joseph / Dorcus Tully","Tuily, Dorcus / Jo-Seph McGrew",93.0,False,True,False,21-MAY-39,21-MAY-39,1839-05-21,1839-05-21,True,OK | OK,False
+1839,CCM-1839-0141,CCM-1839-0150,"Miller, James W. / Sally Morgan","Morgan, Sally / James W. Miller",100,True,False,False,07-JUL-39,07-JUN-39,1839-07-07,1839-06-07,False,OK | OK,False
+1839,CCM-1839-0145,CCM-1839-0213,"Mitchell, Martha A. / James Wheat","Wheat, James / Martha A. Mitchell",100,True,False,False,19-DEC-39,19-DEC-39,1839-12-19,1839-12-19,True,OK | OK,False
+1839,CCM-1839-0158,CCM-1839-0183,"Newell, Wilcox / Hariet Shores","Shores, Hariet / Wilcox Neweil",94.17,False,True,False,14-FEB-39,14-FEB-39,1839-02-14,1839-02-14,True,OK | OK,False
+1839,CCM-1839-0161,CCM-1839-0170,"Nolind, Ann / James M. Powell","Powall, James Madison / Ann Noilnd",85.03,False,True,True,07-MAR-39,07-MAR-39,1839-03-07,1839-03-07,True,OK | OK,False
+1839,CCM-1839-0164,CCM-1839-0229,"Odell, Philip H. / Mary Jane Yocam","Yocum, Mary Jane / Phillip H. Odell",92.12,False,True,True,23-SEP-39,23-SEP-39,1839-09-23,1839-09-23,True,OK | OK,False
+1839,CCM-1839-0166,CCM-1839-0184,"Owings (Owens), Elizabeth / William Simms","Simms, William / Elizabeth Owings",89.71,False,True,False,25-AUG-39,25-AUG-39,1839-08-25,1839-08-25,True,OK | OK,False
+1839,CCM-1839-0174,CCM-1839-0221,"Radley, Samuel / Malinda Williams","Williams, Malinda / Samuel Radley",100,True,False,False,03-MAY-39,02-MAY-39,1839-05-03,1839-05-02,False,OK | OK,False
+1839,CCM-1839-0181,CCM-1839-0188,"Shaffer, Philip / Mary Spoon","Spoon, Mary / Philip Shaffer",100,True,False,False,24-FEB-39,24-FEB-39,1839-02-24,1839-02-24,True,OK | OK,False
+1839,CCM-1839-0187,CCM-1839-0196,"SousIey, Margarett / Robert G. Thrasher","Thrasher, RobertG. / Margarette Sousley",93.21,False,True,True,12-SEP-39,12-SEP-39,1839-09-12,1839-09-12,True,OK | OK,False
+1839,CCM-1839-0192,CCM-1839-0193,"Strader, Jesse / MaryAnn Strader","Strader, MaryAnn / Jesse Strader",100,True,False,False,21-FEB-39,21-FEB-39,1839-02-21,1839-02-21,True,OK | OK,False
+1839,CCM-1839-0198,CCM-1839-0211,"Troxel, Edward / Rebecca Wells","Wells, Rebecca / Edward Troxel",100,True,False,False,22-APR-39,22-APR-39,1839-04-22,1839-04-22,True,OK | OK,False
+1839,CCM-1839-0202,CCM-1839-0210,"Vancyke, Courtland / Elizabeth Webster","Webster, Elizabeth / Courtland Vandyke",95.0,False,True,False,06-SEP-39,06-SEP-39,1839-09-06,1839-09-06,True,OK | OK,False
+1839,CCM-1839-0203,CCM-1839-0223,"Varmatre, MaryAnn / Robert E. Y. Williams","Williams, Robert E. Y. / Mary Ann Vanmatre",94.62,False,True,True,30-MAY-39,30-MAY-39,1839-05-30,1839-05-30,True,OK | OK,False
+1839,CCM-1839-0208,CCM-1839-0224,"Waltrip, John / Susannah Williams","Williams, Susannah / Jonn Waltrip",96.25,False,False,True,11-APR-39,11-APR-39,1839-04-11,1839-04-11,True,OK | OK,False
+1839,CCM-1839-0217,CCM-1839-0218,"White, Mariah / Daniel J. White","White., DanielJ. / Mariah White",99.0,True,False,True,31-JAN-39,31-JAN-39,1839-01-31,1839-01-31,True,OK | OK,False
+1839,CCM-1839-0130,CCM-1839-0220,"Leland, Sarah M. / Wiley Amos","Wiley, Amos / Sarah M. Leland",Manual source-check candidate,,,,02-JUL-39,02-JUN-39,1839-07-02,1839-06-02,False,,

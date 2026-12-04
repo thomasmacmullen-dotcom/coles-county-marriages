@@ -1,0 +1,30 @@
+﻿RECORD_ID_A,RECORD_ID_B,COUPLE,PRIORITY,DIFFERENCES,STATUS
+CCM-1841-0003,CCM-1841-0025,"Anderson, Benjamin / Lieutitia F. Black",HIGH: field placement,Spouse given name A vs indexed given name B: Lieutitia <> Lieutitia F.; Spouse surname A vs indexed surname B: F. Black <> Black,NEEDS_PUBLICATION_CHECK
+CCM-1841-0005,CCM-1841-0145,"Asby, Rebecca / Isaac Willson",HIGH: surname difference,Indexed surname A vs spouse surname B: Asby <> Ashby,NEEDS_PUBLICATION_CHECK
+CCM-1841-0006,CCM-1841-0068,"Austin, Benjamin / Elisabeth Dyer",MEDIUM: given name difference,Spouse given name A vs indexed given name B: Elisabeth <> Élisabeth,NEEDS_PUBLICATION_CHECK
+CCM-1841-0007,CCM-1841-0167,"Bailey, Mary / Reubin A. Gesner",HIGH: field placement,Spouse given name A vs indexed given name B: Reubin <> Reubin A.; Spouse surname A vs indexed surname B: A. Gesner <> Gesner,NEEDS_PUBLICATION_CHECK
+CCM-1841-0008,CCM-1841-0069,"Barker, Thomas / Sarah Eason",HIGH: surname difference,Indexed surname A vs spouse surname B: Barker <> Baker; Spouse surname A vs indexed surname B: Eason <> Eaton,NEEDS_PUBLICATION_CHECK
+CCM-1841-0010,CCM-1841-0077,"Baugher, Emily Jame / Anderson McCommie",MEDIUM: given name difference,Indexed given name A vs spouse given name B: Emily Jame <> Emily Jane,NEEDS_PUBLICATION_CHECK
+CCM-1841-0014,CCM-1841-0039,"Beel, Thomas / Nancy E. Campbell",HIGH: surname difference,Indexed surname A vs spouse surname B: Beel <> Bell,NEEDS_PUBLICATION_CHECK
+CCM-1841-0019,CCM-1841-0060,"Berry, Julia Ann / Nathaniel C. Dobbs",HIGH: field placement,Indexed surname A vs spouse surname B: Berry <> Ann Berry; Indexed given name A vs spouse given name B: Julia Ann <> Julia,NEEDS_PUBLICATION_CHECK
+CCM-1841-0020,CCM-1841-0132,"Berry, Katharine / Dilard Tully",MEDIUM: given name difference,Spouse given name A vs indexed given name B: Dilard <> Dillard,NEEDS_PUBLICATION_CHECK
+CCM-1841-0021,CCM-1841-0058,"Bevers, Leleen / Charlota Dehart",MEDIUM: given name difference,Indexed given name A vs spouse given name B: Leleen <> (Mrs.)Leleen J.,NEEDS_PUBLICATION_CHECK
+CCM-1841-0026,CCM-1841-0092,"Bliss, Margaret Ann / Thomas J. zullin",HIGH: surname difference,Spouse surname A vs indexed surname B: zullin <> Mullin,NEEDS_PUBLICATION_CHECK
+CCM-1841-0027,CCM-1841-0053,"Bloyer, Elizabeth / Isaac N. Craig",HIGH: surname difference,Indexed surname A vs spouse surname B: Bloyer <> Royer,NEEDS_PUBLICATION_CHECK
+CCM-1841-0034,CCM-1841-0082,"Brook, Alfred J.L. / Mary Mitchel",HIGH: field placement,Indexed surname A vs spouse surname B: Brook <> J.L. Brook; Indexed given name A vs spouse given name B: Alfred J.L. <> Alfred,NEEDS_PUBLICATION_CHECK
+CCM-1841-0037,CCM-1841-0090,"Campbell, Alphia C / William N. Morrison",HIGH: field placement,Spouse given name A vs indexed given name B: William <> William N; Spouse surname A vs indexed surname B: N. Morrison <> Morrisson,NEEDS_PUBLICATION_CHECK
+CCM-1841-0041,CCM-1841-0099,"Carpenter, Jane / Leroy Pierce",HIGH: surname difference,Spouse surname A vs indexed surname B: Pierce <> Pervis (Pierce),NEEDS_PUBLICATION_CHECK
+CCM-1841-0047,CCM-1841-0138,"Chasteen, Jesse / Cibby Walton",MEDIUM: given name difference,Indexed given name A vs spouse given name B: Jesse <> Jesse B. S.,NEEDS_PUBLICATION_CHECK
+CCM-1841-0050,CCM-1841-0073,"Cottingham, John JI / Sarah Jane Mann",HIGH: surname difference,Indexed surname A vs spouse surname B: Cottingham <> Cottinham; Indexed given name A vs spouse given name B: John JI <> John J,NEEDS_PUBLICATION_CHECK
+CCM-1841-0059,CCM-1841-0114,"Dejarnett, Julia Ann / Charles Sawyer Jr.",HIGH: field placement,Spouse given name A vs indexed given name B: Charles <> Charles Jr; Spouse surname A vs indexed surname B: Sawyer Jr. <> Sawyer,NEEDS_PUBLICATION_CHECK
+CCM-1841-0063,CCM-1841-0139,"Driskill, Christina / (Mrs.)-Lewis Walton",MEDIUM: given name difference,Spouse given name A vs indexed given name B: (Mrs.)-Lewis <> Lewis,NEEDS_PUBLICATION_CHECK
+CCM-1841-0066,CCM-1841-0070,"Dugger, William / Katharine Jane Logan",HIGH: field placement,Spouse given name A vs indexed given name B: Katharine <> Katharine Jane; Spouse surname A vs indexed surname B: Jane Logan <> Logan,NEEDS_PUBLICATION_CHECK
+CCM-1841-0078,CCM-1841-0181,"McIntosh, Cintha Ann / Aaron Hood",MEDIUM: given name difference,Indexed given name A vs spouse given name B: Cintha Ann <> Cinthia Ann,NEEDS_PUBLICATION_CHECK
+CCM-1841-0080,CCM-1841-0097,"Miller, Harriet B / John F Parcels",HIGH: surname difference,Indexed given name A vs spouse given name B: Harriet B <> Harriet R; Spouse surname A vs indexed surname B: Parcels <> Pareels,NEEDS_PUBLICATION_CHECK
+CCM-1841-0089,CCM-1841-0106,"Morris, Cilia (Mrs) / Othniel Preston",MEDIUM: given name difference,Indexed given name A vs spouse given name B: Cilia (Mrs) <> Mrs. Cilia,NEEDS_PUBLICATION_CHECK
+CCM-1841-0095,CCM-1841-0127,"Noblett, William / Elizabeth Stuck",MEDIUM: given name difference,Indexed given name A vs spouse given name B: William <> WWilliam,NEEDS_PUBLICATION_CHECK
+CCM-1841-0096,CCM-1841-0122,"Osbourn, William / Nancy Stimman",HIGH: surname difference,Indexed surname A vs spouse surname B: Osbourn <> Osburn,NEEDS_PUBLICATION_CHECK
+CCM-1841-0101,CCM-1841-0154,"Petters, Martha / William Elless",HIGH: surname difference,Indexed surname A vs spouse surname B: Petters <> Peters,NEEDS_PUBLICATION_CHECK
+CCM-1841-0103,CCM-1841-0151,"Phipps, Maria / Benjamin Wright",MEDIUM: given name difference,Indexed given name A vs spouse given name B: Maria <> Moriah,NEEDS_PUBLICATION_CHECK
+CCM-1841-0110,CCM-1841-0144,"Reynolds, Mary (Mrs) / Constant Williams",HIGH: field placement,Indexed surname A vs spouse surname B: Reynolds <> Reynolds (Mrs.); Indexed given name A vs spouse given name B: Mary (Mrs) <> Mary,NEEDS_PUBLICATION_CHECK
+CCM-1841-0141,CCM-1841-0147,"Weaver, Katharine / John Winkleblack",HIGH: surname difference,Spouse surname A vs indexed surname B: Winkleblack <> Winkleback,NEEDS_PUBLICATION_CHECK

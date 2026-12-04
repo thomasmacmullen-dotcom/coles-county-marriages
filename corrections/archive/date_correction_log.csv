@@ -1,0 +1,6 @@
+RECORD_ID,FIELD,PREVIOUS_VALUE,UPDATED_VALUE,SOURCE_RECORD_ID,REASON
+CCM-1834-0083,MARRIAGE_DATE_NORMALIZED,,1834-02-27,CCM-1834-0022,"User-confirmed data-entry omission; matching couple, officiant and year. Original blank retained."
+CCM-1840-0039,MARRIAGE_DATE_NORMALIZED,1830-10-24,1840-10-24,CCM-1840-0152,User-requested year correction; reciprocal entry says 1840-10-25; day discrepancy flagged. Original date retained.
+CCM-1842-0147,MARRIAGE_DATE_NORMALIZED,,1842-03-26,CCM-1842-0194,Date supplied from reciprocal marriage record; original blank preserved.
+CCM-1845-0180,MARRIAGE_DATE_NORMALIZED,1844-03-15,1845-03-15,CCM-1845-0103; CCM-1845-0132,"Corrected year from two matching entries, both dated 15-Mar-45; original 15-Mar-44 preserved. Names differ in transcription and require separate review."
+CCM-1847-0153,MARRIAGE_DATE_NORMALIZED,1857-02-18,1847-02-18,CCM-1847-0083,Reciprocal Martha Hibbs / Jonathan H. Stovall entry dated 18-FEB-47; user identified 1857 as likely erroneous. Original transcription retained.

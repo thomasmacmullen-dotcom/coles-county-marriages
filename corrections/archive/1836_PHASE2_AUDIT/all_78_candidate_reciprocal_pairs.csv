@@ -1,0 +1,79 @@
+﻿record_id_1,indexed_name_1,spouse_1,date_1,record_id_2,indexed_name_2,spouse_2,date_2,reciprocal_name_similarity,same_date,review
+CCM-1836-0007,"Arnold, Thompson",Jane Wall,11-Apr-36,CCM-1836-0145,"Wall, Jane",Arnold Thompson,11-Apr-36,0.571,yes,source check
+CCM-1836-0010,"Barham, Jincia",Samuel Sumner,16-Nov-36,CCM-1836-0137,"Sumner, Samuel",Irvicia Barham,16-Nov-36,0.904,yes,routine
+CCM-1836-0011,"Barrass, Lavina",William Lake,12-May-36,CCM-1836-0090,"Lako, William",Lavina Barrass,12-May-36,0.938,yes,routine
+CCM-1836-0013,"Beals, Levi",Katharine Ann Landry,3-Jan-36,CCM-1836-0091,"Landry, Katharine AN",Levi Beals,3-Jan-36,0.989,yes,routine
+CCM-1836-0015,"Bell, James",Margaret Brown,19-Feb-36,CCM-1836-0024,"Brown, Margaret",James Bell,19-Dec-36,1.0,no,routine
+CCM-1836-0018,"Bragg, Fanny",Harrison Hays,17-Mar-36,CCM-1836-0074,"Hayes, Harrison",Fanny Bragg,17-Mar-36,0.972,yes,routine
+CCM-1836-0019,"Bright, Luoisa",Samuel Killim,11-Feb-36,CCM-1836-0089,"Killim, Samuel",Louisa Bright,11-Feb-36,0.958,yes,routine
+CCM-1836-0021,"Briniger, Mary",Nathaniel Remer,3-Jun-36,CCM-1836-0120,"Remer, Nathaniel",Mary Brinigar,3-Jun-36,0.969,yes,routine
+CCM-1836-0025,"Buitt, Elizabeth",Patrick Ashmore,21-Dec-36,CCM-1836-0005,"Ashmore, Patrick",Elizabeth Buitt,21-Dec-36,1.0,yes,routine
+CCM-1836-0026,"Carter, Susan",John Asutin,19-Feb-36,CCM-1836-0008,"Asutin, John",Susan Carter,19-Feb-36,1.0,yes,routine
+CCM-1836-0028,"Cate, Nancy",Mark (Mack) Short,17-Mar-36,CCM-1836-0129,"Short, Mark",Nancy Cate,5-Jun-36,0.917,no,routine
+CCM-1836-0029,"Cheek, Elmore",Polly Mariah Bails,16-Jan-36,CCM-1836-0009,"Bails, Polly Mariah",Elmore Cheek,16-Jan-36,1.0,yes,routine
+CCM-1836-0031,"Clements, Clemmons Mary",Regin C. Martins,30-Mar-36,CCM-1836-0105,"Martin, Rezin C.",Mary Clements,30-Mar-36,0.814,yes,source check
+CCM-1836-0036,"Connely, Mary Ann",Jourdon Johnston,18-Feb-36,CCM-1836-0084,"Johnston, Jourdon",Nancy Connely,18-Feb-36,0.833,yes,source check
+CCM-1836-0037,"Connely, Nancy",Isaac Johnston,3-Mar-36,CCM-1836-0083,"Johnston, Issac",Mary Ann Connely,3-Mar-36,0.783,yes,source check
+CCM-1836-0038,"Corder, Cela Ann",Jacob Beals,18-Aug-36,CCM-1836-0012,"Beals, Jacob",Cela Ann Corder,18-Aug-36,1.0,yes,routine
+CCM-1836-0042,"Cox, James",Nancy Arnold,1-Oct-36,CCM-1836-0003,"Arnold, Nancy",James Cox,1-Oct-36,1.0,yes,routine
+CCM-1836-0044,"Crais, Cynthia",James McGrath,1-Nov-36,CCM-1836-0108,"McGath, James",Cynthia Craig,1-Nov-36,0.931,yes,routine
+CCM-1836-0045,"Crawford, Telitha Ann",Drake Thomas,3-Nov-36,CCM-1836-0049,"Drake, Thomas",Telitha Ann Crawford,3-Nov-36,0.591,yes,source check
+CCM-1836-0046,"Cretsinger, Daniel",Sarah Neely,19-Apr-36,CCM-1836-0112,"Neeley, Sarah",Daniel Crestsinger,19-Apr-36,0.965,yes,routine
+CCM-1836-0051,"Earls, Robert D.",Malinda Cormical,4-Jul-36,CCM-1836-0039,"Cormical, Malinda",Robert D. Earls,4-Jul-36,1.0,yes,routine
+CCM-1836-0052,"Eastin, Katharine",Albert Compton,21-Jan-36,CCM-1836-0035,"Compton, Albert",Katharine Eastin,21-Jan-36,1.0,yes,routine
+CCM-1836-0058,"Evinger, Elizabeth",David Brown,4-Apr-36,CCM-1836-0023,"Brown, David",Elizabeth Evinger,4-Apr-36,1.0,yes,routine
+CCM-1836-0059,"Fancher, Alexader",Elizabeth Ingrum,12-May-36,CCM-1836-0081,"Ingrum, Elizabeth",Alexander Fancher,12-May-36,0.985,yes,routine
+CCM-1836-0064,"Gillbert, Nancy",William M. White,24-Feb-36,CCM-1836-0147,"White, William M.",Nancy  Gilbert,24-Feb-36,0.983,yes,routine
+CCM-1836-0067,"Graham, Margaret L.",George N. Gill,29-Mar-36,CCM-1836-0065,"Gill, George N.",Margaret L. Graham,29-Mar-36,1.0,yes,routine
+CCM-1836-0070,"Gwinn, Andrew",Elizabeth Sargent,3-Apr-36,CCM-1836-0125,"Sargent, Elizabeth June",Andrew Gwinn,3-Apr-36,0.955,yes,routine
+CCM-1836-0071,"Hackett, Levi",Sally Ann Adkins,22-Dec-36,CCM-1836-0001,"Adkins, Sally Ann",Levi Hackett,22-Dec-36,1.0,yes,routine
+CCM-1836-0073,"Hansley, Jacob G.",Nancy Driskell,25-Feb-36,CCM-1836-0050,"Driskell, Nancy",Jacob G. Hansley,25-Feb-36,1.0,yes,routine
+CCM-1836-0076,"Higgins, Adron",Jane Drake,22-Dec-36,CCM-1836-0048,"Drake, Jane",Adron Higgins,22-Dec-36,1.0,yes,routine
+CCM-1836-0077,"Houts, John",Lucinda Stone,23-Oct-36,CCM-1836-0134,"Store, Lucinda",John  Houts,23-Oct-36,0.95,yes,routine
+CCM-1836-0078,"Howard, Sally",Jeremial Coleman,18-Aug-36,CCM-1836-0032,"Coleman, Jeremial",Sally Howard,18-Aug-36,1.0,yes,routine
+CCM-1836-0079,"Ingrum, Anna",Elija Fuller,4-Dec-36,CCM-1836-0062,"Fulfer, Elija",Anna Ingrum,4-Dec-36,0.958,yes,routine
+CCM-1836-0080,"Ingrum, Delila",Charles Bowlin,28-Feb-36,CCM-1836-0017,"Bowlin, Charles",Delila Ingrum,28-Feb-36,1.0,yes,routine
+CCM-1836-0082,"Jolley, Nancy",Solomon Cossel,4-Jun-36,CCM-1836-0041,"Cossel, Solomon",Nancy Jolley,4-Jun-36,1.0,yes,routine
+CCM-1836-0085,"Jones, William",Olley Bright,14-Jul-36,CCM-1836-0020,"Bright, Olley",William Jones,14-Jul-36,1.0,yes,routine
+CCM-1836-0087,"Kelly, Rebecca",David Faris,24-Apr-36,CCM-1836-0060,"Faris, David",Rebecca Kelly,24-Apr-36,1.0,yes,routine
+CCM-1836-0088,"Kidwell, Polly",Thomas Cole(s),8-Aug-36,CCM-1836-0033,"Cole, Thomas",Polly Kidwell,8-Aug-36,0.972,yes,routine
+CCM-1836-0092,"Langston, Nathan",Mary Gray,8-Dec-36,CCM-1836-0069,"Gray, Mary",Nathan Langston,8-Dec-36,1.0,yes,routine
+CCM-1836-0093,"Laurue, Phebe",Nathaniel Owings,28-Aug-36,CCM-1836-0113,"Owings, Nathanuel",Phebe Larue,28-Aug-36,0.949,yes,routine
+CCM-1836-0094,"Letner, Lewis",Polly Henry(Mrs.),4-Apr-36,CCM-1836-0072,"Henry, Mrs. Polly",Lewis Letner,4-Apr-36,1.0,yes,routine
+CCM-1836-0095,"Linder, Elizabeth",Leander Gillenwater,13-Sep-36,CCM-1836-0066,"Gillenwater, Leander",Elizabeth Linder,13-Sep-36,1.0,yes,routine
+CCM-1836-0096,"Little, Samuel G",Sabina Ashmore (Mrs.),21-Jan-36,CCM-1836-0006,"Ashmore, Sabina",Samuel G. Little,21-Jan-36,1.0,yes,routine
+CCM-1836-0097,"Little, William S",Nancy Britt,16-Jun-36,CCM-1836-0022,"Britt, Nancy",William S. Little,16-Jun-36,1.0,yes,routine
+CCM-1836-0098,"Long, William K.",Nancy A. Graham,8-Sep-36,CCM-1836-0068,"Graham, Nancy A.",William K. Long,8-Sep-36,1.0,yes,routine
+CCM-1836-0099,"Love, John A.",Susan Keller,5-Feb-36,CCM-1836-0086,"Keller, Susan",John A Love,5-Feb-36,1.0,yes,routine
+CCM-1836-0100,"McAllister, David R.",Martha Ashmore,13-Dec-36,CCM-1836-0004,"Ashmore, Martha",David R. McAllister,13-Dec-36,1.0,yes,routine
+CCM-1836-0101,"McCullock, Mary",Leonard Bell,23-Aug-36,CCM-1836-0016,"Bell, Leonard",Mary McCullock,23-Aug-36,1.0,yes,routine
+CCM-1836-0102,"McGee, Bassil M",Elvira True,21-Jul-36,CCM-1836-0139,"True, Elivira",Bassil M. McGee (Magee) ,21-Jul-36,0.897,yes,routine
+CCM-1836-0104,"Martin, William",Nancy Cossel,23-Sep-36,CCM-1836-0040,"Cossel, Nancy",William Martin,23-Sep-36,1.0,yes,routine
+CCM-1836-0110,"Modrell, Mary",Robert Elmore,15-Dec-36,CCM-1836-0056,"Elmore, Robert",Mary Modrell,15-Dec-36,1.0,yes,routine
+CCM-1836-0115,"Pemberton, Alfred D.",Cathy Combs,25-Aug-36,CCM-1836-0034,"Combs, Cathy",Alfred D. Pemberton,25-Aug-36,1.0,yes,routine
+CCM-1836-0117,"Porter, Robert M.C.",Elizabeth C. Allen,21-Jun-36,CCM-1836-0002,"Allen, Elizabeth C.",Robert M. C. Porter,21-Jun-36,1.0,yes,routine
+CCM-1836-0121,"Richman, John",Margaret J. Clayton,12-Jun-36,CCM-1836-0030,"Clayton, Margaret J.",John Richman,12-Jun-36,1.0,yes,routine
+CCM-1836-0122,"Richman, Sarah",Ervin Elmore,28-Jan-36,CCM-1836-0055,"Elmore, Ervin",Sarah Richman,28-Jan-36,1.0,yes,routine
+CCM-1836-0123,"Rodgers, George",Mary Higginbotham,26-Jan-36,CCM-1836-0075,"Higginbotham, Mary",George Rodgers,26-Jan-36,1.0,yes,routine
+CCM-1836-0124,"Roszel, Lucretia",John Ellis,11-Aug-36,CCM-1836-0054,"Ellis, John",Lucritea Roszel,11-Aug-36,0.938,yes,routine
+CCM-1836-0127,"Sears, John",Kitty Radley,19-Feb-36,CCM-1836-0119,"Radley, Kitty",John Sears,19-Feb-36,1.0,yes,routine
+CCM-1836-0130,"Smith, Thomas",Charlotte Belcher,14-Jul-36,CCM-1836-0014,"Belcher, Charlotte",Thomas Smith,14-Jul-36,1.0,yes,routine
+CCM-1836-0131,"Speck, Rebecca",John W May,5-Jun-36,CCM-1836-0106,"May, John W.",Rebecca Speck,5-Jun-36,1.0,yes,routine
+CCM-1836-0132,"Spick, John S.",Susan May,5-Jun-36,CCM-1836-0107,"May, Susan",John S. Spick,5-Jun-36,1.0,yes,routine
+CCM-1836-0133,"Spoon, Andrew J.",Mary  Mies,29-Aug-36,CCM-1836-0109,"Mies, Mary",Andrew J. Spoon,29-Aug-36,1.0,yes,routine
+CCM-1836-0135,"Strader, Elizabeth",Lemuel J. Matherly,10-Aug-36,CCM-1836-0103,"Matherly, Lemuel J",Elizabeth Strader,10-Aug-36,1.0,yes,routine
+CCM-1836-0136,"Sublet, Drury",Thelday Ervin,7-Dec-36,CCM-1836-0057,"Ervin, Thelday",Drury Sublet,7-Dec-36,1.0,yes,routine
+CCM-1836-0138,"Teel, Emsley",Anna Pinkley,14-Jun-36,CCM-1836-0116,"Pinkley, Anna",Emsley Teel,14-Jun-36,1.0,yes,routine
+CCM-1836-0141,"Tutwiler, Sally Ann",William  Fears,13-Oct-36,CCM-1836-0061,"Fears, William",Sally Ann Tutwilder,13-Oct-36,0.985,yes,routine
+CCM-1836-0142,"Walker, , Benjamin A.",Marena  Parker,7-Jan-36,CCM-1836-0114,"Parker, Marina",Benjamin A. Walker,7-Jan-36,0.958,yes,routine
+CCM-1836-0143,"Walker, Jackson",Julia Ann  Cartwright,22-Dec-36,CCM-1836-0027,"Cartwright, Julia Ann",Jackson Walker,22-Dec-36,1.0,yes,routine
+CCM-1836-0144,"Weaver, Nancy",William H. Cox,28-Aug-36,CCM-1836-0043,"Cox, William H.",Nancy Weaver,28-Aug-36,1.0,yes,routine
+CCM-1836-0146,"West, Polly",George  Ellis,13-Oct-36,CCM-1836-0053,"Ellis, George",Polly West,13-Oct-36,1.0,yes,routine
+CCM-1836-0148,"Whitney, James F.",Elizabeth S. Morton,4-May-36,CCM-1836-0111,"Morton, Elizabeth S.",James F. Whitney,4-May-36,1.0,yes,routine
+CCM-1836-0149,"Wiley, Adon",Jane Tutwiler,23-Jun-36,CCM-1836-0140,"Tutwiler, Jane",Adon  Wiley,23-Jun-36,1.0,yes,routine
+CCM-1836-0150,"Williams, Elizabeth",James  Sawyer,4-Oct-36,CCM-1836-0126,"Sawyer, James",Elizabeth Williams,4-Oct-36,1.0,yes,routine
+CCM-1836-0152,"Williams, Reubin",Sally Sheets,5-Sep-36,CCM-1836-0128,"Sheets, Sally",Reubin Williams,15-Sep-36,1.0,no,routine
+CCM-1836-0153,"Wilson, Mary M",Paul Dennis,9-Jun-36,CCM-1836-0047,"Dennis, Paul",Mary M. Wilson,9-Jun-36,1.0,yes,routine
+CCM-1836-0154,"Yarnall, David",Jane Quigley,14-Jul-36,CCM-1836-0118,"Quigley, Jane",David Yarnall,14-Jul-36,1.0,yes,routine
+CCM-1836-0155,"Zion, Jacob C.",Finetty Williams,28-Jul-36,CCM-1836-0151,"Williams, Finetty",Jacob C. Zion,28-Jul-36,1.0,yes,routine
+CCM-1836-0156,"Zion, Levina",George Gallaher,10-Mar-36,CCM-1836-0063,"Gallaher, George",Levina Zion,10-Mar-36,1.0,yes,routine

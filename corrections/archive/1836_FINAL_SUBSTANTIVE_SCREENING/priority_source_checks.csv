@@ -1,0 +1,10 @@
+﻿record_a,indexed_a,record_b,indexed_b,matching_confidence,date_a,date_b,date_flag_a,date_flag_b,priority,issue
+CCM-1836-0006,Sabina Ashmore / Samuel G. Little,CCM-1836-0096,Samuel G Little / Sabina Ashmore (Mrs.),0.943,21-Jan-36,21-Jan-36,OK,OK,Medium,Mrs. appears only in reciprocal surname; verify designation placement
+CCM-1836-0010,Jincia Barham / Samuel Sumner,CCM-1836-0137,Samuel Sumner / Irvicia Barham,0.933,16-Nov-36,16-Nov-36,OK,OK,High,"Jincia versus Irvicia, materially different given names"
+CCM-1836-0011,Lavina Barrass / William Lake,CCM-1836-0090,William Lako / Lavina Barrass,0.919,12-May-36,12-May-36,OK,OK,High,"Lake versus Lako, indexed surname difference"
+CCM-1836-0044,Cynthia Crais / James McGrath,CCM-1836-0108,James McGath / Cynthia Craig,0.910,1-Nov-36,1-Nov-36,OK,OK,High,"Crais/Craig and McGrath/McGath, two surname mismatches"
+CCM-1836-0046,Daniel Cretsinger / Sarah Neely,CCM-1836-0112,Sarah Neeley / Daniel Crestsinger,0.955,19-Apr-36,19-Apr-36,OK,OK,Medium,"Cretsinger/Crestsinger and Neely/Neeley, two indexed surnames"
+CCM-1836-0062,Elija Fulfer / Anna Ingrum,CCM-1836-0079,Anna Ingrum / Elija Fuller,0.946,4-Dec-36,4-Dec-36,OK,OK,Medium,"Fulfer versus Fuller, indexed surname difference"
+CCM-1836-0072,Mrs. Polly Henry / Lewis Letner,CCM-1836-0094,Lewis Letner / Polly Henry(Mrs.),0.885,4-Apr-36,4-Apr-36,OK,OK,Medium,Mrs. designation stored in given name in one entry and surname in the other
+CCM-1836-0077,John Houts / Lucinda Stone,CCM-1836-0134,Lucinda Store / John  Houts,0.935,23-Oct-36,23-Oct-36,OK,OK,High,"Stone versus Store, indexed surname difference"
+CCM-1836-0093,Phebe Laurue / Nathaniel Owings,CCM-1836-0113,Nathanuel Owings / Phebe Larue,0.951,28-Aug-36,28-Aug-36,OK,OK,Medium,"Laurue versus Larue, indexed surname difference"
