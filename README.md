@@ -10,14 +10,14 @@ The source indexes marriages twice, once by each spouse. Reciprocal entries prov
 
 ## Explore the project
 
-- [Search website source](docs/index.html) (GitHub Pages publication pending configuration)
+- [Search the marriage index](https://thomasmacmullen-dotcom.github.io/coles-county-marriages/)
 - [Master CSV](data/coles_county_marriages_1831_1850_master.csv)
 - [Annual CSV files](data/annual/)
 - [Research methodology](research/)
 - [Correction and audit history](corrections/)
 - [Validation](validation/)
 
-## Data status
+## Data status (v1.0)
 
 This working snapshot incorporates the formal closure of the 1847 Phase II audit and accumulated earlier audit work. All 3,316 stable record IDs are unique, all normalized dates are valid, and normalized years match the year field. The annual files have been reconciled with the master dataset; five erroneous 2043 dates in the archived 1843 annual file were aligned with the corresponding 1843 master values. Original printed dates remain unchanged.
 
@@ -27,6 +27,6 @@ The dataset is ongoing research. Source-verified conflicts remain flagged rather
 
 Coles County Genealogical Society. (1976). *1831–1850 Coles County Early Marriages*.
 
-When citing the digital data, include the project lead, Thomas MacMullen, the snapshot date (November 3, 2026), and the relevant stable record ID. For reuse and redistribution, contact the project lead; no general license has yet been established.
+When citing the digital data, include the project lead, Thomas MacMullen, version v1.0, the snapshot date (November 3, 2026), and the relevant stable record ID. For reuse and redistribution, contact the project lead; no general license has yet been established.
 
 Report suspected errors through GitHub Issues with the supporting evidence.
